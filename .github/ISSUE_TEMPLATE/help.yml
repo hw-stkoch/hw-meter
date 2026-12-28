@@ -1,0 +1,7 @@
+name: I'd like to help
+description: Offer to read, translate, test or draw
+body:
+  - type: textarea
+    id: offer
+    attributes: {label: What would you like to do, description: "Tell me your languages and scripts, too."}
+    validations: {required: true}

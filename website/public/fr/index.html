@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>HW Meter : police libre pour le latin, le cyrillique et le grec</title>
+<meta name="description" content="Écris en polonais, en ukrainien et en grec avec une seule police. HW Meter est variable, libre et dessinée par st koch. Essaie-la et télécharge-la gratuitement.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://meter.sarl/fr/">
+<link rel="alternate" hreflang="en" href="https://meter.sarl/">
+<link rel="alternate" hreflang="cs" href="https://meter.sarl/cs/">
+<link rel="alternate" hreflang="da" href="https://meter.sarl/da/">
+<link rel="alternate" hreflang="de" href="https://meter.sarl/de/">
+<link rel="alternate" hreflang="es" href="https://meter.sarl/es/">
+<link rel="alternate" hreflang="fr" href="https://meter.sarl/fr/">
+<link rel="alternate" hreflang="hr" href="https://meter.sarl/hr/">
+<link rel="alternate" hreflang="id" href="https://meter.sarl/id/">
+<link rel="alternate" hreflang="it" href="https://meter.sarl/it/">
+<link rel="alternate" hreflang="nl" href="https://meter.sarl/nl/">
+<link rel="alternate" hreflang="nb" href="https://meter.sarl/no/">
+<link rel="alternate" hreflang="pl" href="https://meter.sarl/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://meter.sarl/pt/">
+<link rel="alternate" hreflang="ro" href="https://meter.sarl/ro/">
+<link rel="alternate" hreflang="ru" href="https://meter.sarl/ru/">
+<link rel="alternate" hreflang="sk" href="https://meter.sarl/sk/">
+<link rel="alternate" hreflang="sv" href="https://meter.sarl/sv/">
+<link rel="alternate" hreflang="uk" href="https://meter.sarl/uk/">
+<link rel="alternate" hreflang="x-default" href="https://meter.sarl/">
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/data.js" as="script">
+<style>
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+/* Same line widths as HW Meter while the font loads, so nothing moves */
+@font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "HW Meter","Meter Fallback",Helvetica,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,88px) max(3vw,16px)}
+h1,h2,p{margin:0}h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weight:600;text-wrap:balance}
+h2+p{max-width:36em;margin-top:16px}
+small,.note{font-size:14px;line-height:1.45;color:var(--soft)}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:10px max(3vw,16px)}
+header b{font-weight:600;margin-right:auto}
+header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}header a:hover{text-decoration:underline;text-underline-offset:4px}
+.lng{position:relative;font-size:16px}.lng summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;white-space:nowrap}.lng summary::-webkit-details-marker{display:none}.lng[open] svg{transform:rotate(180deg)}
+.lng nav{position:absolute;z-index:9;right:0;top:100%;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;width:max-content;padding:10px 24px;border:1px solid var(--line);border-radius:24px;background:var(--bg)}.lng [aria-current]{font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--red);color:#000}
+.give{display:flex;flex-wrap:wrap;gap:12px}
+.hero{padding-top:clamp(20px,3vw,40px)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;align-items:start}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weight:600}
+.intro p{max-width:34em;margin-bottom:18px}
+.fit{container-type:inline-size;margin:clamp(28px,5vw,72px) 0 clamp(20px,3vw,44px)}
+#word{font-size:18.3cqw;line-height:1;height:1em;white-space:nowrap;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 24px;border-top:2px solid;padding-top:14px;margin:0}
+.stats dt{font-size:clamp(28px,3.6vw,46px);line-height:1.1;font-weight:500}.stats dd{margin:4px 0 0;font-size:14px;color:var(--soft)}
+#try{background:#000;color:#fff;--ink:#fff;--bg:#000;--soft:#a8a8a8;--line:#444}
+.ctl{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 32px;margin-top:32px;align-items:end}
+.ctl label{display:flex;justify-content:space-between;gap:8px}output{flex:none;font-feature-settings:"tnum"}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--ink)}
+input[type=range]::-moz-range-track{height:2px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-11px;background:var(--red);border-radius:50%;border:0}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;background:var(--red);border-radius:50%;border:0}
+.tick{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--red);margin:0}
+.grow{display:grid;margin:28px 0 20px;border-bottom:1px solid var(--line);font-size:96px;font-weight:600;line-height:1.12}
+.grow::after{content:attr(data-text)" ";visibility:hidden;white-space:pre-wrap}
+.grow::after,#text{grid-area:1/1;width:100%;margin:0;padding:0 0 .08em;border:0;overflow-wrap:anywhere;font:inherit;font-variation-settings:inherit;line-height:inherit}
+#text{display:block;height:100%;background:none;border-radius:0;resize:none;overflow:hidden}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.chip{min-height:44px;padding:6px 18px;border:1px solid var(--line);border-radius:99px;background:none;cursor:pointer}
+.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.weights button{display:grid;grid-template-columns:8.5em 1fr;gap:16px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;cursor:pointer}
+.weights{margin-top:36px}.weights small{font-weight:400}.weights span{font-size:clamp(23px,4vw,50px);line-height:1.15}.weights button:hover span{color:var(--red)}
+.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:32px clamp(24px,4vw,64px);margin-top:40px;align-items:start}
+.pair svg{display:block;width:100%;height:auto}#map{aspect-ratio:1;cursor:crosshair;touch-action:manipulation}#map svg{width:auto;height:auto}
+#a,#b{width:58px;height:52px;text-align:center;font-size:24px;border:1px solid var(--ink);background:none;border-radius:99px}
+#say{font-weight:600;font-size:20px;margin:0 0 14px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:36px}
+.feat button{text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 0 18px;cursor:pointer}
+.feat i{font-style:normal;float:right;font-size:14px;color:var(--soft)}.feat [aria-pressed=true] i{color:light-dark(#c92a07,#ff6a45);font-weight:600}
+.feat span{display:block;font-size:clamp(28px,4vw,50px);line-height:1.2}
+#line{display:grid;font-size:clamp(30px,5.2vw,68px);line-height:1.15;font-weight:500;margin:32px 0 28px;overflow-wrap:anywhere}
+.over{display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:32px;margin-top:20px}
+#line span{grid-area:1/1;visibility:hidden}#line .on{visibility:visible}
+.find{margin-top:44px}.find label{display:block;font-size:22px;font-weight:600;margin-bottom:12px}#find{width:100%;max-width:460px;min-height:52px;padding:8px 22px;border:1px solid var(--ink);border-radius:99px;background:none;appearance:none}#find::-webkit-search-cancel-button{display:none}#found{margin-top:16px;min-height:10.5em}#found p{margin-bottom:8px}#found b{font-weight:600;margin-right:6px}.miss{letter-spacing:.15em}
+#big{font-size:clamp(150px,22vw,300px);line-height:1.55;text-align:center;border:1px solid var(--line)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));align-content:start;height:560px;overflow-y:auto;border:1px solid var(--line)}
+#grid button{height:46px;padding:0;font-size:21px;background:none;border:0;box-shadow:0 0 0 .5px var(--line);cursor:pointer}#grid button:hover,#grid [aria-pressed=true]{background:var(--red);color:#000}#grid button:focus-visible{outline-offset:-3px}
+#get{background:var(--red);color:#000;--ink:#000;--bg:#fff;--soft:#000}
+#get h2{font-size:clamp(44px,9vw,132px);line-height:.98}
+#get .btn:hover{background:#fff;color:#000}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px 48px;margin-top:40px}.cols h3{margin:0 0 8px;font-size:22px;line-height:1.2;font-weight:600}.cols p{max-width:32em;margin-bottom:18px}
+#thanks{padding-top:16px}
+footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);font-weight:600;line-height:1;margin-left:-.05em;white-space:nowrap}footer p{margin-top:28px}footer a{white-space:nowrap}
+@media(max-width:820px){.ctl,.stats{grid-template-columns:1fr 1fr}.pair,.over{grid-template-columns:1fr}}
+@media(max-width:599px){.grow{font-size:54px}}
+@media(max-width:560px){header a{font-size:14px}header{gap:0 10px}header b{order:-3}header::before{content:"";order:-1;flex:0 0 100%;height:0;margin-top:-4px}header .lng{order:-2}.intro,.cols,.feat{grid-template-columns:1fr}.weights button{grid-template-columns:1fr;gap:0}#big{font-size:130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><b>HW Meter</b><a href="#try">Essai</a><a href="#spacing">Espaces</a><a href="#features">Options</a><a href="#languages">Langues</a><a href="#get">Obtenir</a><details class="lng"><summary>Français<svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><nav><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/cs/" lang="cs" hreflang="cs">Čeština</a><a href="/da/" lang="da" hreflang="da">Dansk</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="/hr/" lang="hr" hreflang="hr">Hrvatski</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a><a href="/no/" lang="nb" hreflang="nb">Norsk</a><a href="/pl/" lang="pl" hreflang="pl">Polski</a><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ro/" lang="ro" hreflang="ro">Română</a><a href="/sk/" lang="sk" hreflang="sk">Slovenčina</a><a href="/sv/" lang="sv" hreflang="sv">Svenska</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/uk/" lang="uk" hreflang="uk">Українська</a></nav></details></header>
+<main>
+<section class="band hero">
+<div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Une seule police.</h1><div><p>Je suis st koch et je dessine HW Meter. Avec elle, tu écris en polonais, en ukrainien et en grec sans changer de police. Le français, le turc et le vietnamien marchent aussi. Prends-la pour des écrans, des livres et des panneaux, du trait le plus fin au plus gras.</p><a class="btn" href="#get">Télécharger HW Meter</a></div></div>
+<div class="fit"><div id="word" role="img" aria-label="international, composé du plus fin au plus noir"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
+<dl class="stats"><div><dt>1028</dt><dd>caractères</dd></div><div><dt>100–900</dt><dd>graisses, sans paliers</dd></div><div><dt>3</dt><dd>axes variables : graisse, taille optique, inclinaison</dd></div><div><dt>3</dt><dd>écritures : latin, cyrillique, grec</dd></div></dl>
+</section>
+
+<section class="band" id="try">
+<h2>Vas-y, écris quelque chose</h2>
+<div class="ctl">
+<div><label for="wght">Graisse <output id="o-wght"></output></label><input type="range" id="wght" min="100" max="900" value="600"></div>
+<div><label for="opsz">Taille optique <output id="o-opsz"></output></label><input type="range" id="opsz" min="14" max="32" step="0.5" value="32"></div>
+<div><label for="slnt">Inclinaison <output id="o-slnt"></output></label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"></div>
+<div><label for="size">Corps <output id="o-size"></output></label><input type="range" id="size" min="12" max="200" value="96"></div>
+</div>
+<label class="tick" for="auto"><input type="checkbox" id="auto" checked>La taille optique suit le corps</label>
+<div class="grow" id="grow" data-text="Le rythme voyage : Kyiv 07:41, Αθήνα 11:17, Łódź 14:10"><textarea id="text" rows="1" spellcheck="false" aria-label="Ton texte">Le rythme voyage : Kyiv 07:41, Αθήνα 11:17, Łódź 14:10</textarea></div>
+<div class="row" id="presets"></div>
+</section>
+
+<section class="band"><h2>Du murmure au cri</h2><p>Toutes les graisses tiennent dans un seul fichier. Clique sur une ligne et continue à écrire avec elle plus haut.</p><div class="weights" id="weights"></div></section>
+
+<section class="band" id="spacing"><h2>3 844 paires, mesurées une par une</h2>
+<p>Un T et un o veulent être plus proches que deux H. D’habitude, on ne corrige que les paires difficiles. Dans HW Meter, le blanc entre les lettres est mesuré ligne par ligne pour chaque paire. Un mot reste donc calme, quelles que soient les lettres qui s’y rencontrent.</p>
+<div class="pair"><div>
+<svg id="draw" viewBox="0 0 6000 4100" role="img" aria-labelledby="say"></svg>
+<p id="say" aria-live="polite"></p>
+<div class="row"><input id="a" maxlength="1" value="T" aria-label="Caractère de gauche" autocomplete="off" autocapitalize="off"><input id="b" maxlength="1" value="o" aria-label="Caractère de droite" autocomplete="off" autocapitalize="off"><label class="tick" for="kern"><input type="checkbox" id="kern" checked>Espacement des paires</label></div>
+</div><div><div id="map" tabindex="0" role="application" aria-label="Carte de 3 844 paires de lettres. Utilise les flèches du clavier pour te déplacer."></div>
+<p class="note" style="margin-top:12px">Chaque case est une paire : la ligne donne la lettre de gauche, la colonne celle de droite, chaque fois A–Z, a–z, 0–9. <span id="key"></span> se rapprochent, les rouges s’écartent, les vides vont déjà bien. Passe la souris dessus ou utilise les flèches. Graisse affichée : Regular.</p></div></div>
+</section>
+
+<section class="band" id="features"><h2>Petits plus</h2><p>Pour les horaires, les recettes et les mots de passe. Clique sur un exemple et regarde ce qui change.</p><div class="feat" id="feat"></div></section>
+
+<section class="band" id="languages"><h2>À tous les temps,<br>à tous les peuples</h2><p>C’est la devise de la Convention du Mètre, et l’idée me plaît : une mesure qui appartient à tout le monde. C’est ce genre de police que HW Meter doit devenir. Ses lettres couvrent déjà plus de 380 langues. Elle est composée et vérifiée dans 40 langues et en pinyin, y compris les doubles accents du vietnamien. En voici quelques-unes :</p><p id="line"></p><div class="row" id="langs"></div>
+<div class="find"><label for="find">Ta langue est-elle dedans ?</label><input id="find" type="search" placeholder="Saisis une langue" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
+
+<section class="band"><h2>Tous les caractères</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
+
+<section class="band" id="get"><h2>Emporte-la.<br>Elle ne coûte rien.</h2>
+<div class="cols"><div><h3>Pour toi</h3><p>Le paquet contient la police variable, 18 styles séparés et un fichier WOFF2 pour ton site. Pas besoin de t’inscrire.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>Télécharger HW Meter 0.4</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a> : tu peux aussi l’utiliser pour des travaux payés.</p><p id="thanks" role="status"></p></div>
+<div id="support"><h3>Pour moi</h3><p>Je veux continuer à dessiner HW Meter. Les lettres du haoussa, de l’éwé et du tatar viennent d’arriver. Mon ordinateur portable est vieux et j’aimerais en acheter un nouveau. Si tu me soutiens, ça me fera très plaisir.</p><div class="give"><a class="btn" id="kofi">Me soutenir sur Ko-fi</a><a class="btn" id="pp">Me soutenir avec PayPal</a></div></div></div>
+</section>
+</main>
+<footer class="band"><div>HW Meter</div><p>Version 0.4, décembre 2026. Dessin : st koch, <a href="https://hello---world.com">hello---world.com</a><br>Tu as trouvé quelque chose de tordu ? Écris-moi : <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<script src="/data.js"></script>
+<script src="/fr/languages.js"></script>
+<script>{
+const T={"presets":[["Titre","Le rythme voyage : Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",600],["Filiforme","Neige sur la ligne du Nord",100],["Noir","Quartz & velours noir",900],["Incliné","Marchandises lourdes, porte 17",700,0,10],["Petit texte","Voie 14, 07:41, via Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. et Kyiv. Merci de garder votre billet (n° 1174–07) jusqu’à la sortie de la gare.",400,16]],"lines":["Neige sur la ligne du Nord","Pluie légère, 4° à midi","Un quai tranquille à Aarhus","Le trafic reprend","Ondes moyennes, 1 440 kHz","Soixante et onze kilomètres","Le gras voyage vite","Marchandises lourdes, porte 17","Quartz & velours noir"],"fixed":"marges fixes seulement","fits":"va déjà bien","closer":"rapproché de # millièmes","apart":"écarté de # millièmes","only":"Cette carte montre A–Z, a–z et 0–9","key":["Les cases blanches","Les cases noires"],"feats":["Chiffres tabulaires","Zéro barré","Fractions","Formes pour capitales","l avec pied","Un avec pied","Exposant","Indice","Formes bulgares","б serbe et macédonien"],"on":"activé","off":"désactivé","sets":["Latin","Cyrillique","Grec","Chiffres et signes"],"thanks":"Le téléchargement est parti. Amuse-toi bien avec HW Meter ! Si tu veux, tu peux me soutenir juste ici.","yes":"Oui, toutes les lettres sont là.","miss":"Presque. Il manque encore :","script":"Pas encore. Écriture :","count":"Tape un nom, par exemple haoussa ou tatar.","none":"Cette langue n’est pas dans ma liste. Écris-moi et je vérifierai.","lang":"fr"};
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const press=(box,el)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===el));
+
+// Headline: the weight follows the pointer. The size never changes: every frame picks
+// the weights so that the letters fill exactly the same width (advance per em at 100–900).
+const ADV={i:[.1578,.1735,.1895,.2052,.218,.2305,.2432,.2557,.2685],n:[.519,.524,.5288,.5337,.542,.5503,.5585,.5667,.575],t:[.2855,.2988,.312,.3252,.3405,.3555,.3708,.3857,.401],e:[.5258,.532,.5383,.5445,.5525,.5605,.5685,.5765,.5845],r:[.2797,.2948,.31,.325,.3405,.3558,.3713,.3865,.402],a:[.4935,.5005,.5072,.5142,.5242,.534,.544,.5537,.5637],o:[.5375,.5443,.5507,.5575,.566,.5747,.5833,.592,.6005],l:[.157,.1727,.1883,.204,.2167,.2295,.2425,.2552,.268]};
+const word=$('word'),letters=[...word.children],last=letters.length-1;
+const adv=(c,w)=>{const p=(w-100)/100,i=Math.min(7,Math.floor(p));return ADV[c][i]+(ADV[c][i+1]-ADV[c][i])*(p-i)};
+const rest=letters.map((_,i)=>800*i/last),clampW=w=>Math.min(900,Math.max(100,w));
+const width=ws=>ws.reduce((s,w,i)=>s+adv(letters[i].textContent,w),0),full=width(rest.map(w=>100+w));
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+let shape=[...rest],goal=rest,frame=0;
+const step=()=>{
+  let moving=false;
+  shape=shape.map((v,i)=>{const d=goal[i]-v;if(still.matches||Math.abs(d)<.5)return goal[i];moving=true;return v+d*.16});
+  let lo=-900,hi=1000;for(let n=0;n<24;n++){const m=(lo+hi)/2;if(width(shape.map(v=>clampW(v+m)))<full)lo=m;else hi=m}
+  letters.forEach((s,i)=>s.style.fontWeight=clampW(shape[i]+lo).toFixed(1));
+  frame=moving?requestAnimationFrame(step):0};
+const go=g=>{goal=g;if(!frame)frame=requestAnimationFrame(step)};
+word.addEventListener('pointermove',e=>{const b=word.getBoundingClientRect(),x=(e.clientX-b.left)/b.width;go(letters.map((_,i)=>800*Math.exp(-(((i+.5)/letters.length-x)**2)/.05)))});
+for(const t of['pointerleave','pointercancel'])word.addEventListener(t,()=>go(rest));
+
+// Text field
+const text=$('text'),val=i=>+$(i).value;
+const box=$('grow'),grow=()=>{box.dataset.text=text.value};
+const paint=()=>{
+  const px=val('size'),auto=$('auto').checked;
+  if(auto)$('opsz').value=Math.min(32,Math.max(14,px));
+  const o=val('opsz'),s=val('slnt');
+  box.style.fontSize=px+'px';box.style.fontWeight=val('wght');
+  box.style.fontVariationSettings=`"opsz" ${o},"slnt" ${-s}`;
+  $('o-wght').textContent=val('wght');$('o-opsz').textContent=o;$('o-slnt').textContent=s+'°';$('o-size').textContent=px+' px';grow()};
+for(const i of['wght','slnt','size','auto'])$(i).addEventListener('input',paint);
+$('opsz').addEventListener('input',()=>{$('auto').checked=false;paint()});
+text.addEventListener('input',grow);
+const load=(t,w,s,sl=0)=>{text.value=t;$('wght').value=w;$('size').value=s;$('slnt').value=sl;$('auto').checked=true;paint()};
+const big=()=>innerWidth<600?54:96;
+const presets=T.presets;
+$('presets').innerHTML=presets.map(p=>`<button class="chip">${p[0]}</button>`).join('');
+[...$('presets').children].forEach((b,i)=>b.onclick=()=>{const p=presets[i];load(p[1],p[2],p[3]||big(),p[4])});
+$('size').value=big();
+
+const names=['Thin','ExtraLight','Light','Regular','Medium','SemiBold','Bold','ExtraBold','Black'],lines=T.lines;
+$('weights').innerHTML=names.map((n,i)=>`<button><small>${n} ${100*i+100}</small><span style="font-weight:${100*i+100}">${esc(lines[i])}</span></button>`).join('');
+[...$('weights').children].forEach((b,i)=>b.onclick=()=>{load(lines[i],100*i+100,big());$('try').scrollIntoView()});
+
+// Pair spacing: everything is drawn as vectors, straight from the outlines of the font
+const N=CHARS.length,XH=2160,CAP=2864,map=$('map');
+let L=CHARS.indexOf('T'),R=CHARS.indexOf('o');
+// The map sits on whole device pixels, so that all squares are equally large and sharp
+let cell=0;
+const drawMap=()=>{
+  const dpr=devicePixelRatio||1,c=Math.floor(map.clientWidth*dpr/N),g=Math.max(1,Math.round(dpr*.75));if(!c||c===cell)return;cell=c;
+  const paths={};
+  for(let i=0;i<PAIRS.length;i++){const k=PAIRS[i];if(!k)continue;const o=Math.min(1,.12+Math.abs(k)/170).toFixed(2),key=(k<0?'currentColor':'#f2360d')+'" fill-opacity="'+o;(paths[key]??=[]).push(`M${i%N*c} ${(i/N|0)*c}h${c-g}v${c-g}h${g-c}z`)}
+  const size=N*c;
+  map.innerHTML=`<svg viewBox="0 0 ${size} ${size}" style="width:${size/dpr}px;height:${size/dpr}px" shape-rendering="crispEdges">${Object.entries(paths).map(([k,d])=>`<path fill="${k}" d="${d.join('')}"/>`).join('')}<g id="mark"><path fill="none" stroke="currentColor" stroke-width="${4*g}" d="M${-g} ${-g}h${c+g}v${c+g}h${-c-g}z"/><path fill="none" stroke="#f2360d" stroke-width="${2*g}" d="M${-g} ${-g}h${c+g}v${c+g}h${-c-g}z"/></g></svg>`;
+  mark()};
+const mark=()=>$('mark')?.setAttribute('transform',`translate(${R*cell} ${L*cell})`);
+
+// Outline as line segments. Only used to find the edge of the field, never drawn.
+const STEP=8,LOW=-1000,HIGH=3200,ROWS=(HIGH-LOW)/STEP;
+const flat=d=>{const out=[];let x=0,y=0,sx=0,sy=0;const line=(a,b)=>{if(b!==y)out.push([x,y,a,b]);x=a;y=b};
+  for(const [,c,n] of d.matchAll(/([MLHVQZ])([^MLHVQZ]*)/g)){const v=(n.match(/-?\d+/g)||[]).map(Number);
+    if(c==='M'){[x,y]=v;sx=x;sy=y;for(let i=2;i<v.length;i+=2)line(v[i],v[i+1])}
+    else if(c==='L')for(let i=0;i<v.length;i+=2)line(v[i],v[i+1]);
+    else if(c==='H')v.forEach(a=>line(a,y));else if(c==='V')v.forEach(b=>line(x,b));
+    else if(c==='Q')for(let i=0;i<v.length;i+=4){const x0=x,y0=y;for(let t=1;t<=12;t++){const u=t/12,w=1-u;line(w*w*x0+2*w*u*v[i]+u*u*v[i+2],w*w*y0+2*w*u*v[i+1]+u*u*v[i+3])}}
+    else line(sx,sy)}
+  return out};
+// Outer edge of a letter for every row, seen from the gap. dir 1: right side, -1: left side.
+// Returned as distance in the direction of the gap, with the ink that lies behind it.
+const cache={};
+const side=(ch,dir)=>cache[ch+dir]??=(()=>{
+  const seg=flat(OUTLINES[ch][1]),e=[],ink=[];
+  for(let r=0;r<ROWS;r++){const y=LOW+(r+.5)*STEP,xs=[];
+    for(const [a,b,c,d] of seg)if((b<=y)!==(d<=y))xs.push([(a+(y-b)/(d-b)*(c-a))*dir,d>b?1:-1]);
+    xs.sort((p,q)=>q[0]-p[0]);
+    if(!xs.length){e.push(null);ink.push(0);continue}
+    let w=0,i=0;do{w+=xs[i][1];i++}while(w&&i<xs.length);
+    e.push(xs[0][0]);ink.push(xs[0][0]-xs[i-1][0])}
+  // Open forms such as c, e, s, a or E belong to the letter: close them with a straight
+  // line where the edge falls back behind a stroke end and comes out again further on.
+  const out=[...e],first=e.findIndex(v=>v!==null),end=e.length-1-[...e].reverse().findIndex(v=>v!==null),JUMP=90;
+  const close=(from,to,s)=>{for(let r=from;r!==to;r+=s){const n=r+s;
+    if(e[r]===null||(e[n]!==null&&e[r]-e[n]<JUMP))continue;
+    let best=null,slope=-Infinity;                 // tangent from the stroke end to the shape beyond
+    for(let q=n;q!==to+s;q+=s){if(e[q]===null)continue;const m=(e[q]-e[r])/Math.abs(q-r);
+      let back=false;for(let k=n;k!==q;k+=s)if(e[k]===null||e[k]<e[q]-JUMP){back=true;break}
+      if(back&&m>=slope){slope=m;best=q}}
+    if(best===null||slope<-6)continue;
+    for(let k=n;k!==best;k+=s){const v=e[r]+slope*Math.abs(k-r);if(out[k]===null||v>out[k]){out[k]=v;ink[k]=0}}}};
+  if(!/[ijy]/.test(ch)){close(first,end,1);close(end,first,-1)}
+  return {e:out,ink}})();
+// Up to cap height only where both facing sides are that tall, otherwise up to x-height
+const tallRight=/[A-Zdfl0-9]/,tallLeft=/[A-Zbfhkl0-9]/;
+// The edge runs a little underneath the letter, which is painted on top as a true curve.
+const edge=(ch,dir,top)=>{const {e,ink}=side(ch,dir),a=-LOW/STEP,b=(top-LOW)/STEP,pts=[];
+  const under=r=>{const v=e[r];if(v===null)return null;if(!ink[r])return v;
+    let m=v;for(let k=r-2;k<=r+2;k++)if(e[k]!=null)m=Math.min(m,e[k]);
+    return Math.max(m-24,v-ink[r]*(m<v-60?1:.5))};
+  for(let r=a;r<b;r++){const v=under(r)??under(r-1)??0;pts.push([v*dir,(r-a)*STEP],[v*dir,(r-a+1)*STEP])}
+  return pts};
+const drawPair=()=>{
+  const a=CHARS[L],b=CHARS[R],k=PAIRS[L*N+R],on=$('kern').checked,[wa,pa]=OUTLINES[a],[wb,pb]=OUTLINES[b],adv=wa+(on?k:0);
+  const top=tallRight.test(a)&&tallLeft.test(b)?CAP:XH,w=Math.max(6000,adv+wb+300),h=w*41/60,x0=(w-adv-wb)/2,base=(h-4100)/2+3040;
+  const l=edge(a,1,top),r=edge(b,-1,top).map(([x,y])=>[x+adv,y]).reverse();
+  const field=l.concat(r).map(([x,y])=>x.toFixed(1)+','+y).join(' ');
+  const rule=y=>`<path d="M${-x0} ${y}h${w}" stroke="currentColor" stroke-opacity=".45" vector-effect="non-scaling-stroke"/>`;
+  $('draw').setAttribute('viewBox',`0 0 ${w} ${h}`);
+  $('draw').innerHTML=`<g transform="translate(${x0} ${base}) scale(1 -1)"><polygon fill="#f2360d" points="${field}"/>${rule(0)+rule(XH)+rule(CAP)}<path fill="currentColor" d="${pa}"/><path fill="currentColor" d="${pb}" transform="translate(${adv} 0)"/></g>`;
+  const t=Math.ceil(Math.abs(k)/4-.5);
+  $('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
+const pick=(l,r)=>{L=l;R=r;$('a').value=CHARS[l];$('b').value=CHARS[r];mark();drawPair()};
+const at=e=>{const b=map.firstElementChild.getBoundingClientRect(),f=v=>Math.min(N-1,Math.max(0,Math.floor(v*N))),l=f((e.clientY-b.top)/b.height),r=f((e.clientX-b.left)/b.width);if(l!==L||r!==R)pick(l,r)};
+map.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')at(e)});map.addEventListener('click',at);
+map.addEventListener('keydown',e=>{const d={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];if(d){e.preventDefault();pick((L+d[0]+N)%N,(R+d[1]+N)%N)}});
+for(const i of['a','b']){$(i).addEventListener('focus',()=>$(i).select());$(i).addEventListener('input',()=>{const n=CHARS.indexOf($(i).value);if($(i).value&&n>=0)i==='a'?pick(n,R):pick(L,n);else if($(i).value)$('say').textContent=T.only})}
+$('kern').addEventListener('input',drawPair);
+const theme=()=>{const dark=getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)';$('key').textContent=T.key[dark?0:1]};
+const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
+
+// Features
+const feats=[[T.feats[0],'tnum','11:47 → 70:14',1],[T.feats[1],'zero','B0O 2070',1],[T.feats[2],'frac','1/2 17/32 3/4',1],[T.feats[3],'case','(A–B) «HI» @H',1],[T.feats[4],'ss01','Illicit will',1],[T.feats[5],'ss02','Il1 1174',1],[T.feats[8],'ss03','Жълтата дюля',1],[T.feats[9],'ss04','Љубазан, бео',1],[T.feats[6],'sups','x2 + y10',0],[T.feats[7],'subs','H2O C6',0]];
+$('feat').innerHTML=feats.map(f=>`<button aria-pressed="${!!f[3]}">${f[0]}<i></i><span lang="en">${esc(f[2])}</span></button>`).join('');
+[...$('feat').children].forEach((b,i)=>{const show=()=>{const on=b.getAttribute('aria-pressed')==='true';b.querySelector('i').textContent=`${feats[i][1]}, ${on?T.on:T.off}`;b.querySelector('span').style.fontFeatureSettings=`"${feats[i][1]}" ${+on}`};b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');show()};show()});
+
+// Languages
+const langs=[['Deutsch','de','Falsches Üben von Xylophonmusik quält jeden größeren Zwerg'],['English','en','The quick brown fox jumps over the lazy dog'],['Français','fr','Dès Noël où un zéphyr haï me vêt de glaçons würmiens'],['Íslenska','is','Kæmi ný öxi hér, ykist þjófum nú bæði víl og ádrepa'],['Polski','pl','Pchnąć w tę łódź jeża lub ośm skrzyń fig'],['Čeština','cs','Příliš žluťoučký kůň úpěl ďábelské ódy'],['Magyar','hu','Árvíztűrő tükörfúrógép'],['Türkçe','tr','Pijamalı hasta yağız şoföre çabucak güvendi'],['Tiếng Việt','vi','Mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền'],['Українська','uk','Жебракують філософи при ґанку церкви в Гадячі, ще й шатро їхнє п’яне знаємо'],['Български','bg','Жълтата дюля беше щастлива, че пухът, който цъфна, замръзна като гьон'],['Српски','sr','Љубазни фењерџија чађавог лица хоће да ми покаже штос'],['Қазақша','kk','Барлық адамдар тумысынан азат және қадір-қасиеті мен құқықтары тең'],['Ελληνικά','el','Ξεσκεπάζω την ψυχοφθόρα βδελυγμία']];
+$('langs').innerHTML=langs.map(l=>`<button class="chip" lang="${l[1]}">${l[0]}</button>`).join('');
+$('line').innerHTML=langs.map(l=>`<span lang="${l[1]}">${esc(l[2])}</span>`).join('');
+const lang=i=>{[...$('line').children].forEach((s,n)=>s.classList.toggle('on',n===i));press($('langs'),$('langs').children[i])};
+[...$('langs').children].forEach((b,i)=>b.onclick=()=>lang(i));
+// Starts with the language of the page, else with Vietnamese
+const own=langs.findIndex(l=>l[1]===T.lang);lang(own>1?own:8);
+
+// Language menu: closes on Escape and on a click elsewhere
+const menu=document.querySelector('.lng');
+addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
+menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.firstElementChild.focus()}});
+
+// Language search, data from languages.js: [name in the page language, own name, English, script or '', missing letters]
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[đłı]/g,c=>({đ:'d',ł:'l',ı:'i'})[c]);
+const find=()=>{const q=fold($('find').value.trim()),box=$('found');
+  if(!q){box.innerHTML=`<p>${T.count}</p>`;return}
+  const at=l=>{const s=l.slice(0,3).map(fold);return s.some(x=>x===q)?0:s.some(x=>x.startsWith(q))?1:s.some(x=>x.split(/[^\p{L}]+/u).some(w=>w.startsWith(q)))?2:9};
+  const hits=LANGS.map(l=>[at(l),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1][0].localeCompare(b[1][0],T.lang)).slice(0,3);
+  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}.`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`};
+$('find').addEventListener('input',find);find();
+
+// Characters
+const show=(c,b)=>{$('big').textContent=c;$('name').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');press($('grid'),b)};
+const set=(n,b)=>{$('grid').innerHTML=[...GLYPHS[n]].map(c=>`<button>${esc(c)}</button>`).join('');$('grid').scrollTop=0;press($('sets'),b);const g=$('grid').children;const s=Math.max(0,[...GLYPHS[n]].indexOf({Latin:'g',Greek:'ξ',Cyrillic:'Ж'}[n]||'&'));show(g[s].textContent,g[s])};
+const sets=Object.keys(GLYPHS);
+$('sets').innerHTML=sets.map((n,i)=>`<button class="chip">${T.sets[i]}</button>`).join('');
+[...$('sets').children].forEach((b,i)=>b.onclick=()=>set(sets[i],b));set('Latin',$('sets').children[0]);
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.textContent,b)});
+
+// Donation links. Both buttons are always shown.
+const KOFI='https://ko-fi.com/stkoch';
+const PAYPAL='https://www.paypal.com/paypalme/sehrsehr';
+$('kofi').href=KOFI;$('pp').href=PAYPAL;
+$('dl').addEventListener('click',()=>$('thanks').textContent=T.thanks);
+
+$('mail').href='mailto:'+['line','meter.sarl'].join('@');
+
+paint();theme();drawMap();drawPair();
+const ro=new ResizeObserver(drawMap);ro.observe(map);
+}</script>
+</body></html>

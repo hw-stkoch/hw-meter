@@ -1,0 +1,17 @@
+name: A letter looks wrong
+description: Shape, accent or spacing of a character
+body:
+  - type: input
+    id: character
+    attributes: {label: Character or word}
+    validations: {required: true}
+  - type: input
+    id: language
+    attributes: {label: Language}
+  - type: textarea
+    id: problem
+    attributes: {label: What is wrong, description: "A screenshot or a photo of a good example helps."}
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes: {label: Program and system, placeholder: "InDesign 2026, macOS"}
