@@ -77,7 +77,8 @@ for f in sorted(pathlib.Path("src/text").glob("*.json")):
         out.append([n[0], own, "" if n[1] == n[0] else n[1], script, miss])
     out.sort(key=lambda r: r[0])
     used = {s: capital(scripts.get(s, sen[s]), loc) for s in sorted({r[3] for r in out} - {""})}
-    pathlib.Path(f"public{page['path']}languages.js").write_text(
+    folder = pathlib.Path(f"public{page['path']}"); folder.mkdir(exist_ok=True)
+    (folder / "languages.js").write_text(
         "// Language data: Unicode CLDR, © Unicode, Inc., Unicode License V3, https://www.unicode.org/license.txt\n"
         "// Written by tools/languages.py\n"
         f"const SCRIPTS={dump(used)};\nconst LANGS=[\n" + ",\n".join(map(dump, out)) + "];\n", encoding="utf-8")

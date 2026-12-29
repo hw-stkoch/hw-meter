@@ -8,8 +8,8 @@ The translations were made with Claude, an AI model. No native speaker has read 
 
 | Status | Languages |
 | --- | --- |
-| Online, not yet read by a native speaker | [French](https://meter.sarl/fr/), [Spanish](https://meter.sarl/es/), [Portuguese (Brazil)](https://meter.sarl/pt/), [Italian](https://meter.sarl/it/), [Dutch](https://meter.sarl/nl/), [Polish](https://meter.sarl/pl/), [Czech](https://meter.sarl/cs/), [Ukrainian](https://meter.sarl/uk/), [Swedish](https://meter.sarl/sv/), [Danish](https://meter.sarl/da/), [Norwegian](https://meter.sarl/no/), [Romanian](https://meter.sarl/ro/), [Slovak](https://meter.sarl/sk/), [Croatian](https://meter.sarl/hr/), [Indonesian](https://meter.sarl/id/), [Russian](https://meter.sarl/ru/) |
-| Waiting for a reader before going online | [Bulgarian](website/src/text/bg.json), [Finnish](website/src/text/fi.json), [Greek](website/src/text/el.json), [Hungarian](website/src/text/hu.json), [Turkish](website/src/text/tr.json), [Vietnamese](website/src/text/vi.json) |
+| Online, not yet read by a native speaker | [French](https://meter.sarl/fr/), [Spanish](https://meter.sarl/es/), [Portuguese (Brazil)](https://meter.sarl/pt/), [Italian](https://meter.sarl/it/), [Dutch](https://meter.sarl/nl/), [Polish](https://meter.sarl/pl/), [Czech](https://meter.sarl/cs/), [Ukrainian](https://meter.sarl/uk/), [Swedish](https://meter.sarl/sv/), [Danish](https://meter.sarl/da/), [Norwegian](https://meter.sarl/no/), [Romanian](https://meter.sarl/ro/), [Slovak](https://meter.sarl/sk/), [Croatian](https://meter.sarl/hr/), [Indonesian](https://meter.sarl/id/), [Russian](https://meter.sarl/ru/), [Arabic](https://meter.sarl/ar/), [Hebrew](https://meter.sarl/he/), [Hindi](https://meter.sarl/hi/), [Chinese (Simplified)](https://meter.sarl/zh/), [Japanese](https://meter.sarl/ja/), [Korean](https://meter.sarl/ko/) |
+| Waiting for a reader before going online | [Amharic](website/src/text/am.json), [Bulgarian](website/src/text/bg.json), [Finnish](website/src/text/fi.json), [Greek](website/src/text/el.json), [Hungarian](website/src/text/hu.json), [Turkish](website/src/text/tr.json), [Vietnamese](website/src/text/vi.json) |
 
 Each language is one file in [`website/src/text/`](website/src/text). Open an issue with the sentence and your better version, or edit the file and open a pull request.
 
@@ -23,6 +23,8 @@ What matters:
 ## Add a language
 
 Copy `website/src/text/en.json`, name it after your language code and translate it. Set `lang`, `name` and `path`. Check first at [meter.sarl](https://meter.sarl/#languages) that HW Meter has all letters of your language.
+
+Some pages use letters HW Meter does not have yet. They are set in Noto Sans, matched in weight, and say so.
 
 ## Look at the letters
 
