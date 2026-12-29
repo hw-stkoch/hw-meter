@@ -1,6 +1,5 @@
 {
  "lang": "zh-Hans",
- "partner": "NotoSansSC",
  "css": "h1,h2,#get h2{line-height:1.2}\n",
  "title": "HW Meter：支持拉丁、西里尔和希腊字母的免费字体",
  "description": "用同一款字体排波兰语、乌克兰语和希腊语。HW Meter 是可变字体，免费使用，由 st koch 绘制。先试用，再免费下载。",
@@ -23,7 +22,7 @@
  "slnt": "倾斜",
  "size": "字号",
  "auto": "视觉字号随字号变化",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "07:41 的列车，从 Łódź 经 Київ 开往 Αθήνα",
  "your_text": "你的文字",
  "weights_h": "从低语到呐喊",
  "weights_p": "所有字重都在一个文件里。点一行，就能在上面用它继续写。",
@@ -56,17 +55,17 @@
   "presets": [
    [
     "标题",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "07:41 的列车，从 Łódź 经 Київ 开往 Αθήνα",
     600
    ],
    [
     "极细",
-    "Snow on the northern line",
+    "北方线路上的雪，Tromsø",
     100
    ],
    [
     "特粗",
-    "Quartz & black velvet",
+    "石英与黑丝绒，Kraków",
     900
    ],
    [
@@ -78,21 +77,21 @@
    ],
    [
     "小字",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "14 站台，07:41，途经 Zürich HB、Łódź Fabryczna、Kraków、Praha hl. n. 和 Київ。出站前请保管好您的车票（1174–07 号）。",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "北方线路上的雪，Tromsø",
+   "小雨，Reykjavík",
+   "安静的站台，Aarhus",
+   "开往 Київ 的列车恢复运行",
+   "早上好，Αθήνα",
+   "七十一公里，Łódź",
+   "粗体字跑得快，București",
+   "重型货物，İstanbul",
+   "石英与黑丝绒，Kraków"
   ],
   "fixed": "仅固定边距",
   "fits": "已经合适",
@@ -129,7 +128,8 @@
   "script": "还不行。所用文字：",
   "count": "输入语言名称，例如豪萨语或鞑靼语",
   "none": "我的列表里没有这种语言。写信给我，我来查一查。",
-  "lang": "zh-Hans"
+  "lang": "zh-Hans",
+  "stop": "。"
  },
  "name": "简体中文",
  "path": "/zh/",

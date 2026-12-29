@@ -1,7 +1,6 @@
 {
  "lang": "ar",
  "dir": "rtl",
- "partner": "NotoSansArabic",
  "css": "h1,h2,#get h2{line-height:1.35}#say,.note,small{line-height:1.6}\n",
  "title": "HW Meter: خط حرّ للاتينية والسيريلية واليونانية",
  "description": "البولندية والأوكرانية واليونانية بخط واحد. HW Meter خط متغيّر وحرّ من رسم st koch. يمكن تجربته وتنزيله مجانًا.",
@@ -24,7 +23,7 @@
  "slnt": "الميل",
  "size": "الحجم",
  "auto": "الحجم البصري يتبع حجم الخط",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "قطار 07:41 من Łódź إلى Αθήνα عبر Київ",
  "your_text": "نصّك",
  "weights_h": "من الهمس إلى الصراخ",
  "weights_p": "كل الأوزان في ملف واحد. النقر على سطر يتيح متابعة الكتابة به في الأعلى.",
@@ -57,17 +56,17 @@
   "presets": [
    [
     "عنوان",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "قطار 07:41 من Łódź إلى Αθήνα عبر Київ",
     600
    ],
    [
     "رفيع كالشعرة",
-    "Snow on the northern line",
+    "ثلج على خط الشمال نحو Tromsø",
     100
    ],
    [
     "سميك جدًا",
-    "Quartz & black velvet",
+    "كوارتز ومخمل أسود في Kraków",
     900
    ],
    [
@@ -79,21 +78,21 @@
    ],
    [
     "نص صغير",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "الرصيف 14، الساعة 07:41، عبر Zürich HB ثم Łódź Fabryczna ثم Praha hl. n. ثم Київ. يُرجى الاحتفاظ بالتذكرة رقم 1174 حتى مغادرة المحطة.",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "ثلج على خط الشمال نحو Tromsø",
+   "مطر خفيف في Reykjavík",
+   "رصيف هادئ في Aarhus",
+   "عادت القطارات إلى Київ",
+   "صباح الخير يا Αθήνα",
+   "واحد وسبعون كيلومترًا إلى Łódź",
+   "الخط العريض يسافر سريعًا إلى București",
+   "بضائع ثقيلة إلى İstanbul",
+   "كوارتز ومخمل أسود في Kraków"
   ],
   "fixed": "هوامش ثابتة فقط",
   "fits": "مناسب كما هو",

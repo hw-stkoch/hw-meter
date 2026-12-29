@@ -1,6 +1,5 @@
 {
  "lang": "hi",
- "partner": "NotoSansDevanagari",
  "css": "h1,h2,#get h2{line-height:1.3}\n",
  "title": "HW Meter: लैटिन, सिरिलिक और ग्रीक के लिए मुफ़्त फ़ॉन्ट",
  "description": "पोलिश, यूक्रेनी और ग्रीक एक ही फ़ॉन्ट में। HW Meter एक मुफ़्त वेरिएबल फ़ॉन्ट है, जिसे st koch ने बनाया है। आज़माइए और मुफ़्त डाउनलोड कीजिए।",
@@ -23,7 +22,7 @@
  "slnt": "झुकाव",
  "size": "साइज़",
  "auto": "ऑप्टिकल साइज़ फ़ॉन्ट साइज़ के साथ बदले",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "07:41 की ट्रेन Łódź से Київ होते हुए Αθήνα तक",
  "your_text": "आपका टेक्स्ट",
  "weights_h": "फुसफुसाहट से पुकार तक",
  "weights_p": "हर मोटाई एक ही फ़ाइल में है। किसी पंक्ति पर क्लिक कीजिए और ऊपर उसी में लिखते रहिए।",
@@ -56,17 +55,17 @@
   "presets": [
    [
     "शीर्षक",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "07:41 की ट्रेन Łódź से Київ होते हुए Αθήνα तक",
     600
    ],
    [
     "सबसे पतला",
-    "Snow on the northern line",
+    "उत्तरी लाइन पर बर्फ़, Tromsø",
     100
    ],
    [
     "सबसे मोटा",
-    "Quartz & black velvet",
+    "स्फटिक और काला मख़मल, Kraków",
     900
    ],
    [
@@ -78,21 +77,21 @@
    ],
    [
     "छोटा टेक्स्ट",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "प्लेटफ़ॉर्म 14, 07:41, Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. और Київ होते हुए। स्टेशन से बाहर जाने तक कृपया अपना टिकट (नं. 1174–07) सँभालकर रखें।",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "उत्तरी लाइन पर बर्फ़, Tromsø",
+   "हल्की बारिश, Reykjavík",
+   "Aarhus में एक शांत प्लेटफ़ॉर्म",
+   "Київ की ट्रेनें फिर चल पड़ीं",
+   "सुप्रभात, Αθήνα",
+   "Łódź इकहत्तर किलोमीटर",
+   "मोटे अक्षर तेज़ चलते हैं, București",
+   "भारी माल, İstanbul",
+   "स्फटिक और काला मख़मल, Kraków"
   ],
   "fixed": "सिर्फ़ तय हाशिए",
   "fits": "पहले से ठीक",
@@ -129,7 +128,8 @@
   "script": "अभी नहीं। लिपि:",
   "count": "किसी भाषा का नाम लिखिए, जैसे हौसा या तातार",
   "none": "यह भाषा मेरी सूची में नहीं है। मुझे लिखिए, जाँच हो जाएगी।",
-  "lang": "hi"
+  "lang": "hi",
+  "stop": "।"
  },
  "name": "हिन्दी",
  "path": "/hi/",

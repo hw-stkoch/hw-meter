@@ -1,6 +1,5 @@
 {
  "lang": "ko",
- "partner": "NotoSansKR",
  "css": "h1,h2,#get h2{line-height:1.2}body{word-break:keep-all;overflow-wrap:break-word}\n",
  "title": "HW Meter: 라틴, 키릴, 그리스 문자를 위한 무료 글꼴",
  "description": "폴란드어, 우크라이나어, 그리스어를 한 글꼴로 조판하세요. HW Meter는 st koch가 그린 무료 가변 글꼴입니다. 써 보고 무료로 내려받으세요.",
@@ -23,7 +22,7 @@
  "slnt": "기울기",
  "size": "크기",
  "auto": "옵티컬 사이즈를 글자 크기에 맞추기",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "07:41 기차, Łódź에서 Київ를 거쳐 Αθήνα까지",
  "your_text": "내 글",
  "weights_h": "속삭임부터 외침까지",
  "weights_p": "모든 굵기가 파일 하나에 들어 있어요. 줄을 누르면 위에서 그 굵기로 이어서 쓸 수 있습니다.",
@@ -56,17 +55,17 @@
   "presets": [
    [
     "제목",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "07:41 기차, Łódź에서 Київ를 거쳐 Αθήνα까지",
     600
    ],
    [
     "가장 가늘게",
-    "Snow on the northern line",
+    "북쪽 노선에 내린 눈, Tromsø",
     100
    ],
    [
     "가장 굵게",
-    "Quartz & black velvet",
+    "수정과 검은 벨벳, Kraków",
     900
    ],
    [
@@ -78,21 +77,21 @@
    ],
    [
     "작은 글자",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "14번 승강장, 07:41 출발. Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n., Київ에 정차합니다. 역을 나가실 때까지 승차권(1174–07호)을 보관해 주세요.",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "북쪽 노선에 내린 눈, Tromsø",
+   "약한 비, Reykjavík",
+   "조용한 승강장, Aarhus",
+   "Київ행 열차 운행 재개",
+   "좋은 아침, Αθήνα",
+   "Łódź까지 칠십일 킬로미터",
+   "굵은 글자는 빨리 달려요, București",
+   "무거운 화물, İstanbul",
+   "수정과 검은 벨벳, Kraków"
   ],
   "fixed": "고정 여백만",
   "fits": "이미 잘 맞음",

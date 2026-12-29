@@ -24,7 +24,7 @@ What matters:
 
 Copy `website/src/text/en.json`, name it after your language code and translate it. Set `lang`, `name` and `path`. Check first at [meter.sarl](https://meter.sarl/#languages) that HW Meter has all letters of your language.
 
-Some pages use letters HW Meter does not have yet. They are set in Noto Sans, matched in weight, and say so.
+Some pages use letters HW Meter does not have yet. They are set in Noto Sans, matched in size and weight, and say so.
 
 ## Look at the letters
 

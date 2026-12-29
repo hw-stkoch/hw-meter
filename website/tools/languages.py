@@ -1,6 +1,7 @@
 """Writes languages.js for every language of the website: which languages HW Meter can write.
 
-Usage: python3 tools/languages.py FONT.ttf CLDR-MISC-FULL CLDR-LOCALENAMES-FULL
+Usage: python3 tools/languages.py FONT.ttf CLDR-MISC-FULL CLDR-LOCALENAMES-FULL [DRAFTS]
+DRAFTS, for example ar,he, includes these drafts for a preview.
 The two folders are the unpacked npm packages cldr-misc-full and cldr-localenames-full.
 Needs fontTools. Only checks that the letters exist, not their form or spacing.
 """
@@ -10,6 +11,7 @@ from fontTools.ttLib import TTFont
 
 cmap = set(TTFont(sys.argv[1]).getBestCmap())
 misc, names = (pathlib.Path(p) / "main" for p in sys.argv[2:4])
+drafts = sys.argv[4].split(",") if len(sys.argv) > 4 else []
 load = lambda p: json.loads(p.read_text(encoding="utf-8"))
 def table(loc, what):
     p = names / loc / f"{what}.json"
@@ -68,7 +70,7 @@ def capital(s, loc):
 dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 for f in sorted(pathlib.Path("src/text").glob("*.json")):
     page = load(f)
-    if page.get("draft"): continue
+    if page.get("draft") and f.stem not in drafts: continue
     loc = f.stem; names_, scripts = table(loc, "languages"), table(loc, "scripts")
     out = []
     for lang, first, main, own, script, miss in rows:
@@ -77,8 +79,7 @@ for f in sorted(pathlib.Path("src/text").glob("*.json")):
         out.append([n[0], own, "" if n[1] == n[0] else n[1], script, miss])
     out.sort(key=lambda r: r[0])
     used = {s: capital(scripts.get(s, sen[s]), loc) for s in sorted({r[3] for r in out} - {""})}
-    folder = pathlib.Path(f"public{page['path']}"); folder.mkdir(exist_ok=True)
-    (folder / "languages.js").write_text(
+    pathlib.Path(f"public{page['path']}languages.js").write_text(
         "// Language data: Unicode CLDR, © Unicode, Inc., Unicode License V3, https://www.unicode.org/license.txt\n"
         "// Written by tools/languages.py\n"
         f"const SCRIPTS={dump(used)};\nconst LANGS=[\n" + ",\n".join(map(dump, out)) + "];\n", encoding="utf-8")

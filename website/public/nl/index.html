@@ -43,6 +43,12 @@
 <link rel="preload" href="/data.js" as="script">
 <style>
 @font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Names";src:url(/partner/name-ar-fd874401.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+627-629,U+631,U+639,U+644,U+64A}
+@font-face{font-family:"Names";src:url(/partner/name-he-fadab495.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+5D1,U+5D9,U+5E2,U+5E8,U+5EA}
+@font-face{font-family:"Names";src:url(/partner/name-hi-de83344b.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+926,U+928,U+939,U+93F-940,U+94D}
+@font-face{font-family:"Names";src:url(/partner/name-ja-44743eab.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+65E5,U+672C,U+8A9E}
+@font-face{font-family:"Names";src:url(/partner/name-ko-f2b77274.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+AD6D,U+C5B4,U+D55C}
+@font-face{font-family:"Names";src:url(/partner/name-zh-7573cfa6.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+4E2D,U+4F53,U+6587,U+7B80}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -60,12 +66,10 @@ header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:10px 
 header b{font-weight:600;margin-inline-end:auto}
 header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}header a:hover{text-decoration:underline;text-underline-offset:4px}
 .lng{position:relative;font-size:16px}.lng summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;white-space:nowrap}.lng summary::-webkit-details-marker{display:none}.lng[open] svg{transform:rotate(180deg)}
-.lng nav{position:absolute;z-index:9;inset-inline-end:0;top:100%;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;width:max-content;padding:10px 24px;border:1px solid var(--line);border-radius:24px;background:var(--bg)}.lng [aria-current]{font-weight:600}
+.lng nav{position:absolute;z-index:9;inset-inline-end:0;top:100%;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;width:max-content;padding:10px 24px;border:1px solid var(--line);border-radius:24px;background:var(--bg)}.lng [aria-current]{font-weight:600}.lng:not([open]) nav{display:none}.lng nav a{font-family:"HW Meter",Names,Helvetica,Arial,sans-serif}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;text-decoration:none}
 .btn:hover{background:var(--red);color:#000}
 .give{display:flex;flex-wrap:wrap;gap:12px}
-/* Numbers and samples keep their direction on pages that run from right to left */
-[dir=rtl] :is(.stats dt,.weights span,.weights small,.feat span){text-align:right}
 /* Large text always gets the display cut, also where the browser does not set it by itself */
 #word,h1,h2,#big,footer div{font-variation-settings:"opsz" 32}
 .hero{padding-top:clamp(20px,3vw,40px)}
@@ -98,7 +102,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--red);margin:0}
 .pair{display:grid;grid-template-columns:1.12fr 1fr;gap:32px clamp(24px,4vw,64px);margin-top:28px;align-items:start}
 .pair svg{display:block;width:100%;height:auto}#map{aspect-ratio:1;cursor:crosshair;touch-action:manipulation}#map svg{width:auto;height:auto}
 #a,#b{width:58px;height:52px;text-align:center;font-size:24px;border:1px solid var(--ink);background:none;border-radius:99px}
-#note{display:grid}#note>span{grid-area:1/1;visibility:hidden}#note>.on{visibility:visible}.range{white-space:nowrap}#say{font-weight:600;font-size:20px;margin:0 0 14px}
+#note{display:grid}#note>span{grid-area:1/1;visibility:hidden}#note>.on{visibility:visible}.range,output,.miss{direction:ltr;unicode-bidi:isolate}.range{white-space:nowrap}#say{font-weight:600;font-size:20px;margin:0 0 14px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:36px}
 .feat button{text-align:start;background:none;border:0;border-top:1px solid var(--line);padding:12px 0 18px;cursor:pointer}
 .feat i{font-style:normal;float:inline-end;font-size:14px;color:var(--soft)}.feat [aria-pressed=true] i{color:light-dark(#c92a07,#ff6a45);font-weight:600}
@@ -115,37 +119,30 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--red);margin:0}
 #get .btn:hover{background:#fff;color:#000}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:32px 48px;margin-top:40px}.cols h3{margin:0 0 8px;font-size:22px;line-height:1.2;font-weight:600}.cols p{max-width:32em;margin-bottom:18px}
 #thanks{padding-top:16px}
-footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);font-weight:600;line-height:1;margin-inline-start:-.05em;white-space:nowrap}footer p{margin-top:28px}footer a{white-space:nowrap}
+footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);font-weight:600;line-height:1;margin-inline-start:-.05em;white-space:nowrap}footer p{margin-top:28px}footer a{white-space:nowrap;unicode-bidi:isolate}
 @media(max-width:820px){.ctl,.stats{grid-template-columns:1fr 1fr}.pair,.over{grid-template-columns:1fr}}
 @media(max-width:599px){.grow{font-size:54px}}
 @media(max-width:560px){header a{font-size:14px}header{gap:0 10px}header b{order:-3}header::before{content:"";order:-1;flex:0 0 100%;height:0;margin-top:-4px}header .lng{order:-2}.intro,.cols,.feat{grid-template-columns:1fr}.weights button{grid-template-columns:1fr;gap:0}#big{font-size:130px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@font-face{font-family:"Names";src:url(/partner/NotoSansArabic-name-e1cde24c.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+627,U+628,U+629,U+631,U+639,U+644,U+64A}
-@font-face{font-family:"Names";src:url(/partner/NotoSansHebrew-name-f23d82e9.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+5D1,U+5D9,U+5E2,U+5E8,U+5EA}
-@font-face{font-family:"Names";src:url(/partner/NotoSansDevanagari-name-f948cbf8.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+926,U+928,U+939,U+93F,U+940,U+94D}
-@font-face{font-family:"Names";src:url(/partner/NotoSansJP-name-90405a7f.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+65E5,U+672C,U+8A9E}
-@font-face{font-family:"Names";src:url(/partner/NotoSansKR-name-adde5fdd.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+AD6D,U+C5B4,U+D55C}
-@font-face{font-family:"Names";src:url(/partner/NotoSansSC-name-75d50454.woff2) format("woff2");font-weight:400 600;font-display:block;unicode-range:U+4E2D,U+4F53,U+6587,U+7B80}
-.lng nav{font-family:"HW Meter",Partner,Names,sans-serif}
 </style></head><body>
 <header><b>HW Meter</b><a href="#try">Proberen</a><a href="#spacing">Ruimte</a><a href="#features">Extra’s</a><a href="#languages">Talen</a><a href="#get">Download</a><details class="lng"><summary>Nederlands<svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><nav><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/cs/" lang="cs" hreflang="cs">Čeština</a><a href="/da/" lang="da" hreflang="da">Dansk</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/hr/" lang="hr" hreflang="hr">Hrvatski</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/nl/" lang="nl" hreflang="nl" aria-current="page">Nederlands</a><a href="/no/" lang="nb" hreflang="nb">Norsk</a><a href="/pl/" lang="pl" hreflang="pl">Polski</a><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ro/" lang="ro" hreflang="ro">Română</a><a href="/sk/" lang="sk" hreflang="sk">Slovenčina</a><a href="/sv/" lang="sv" hreflang="sv">Svenska</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/uk/" lang="uk" hreflang="uk">Українська</a><a href="/he/" lang="he" hreflang="he">עברית</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav></details></header>
 <main>
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Eén lettertype.</h1><div><p>Ik ben st koch en ik teken HW Meter. Daarmee schrijf je Pools, Oekraïens en Grieks zonder van lettertype te wisselen. Nederlands, Turks en Vietnamees kunnen ook. Gebruik hem voor schermen, boeken en borden, van flinterdun tot lekker vet.</p><a class="btn" href="#get">HW Meter gratis downloaden</a></div></div>
 <div class="fit"><div id="word" dir="ltr" role="img" aria-label="international, gezet van dun tot zwart"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt dir="ltr">1066</dt><dd>tekens</dd></div><div><dt dir="ltr">100–900</dt><dd>gewichten, traploos</dd></div><div><dt dir="ltr">3</dt><dd>variabele assen: gewicht, optische grootte, helling</dd></div><div><dt dir="ltr">3</dt><dd>schriften: Latijn, Cyrillisch, Grieks</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>tekens</dd></div><div><dt><bdi dir="ltr">100–900</bdi></dt><dd>gewichten, traploos</dd></div><div><dt>3</dt><dd>variabele assen: gewicht, optische grootte, helling</dd></div><div><dt>3</dt><dd>schriften: Latijn, Cyrillisch, Grieks</dd></div></dl>
 </section>
 
 <section class="band" id="try">
 <h2>Toe maar, schrijf iets</h2>
 <div class="ctl">
-<div><label for="wght">Gewicht <output dir="ltr" id="o-wght"></output></label><input type="range" id="wght" min="100" max="900" value="600"></div>
-<div><label for="opsz">Optische grootte <output dir="ltr" id="o-opsz"></output></label><input type="range" id="opsz" min="14" max="32" step="0.5" value="32"></div>
-<div><label for="slnt">Helling <output dir="ltr" id="o-slnt"></output></label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"></div>
-<div><label for="size">Grootte <output dir="ltr" id="o-size"></output></label><input type="range" id="size" min="12" max="200" value="96"></div>
+<div><label for="wght">Gewicht <output id="o-wght"></output></label><input type="range" id="wght" min="100" max="900" value="600"></div>
+<div><label for="opsz">Optische grootte <output id="o-opsz"></output></label><input type="range" id="opsz" min="14" max="32" step="0.5" value="32"></div>
+<div><label for="slnt">Helling <output id="o-slnt"></output></label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"></div>
+<div><label for="size">Grootte <output id="o-size"></output></label><input type="range" id="size" min="12" max="200" value="96"></div>
 </div>
 <label class="tick" for="auto"><input type="checkbox" id="auto" checked>Optische grootte volgt de grootte</label>
-<div class="grow" id="grow" dir="ltr" data-text="Ritme reist: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10"><textarea id="text" rows="1" spellcheck="false" aria-label="Jouw tekst">Ritme reist: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10</textarea></div>
+<div class="grow" id="grow" data-text="Ritme reist: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10"><textarea id="text" dir="auto" rows="1" spellcheck="false" aria-label="Jouw tekst">Ritme reist: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10</textarea></div>
 <div class="row" id="presets"></div>
 </section>
 
@@ -155,11 +152,11 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <p>Een T en een o willen dichter bij elkaar staan dan twee H’s. Meestal worden alleen de lastige paren gecorrigeerd. Bij HW Meter is het wit tussen de letters voor elk paar regel voor regel gemeten. Zo blijft een woord rustig, welke letters elkaar er ook tegenkomen.</p>
 <div class="row" id="maps" style="margin-top:28px"></div>
 <div class="pair"><div>
-<svg id="draw" viewBox="0 0 6000 4100" role="img" aria-labelledby="say"></svg>
+<svg id="draw" direction="ltr" viewBox="0 0 6000 4100" role="img" aria-labelledby="say"></svg>
 <p id="say" aria-live="polite"></p>
-<div class="row"><input id="a" maxlength="1" value="T" aria-label="Linkerteken" autocomplete="off" autocapitalize="off"><input id="b" maxlength="1" value="o" aria-label="Rechterteken" autocomplete="off" autocapitalize="off"><label class="tick" for="kern"><input type="checkbox" id="kern" checked>Paarafstand</label></div>
+<div class="row" dir="ltr"><input id="a" maxlength="1" value="T" aria-label="Linkerteken" autocomplete="off" autocapitalize="off"><input id="b" maxlength="1" value="o" aria-label="Rechterteken" autocomplete="off" autocapitalize="off"><label class="tick" for="kern"><input type="checkbox" id="kern" checked>Paarafstand</label></div>
 <p class="note" style="margin-top:12px">In de twee velden kun je elk teken van het lettertype typen.</p>
-</div><div><div id="map" tabindex="0" role="application" aria-label="Kaart van 3.844 letterparen. Beweeg met de pijltjestoetsen."></div>
+</div><div><div id="map" dir="ltr" tabindex="0" role="application" aria-label="Kaart van 3.844 letterparen. Beweeg met de pijltjestoetsen."></div>
 <p class="note" id="note" style="margin-top:12px">Elk vakje is een paar: de rij is de linkerletter, de kolom de rechter, steeds <span id="range">A–Z, a–z, 0–9</span>. <span id="key"></span> schuiven naar elkaar toe, rode uit elkaar, lege passen al. Ga er met de muis overheen of gebruik de pijltjestoetsen. Je ziet het gewicht Regular.</p></div></div>
 </section>
 
@@ -168,14 +165,14 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band" id="languages"><h2>Voor alle tijden,<br>voor alle volkeren</h2><p>Dat is het motto van de Meterconventie, en ik vind het een mooie gedachte: een maat die van iedereen is. Zo’n letter wil ik van HW Meter maken. De letters zijn er al voor meer dan 460 talen. In 40 talen en Pinyin is hij gezet en gecontroleerd, ook met de dubbele accenten van het Vietnamees. Hier zijn er een paar:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Zit jouw taal erbij?</label><input id="find" type="search" placeholder="Typ een taal" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
-<section class="band"><h2>Alle tekens</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
+<section class="band"><h2>Alle tekens</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid" dir="ltr"></div></div></section>
 
 <section class="band" id="get"><h2>Neem hem mee.<br>Hij kost niets.</h2>
 <div class="cols"><div><h3>Voor jou</h3><p>In het pakket zitten het variabele font, 18 losse stijlen en een WOFF2-bestand voor je website. Je hoeft je niet aan te melden.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>HW Meter 0.5 downloaden</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: je mag hem ook voor betaald werk gebruiken.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Voor mij</h3><p>Ik wil verder tekenen aan HW Meter. De letters voor Hausa, Ewe en Tataars zijn er net bij gekomen. Mijn laptop is oud en ik zou graag een nieuwe kopen. Als je me daarbij steunt, maak je me blij.</p><div class="give"><a class="btn" id="kofi">Steun me op Ko-fi</a><a class="btn" id="pp">Steun me met PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div dir="ltr">HW Meter</div><p>Versie 0.5, december 2026. Getekend door st koch, <a href="https://hello---world.com">hello---world.com</a><br>Iets scheefs gevonden? Schrijf me: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Versie 0.5, december 2026. Getekend door st koch, <a href="https://hello---world.com">hello---world.com</a><br>Iets scheefs gevonden? Schrijf me: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/nl/languages.js"></script>
 <script>{
@@ -319,7 +316,7 @@ const pick=(l,r)=>{a=l;b=r;$('a').value=l;$('b').value=r;mark();drawPair()};
 const showMap=(n,keep)=>{const [c,p,t]=MAPS[n];mapSet=n;chars=[...c];N=chars.length;[...$('note').children].forEach((m,i)=>m.classList.toggle('on',i===n));map.setAttribute('aria-label',LABEL.replace(/3\D?844/,(N*N).toLocaleString(T.lang)));press($('maps'),$('maps').children[n]);if(!keep&&(!chars.includes(a)||!chars.includes(b)))[a,b]=p;drawMap();pick(a,b)};
 const LABEL=map.getAttribute('aria-label');
 // All four notes lie on top of each other, so the height never changes
-const NOTE=$('note').innerHTML;$('note').innerHTML=MAPS.map(([,,t],i)=>`<span${i?'':' class="on"'}>${NOTE.replace('id="key"','class="key"').replace(/<span id="range">.*?<\/span>(\.?)/,(_,dot)=>`<span class="range" dir="ltr">${esc(t)}</span>${t.endsWith('…')?'':dot}`)}</span>`).join('');
+const NOTE=$('note').innerHTML;$('note').innerHTML=MAPS.map(([,,t],i)=>`<span${i?'':' class="on"'}>${NOTE.replace('id="key"','class="key"').replace(/<span id="range">.*?<\/span>(\.?)/,(_,dot)=>`<span class="range">${esc(t)}</span>${t.endsWith('…')?'':dot}`)}</span>`).join('');
 $('maps').innerHTML=T.sets.map(n=>`<button class="chip">${n}</button>`).join('');press($('maps'),$('maps').firstElementChild);
 [...$('maps').children].forEach((m,n)=>m.onclick=()=>n?more().then(()=>showMap(n),()=>{}):showMap(0));
 $('spacing').addEventListener('pointerover',()=>more().catch(()=>{}),{once:true});
@@ -366,7 +363,7 @@ const find=()=>{const q=fold($('find').value.trim()),box=$('found');
   if(!q){box.innerHTML=`<p>${T.count}</p>`;return}
   const at=l=>{const s=l.slice(0,3).map(fold);return s.some(x=>x===q)?0:s.some(x=>x.startsWith(q))?1:s.some(x=>x.split(/[^\p{L}]+/u).some(w=>w.startsWith(q)))?2:9};
   const hits=LANGS.map(l=>[at(l),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1][0].localeCompare(b[1][0],T.lang)).slice(0,3);
-  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}.`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`};
+  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}${T.stop??'.'}`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`};
 $('find').addEventListener('input',find);find();
 
 // Characters

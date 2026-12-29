@@ -1,7 +1,6 @@
 {
  "lang": "he",
  "dir": "rtl",
- "partner": "NotoSansHebrew",
  "css": "h1,h2,#get h2{line-height:1.15}\n",
  "title": "HW Meter: גופן חופשי ללטינית, קירילית ויוונית",
  "description": "פולנית, אוקראינית ויוונית בגופן אחד. HW Meter הוא גופן משתנה וחופשי, בעיצוב st koch. אפשר לנסות ולהוריד בחינם.",
@@ -24,7 +23,7 @@
  "slnt": "הטיה",
  "size": "גודל",
  "auto": "הגודל האופטי לפי גודל הגופן",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "הרכבת של 07:41 יוצאת מ־Łódź אל Αθήνα דרך Київ",
  "your_text": "הטקסט שלך",
  "weights_h": "מלחישה ועד צעקה",
  "weights_p": "כל המשקלים נמצאים בקובץ אחד. לחיצה על שורה מאפשרת להמשיך לכתוב בה למעלה.",
@@ -57,17 +56,17 @@
   "presets": [
    [
     "כותרת",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "הרכבת של 07:41 יוצאת מ־Łódź אל Αθήνα דרך Київ",
     600
    ],
    [
     "דק כשערה",
-    "Snow on the northern line",
+    "שלג על הקו הצפוני אל Tromsø",
     100
    ],
    [
     "שמן במיוחד",
-    "Quartz & black velvet",
+    "קוורץ וקטיפה שחורה ב־Kraków",
     900
    ],
    [
@@ -79,21 +78,21 @@
    ],
    [
     "טקסט קטן",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "רציף 14, שעה 07:41, דרך Zürich HB ואז Łódź Fabryczna ואז Praha hl. n. ואז Київ. נא לשמור את הכרטיס מספר 1174 עד ליציאה מהתחנה.",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "שלג על הקו הצפוני אל Tromsø",
+   "גשם קל ב־Reykjavík",
+   "רציף שקט ב־Aarhus",
+   "הרכבות חזרו אל Київ",
+   "בוקר טוב, Αθήνα",
+   "שבעים ואחד קילומטר אל Łódź",
+   "אותיות שמנות נוסעות מהר אל București",
+   "מטען כבד אל İstanbul",
+   "קוורץ וקטיפה שחורה ב־Kraków"
   ],
   "fixed": "רק שוליים קבועים",
   "fits": "כבר מתאים",

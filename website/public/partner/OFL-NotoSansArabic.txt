@@ -1,13 +1,4 @@
-Partner fonts of meter.sarl. They are not part of HW Meter.
-Cut down to the characters the pages need; in Hebrew, Arabic, Devanagari and Ethiopic the weights are moved to match HW Meter.
-
-Noto Sans arabic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
-Noto Sans hebrew: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)
-Noto Sans devanagari: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
-Noto Sans ethiopic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)
-Noto Sans sc: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
-Noto Sans jp: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
-Noto Sans kr: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -1,7 +1,6 @@
 {
  "lang": "am",
  "draft": true,
- "partner": "NotoSansEthiopic",
  "css": "h1,h2,#get h2{line-height:1.3}\n",
  "title": "HW Meter፦ ለላቲን፣ ለሲሪሊክ እና ለግሪክ ፊደላት ነፃ የፊደል ቅርጽ",
  "description": "ፖላንድኛ፣ ዩክሬንኛ እና ግሪክኛ በአንድ የፊደል ቅርጽ። HW Meter በ st koch የተሳለ ነፃ ተለዋዋጭ የፊደል ቅርጽ ነው። ይሞክሩት፣ በነፃ ያውርዱት።",
@@ -24,7 +23,7 @@
  "slnt": "ዝንባሌ",
  "size": "መጠን",
  "auto": "የእይታ መጠን ከፊደሉ መጠን ጋር ይሂድ",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "የ07:41 ባቡር ከ Łódź በ Київ በኩል ወደ Αθήνα",
  "your_text": "የእርስዎ ጽሑፍ",
  "weights_h": "ከሹክሹክታ እስከ ጩኸት",
  "weights_p": "ሁሉም ውፍረቶች በአንድ ፋይል ውስጥ ናቸው። አንድ መስመር ጠቅ ያድርጉና ከላይ በእሱ መጻፍ ይቀጥሉ።",
@@ -57,17 +56,17 @@
   "presets": [
    [
     "ርዕስ",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "የ07:41 ባቡር ከ Łódź በ Київ በኩል ወደ Αθήνα",
     600
    ],
    [
     "በጣም ቀጭን",
-    "Snow on the northern line",
+    "በረዶ በሰሜኑ መስመር፣ Tromsø",
     100
    ],
    [
     "በጣም ወፍራም",
-    "Quartz & black velvet",
+    "ኳርትዝና ጥቁር ቬልቬት፣ Kraków",
     900
    ],
    [
@@ -79,21 +78,21 @@
    ],
    [
     "ትንሽ ጽሑፍ",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "መድረክ 14፣ 07:41፣ በ Zürich HB፣ Łódź Fabryczna፣ Kraków፣ Praha hl. n. እና Київ በኩል። ከጣቢያው እስኪወጡ ድረስ እባክዎ ቲኬትዎን (ቁ. 1174–07) ይያዙ።",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "በረዶ በሰሜኑ መስመር፣ Tromsø",
+   "ቀላል ዝናብ፣ Reykjavík",
+   "ጸጥ ያለ መድረክ፣ Aarhus",
+   "ባቡሮች ወደ Київ ተመልሰዋል",
+   "እንደምን አደሩ፣ Αθήνα",
+   "ሰባ አንድ ኪሎሜትር ወደ Łódź",
+   "ወፍራም ፊደል በፍጥነት ይጓዛል፣ București",
+   "ከባድ ዕቃ ወደ İstanbul",
+   "ኳርትዝና ጥቁር ቬልቬት፣ Kraków"
   ],
   "fixed": "ቋሚ ህዳጎች ብቻ",
   "fits": "እንዳለ ይስማማል",
@@ -130,7 +129,8 @@
   "script": "ገና ነው። የጽሕፈት ሥርዓት፦",
   "count": "የቋንቋ ስም ይጻፉ፣ ለምሳሌ ሃውሳ ወይም ታታር",
   "none": "ይህ ቋንቋ በዝርዝሬ ውስጥ የለም። ይጻፉልኝ፣ አጣራለሁ።",
-  "lang": "am"
+  "lang": "am",
+  "stop": "።"
  },
  "name": "አማርኛ",
  "path": "/am/",

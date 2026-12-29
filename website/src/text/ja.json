@@ -1,6 +1,5 @@
 {
  "lang": "ja",
- "partner": "NotoSansJP",
  "css": "h1,h2,#get h2{line-height:1.25;word-break:auto-phrase}\n",
  "title": "HW Meter：ラテン、キリル、ギリシャ文字のフリーフォント",
  "description": "ポーランド語、ウクライナ語、ギリシャ語をひとつの書体で。HW Meter は st koch が描いた無料のバリアブルフォントです。試してから無料でダウンロードできます。",
@@ -23,7 +22,7 @@
  "slnt": "傾き",
  "size": "サイズ",
  "auto": "オプティカルサイズを文字サイズに合わせる",
- "sample": "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+ "sample": "07:41、Łódź 発 Київ 経由 Αθήνα 行き",
  "your_text": "あなたのテキスト",
  "weights_h": "ささやきから叫びまで",
  "weights_p": "すべての太さがひとつのファイルに入っています。行をクリックすると、その太さで上の欄に続きを書けます。",
@@ -56,17 +55,17 @@
   "presets": [
    [
     "見出し",
-    "Rhythm travels: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",
+    "07:41、Łódź 発 Київ 経由 Αθήνα 行き",
     600
    ],
    [
     "極細",
-    "Snow on the northern line",
+    "北へ向かう線路の雪、Tromsø",
     100
    ],
    [
     "極太",
-    "Quartz & black velvet",
+    "水晶と黒いビロード、Kraków",
     900
    ],
    [
@@ -78,21 +77,21 @@
    ],
    [
     "小さい文字",
-    "Platform 14, 07:41, calling at Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. and Kyiv. Please keep your ticket (No. 1174–07) until you leave the station.",
+    "14 番線、07:41 発。Zürich HB、Łódź Fabryczna、Kraków、Praha hl. n.、Київ に停まります。駅を出るまで、切符（1174–07 番）をお持ちください。",
     400,
     16
    ]
   ],
   "lines": [
-   "Snow on the northern line",
-   "Light rain, 4° at noon",
-   "A quiet platform in Aarhus",
-   "Regular service resumes",
-   "Medium wave, 1,440 kHz",
-   "Seventy-one kilometres",
-   "Bold type travels fast",
-   "Heavy goods, gate 17",
-   "Quartz & black velvet"
+   "北へ向かう線路の雪、Tromsø",
+   "小雨、Reykjavík",
+   "静かなホーム、Aarhus",
+   "Київ 行きは運転を再開",
+   "おはよう、Αθήνα",
+   "Łódź まで七十一キロ",
+   "太い文字は速く走る、București",
+   "重い貨物、İstanbul",
+   "水晶と黒いビロード、Kraków"
   ],
   "fixed": "固定の余白のみ",
   "fits": "そのままで合う",
@@ -129,7 +128,8 @@
   "script": "まだです。使う文字：",
   "count": "言語名を入力してください。例：ハウサ語、タタール語",
   "none": "この言語は一覧にありません。連絡をもらえれば調べます。",
-  "lang": "ja"
+  "lang": "ja",
+  "stop": "。"
  },
  "name": "日本語",
  "path": "/ja/",

@@ -6,7 +6,7 @@ The source of the website. Plain HTML, no framework.
 - `node build.mjs` writes the finished pages to `public/`. Do not edit any `index.html` or `languages.js` there by hand.
 - `tools/languages.py` writes the data for the language search, `tools/fontdata.py` the outlines and pair distances in `public/data.js` and `public/pairs.js`.
 - `node tools/share.cjs` draws the pictures shown with shared links. It needs the font file in `public/`.
-- Languages that HW Meter cannot write yet have `"partner"` in their text. `tools/partners.py` cuts the Noto Sans fonts for them.
+- Languages that HW Meter cannot write yet use Noto Sans for their letters. `tools/partner.py` cuts these fonts down and fits them to HW Meter in size and weight.
 - A text with `"draft": true` is left out until someone has read it.
 - The font files are not in `public/`, so a local copy shows a fallback font.
 
