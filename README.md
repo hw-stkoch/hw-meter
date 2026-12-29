@@ -19,7 +19,7 @@ I'm st koch and I draw HW Meter, a free variable sans serif for Latin, Cyrillic 
 
 | I'm looking for | What you'd do |
 | --- | --- |
-| **Readers for the website** | Read one page in your language and tell me what sounds wrong. Most urgent: Bulgarian, Finnish, Greek, Hungarian, Turkish and Vietnamese. These six wait for a reader before they go online. |
+| **Readers for the website** | Read one page in your language and tell me what sounds wrong. Most urgent: Amharic, Bulgarian, Finnish, Greek, Hungarian, Turkish and Vietnamese. These seven wait for a reader before they go online. |
 | **Eyes on the letters** | Do the Bulgarian forms look right to you? The Serbian and Macedonian б? The hooks in Hausa? Ҙ and Ҫ in Bashkir and Chuvash, which have a straight descender instead of a cedilla? New in 0.5: Ɩ Ɨ Ʉ Ʊ Ǝ Ɠ Ʌ Ʒ for languages like Mossi, Maasai and Kabiyè, Ӕ in Ossetic, Ӈ and Ӄ in Chukchi, Ҝ and Ҹ in Azerbaijani, the Dutch Ĳ. |
 | **Translators** | Serbian, Macedonian, Icelandic, Kazakh, Swahili, Hausa, Yoruba and others. The letters are there, the texts are not. |
 | **Type designers** | Armenian, Georgian, Hebrew, Arabic, Devanagari. I'd like to draw these with people who read them every day. |
