@@ -29,14 +29,14 @@
 <meta property="og:title" content="HW Meter: fonte livre para latim, cirílico e grego">
 <meta property="og:description" content="Escreva em polonês, ucraniano e grego com uma só fonte. HW Meter é variável, livre e desenhada por st koch. Experimente e baixe de graça.">
 <meta property="og:url" content="https://meter.sarl/pt/">
-<meta property="og:image" content="https://meter.sarl/pt/share.png?v=1">
+<meta property="og:image" content="https://meter.sarl/pt/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -118,7 +118,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Uma só fonte.</h1><div><p>Eu sou st koch e desenho a HW Meter. Com ela você escreve em polonês, ucraniano e grego sem trocar de fonte. Português, turco e vietnamita também funcionam. Use em telas, livros e placas, da mais fininha à bem pesada.</p><a class="btn" href="#get">Baixar HW Meter de graça</a></div></div>
 <div class="fit"><div id="word" role="img" aria-label="international, composta da mais fina à mais preta"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1028</dt><dd>caracteres</dd></div><div><dt>100–900</dt><dd>pesos, sem degraus</dd></div><div><dt>3</dt><dd>eixos variáveis: peso, tamanho óptico, inclinação</dd></div><div><dt>3</dt><dd>escritas: latina, cirílica, grega</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>caracteres</dd></div><div><dt>100–900</dt><dd>pesos, sem degraus</dd></div><div><dt>3</dt><dd>eixos variáveis: peso, tamanho óptico, inclinação</dd></div><div><dt>3</dt><dd>escritas: latina, cirílica, grega</dd></div></dl>
 </section>
 
 <section class="band" id="try">
@@ -150,17 +150,17 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="features"><h2>Pequenos extras</h2><p>Para horários, receitas e senhas. Clique em um exemplo e veja o que muda.</p><div class="feat" id="feat"></div></section>
 
-<section class="band" id="languages"><h2>Para todos os tempos,<br>para todos os povos</h2><p>Esse é o lema da Convenção do Metro, e eu gosto da ideia: uma medida que pertence a todos. É uma fonte assim que eu quero que a HW Meter se torne. As letras dela já bastam para mais de 380 idiomas. Ela foi composta e conferida em 40 idiomas e em pinyin, também com os acentos duplos do vietnamita. Aqui estão alguns:</p><p id="line"></p><div class="row" id="langs"></div>
+<section class="band" id="languages"><h2>Para todos os tempos,<br>para todos os povos</h2><p>Esse é o lema da Convenção do Metro, e eu gosto da ideia: uma medida que pertence a todos. É uma fonte assim que eu quero que a HW Meter se torne. As letras dela já bastam para mais de 460 idiomas. Ela foi composta e conferida em 40 idiomas e em pinyin, também com os acentos duplos do vietnamita. Aqui estão alguns:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">O seu idioma está aqui?</label><input id="find" type="search" placeholder="Digite um idioma" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
 <section class="band"><h2>Todos os caracteres</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
 
 <section class="band" id="get"><h2>Leve com você.<br>Não custa nada.</h2>
-<div class="cols"><div><h3>Para você</h3><p>O pacote traz a fonte variável, 18 estilos separados e um arquivo WOFF2 para o seu site. Você não precisa se cadastrar.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>Baixar HW Meter 0.4</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: você também pode usar em trabalhos pagos.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>Para você</h3><p>O pacote traz a fonte variável, 18 estilos separados e um arquivo WOFF2 para o seu site. Você não precisa se cadastrar.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>Baixar HW Meter 0.5</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: você também pode usar em trabalhos pagos.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Para mim</h3><p>Quero continuar desenhando a HW Meter. As letras do hauçá, do ewe e do tártaro acabaram de chegar. Meu notebook é velho e eu gostaria de comprar um novo. Se você me apoiar, vou ficar muito feliz.</p><div class="give"><a class="btn" id="kofi">Apoiar no Ko-fi</a><a class="btn" id="pp">Apoiar com PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Versão 0.4, dezembro de 2026. Desenho: st koch, <a href="https://hello---world.com">hello---world.com</a><br>Achou alguma coisa torta? Escreva para mim: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Versão 0.5, dezembro de 2026. Desenho: st koch, <a href="https://hello---world.com">hello---world.com</a><br>Achou alguma coisa torta? Escreva para mim: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/pt/languages.js"></script>
 <script>{
@@ -221,7 +221,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];

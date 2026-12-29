@@ -31,7 +31,7 @@ def group(c):
     name = ud.name(c)
     for s in ("Latin", "Cyrillic", "Greek"):
         if name.startswith(s.upper()): return s
-    return "Latin" if c in "ʻʼ" else "Figures and signs"
+    return "Latin" if c in "ʻʼʷ" else "Figures and signs"
 
 table = {"Latin": "", "Cyrillic": "", "Greek": "", "Figures and signs": ""}
 for c in map(chr, sorted(cmap)):

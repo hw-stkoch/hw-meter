@@ -29,14 +29,14 @@
 <meta property="og:title" content="HW Meter: volné písmo pro latinku, cyrilici a řečtinu">
 <meta property="og:description" content="Piš polsky, ukrajinsky a řecky jedním písmem. HW Meter je variabilní, volné a kreslí ho st koch. Vyzkoušej ho a stáhni si ho zdarma.">
 <meta property="og:url" content="https://meter.sarl/cs/">
-<meta property="og:image" content="https://meter.sarl/cs/share.png?v=1">
+<meta property="og:image" content="https://meter.sarl/cs/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -118,7 +118,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Jedno písmo.</h1><div><p>Jsem st koch a kreslím HW Meter. Píšeš s ním polsky, ukrajinsky i řecky a nemusíš měnit písmo. Funguje i čeština, turečtina a vietnamština. Hodí se na obrazovky, do knih i na cedule, od tenounkého až po pořádně tučné.</p><a class="btn" href="#get">Stáhnout HW Meter zdarma</a></div></div>
 <div class="fit"><div id="word" role="img" aria-label="international, vysázené od nejtenčího po nejčernější řez"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1028</dt><dd>znaků</dd></div><div><dt>100–900</dt><dd>tloušťky, plynule</dd></div><div><dt>3</dt><dd>variabilní osy: tloušťka, optická velikost, sklon</dd></div><div><dt>3</dt><dd>písma: latinka, cyrilice, řečtina</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>znaků</dd></div><div><dt>100–900</dt><dd>tloušťky, plynule</dd></div><div><dt>3</dt><dd>variabilní osy: tloušťka, optická velikost, sklon</dd></div><div><dt>3</dt><dd>písma: latinka, cyrilice, řečtina</dd></div></dl>
 </section>
 
 <section class="band" id="try">
@@ -150,17 +150,17 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="features"><h2>Malé doplňky</h2><p>Pro jízdní řády, recepty a hesla. Klikni na příklad a podívej se, co se změní.</p><div class="feat" id="feat"></div></section>
 
-<section class="band" id="languages"><h2>Pro všechny časy,<br>pro všechny národy</h2><p>To je motto Metrické konvence a ta myšlenka se mi líbí: míra, která patří všem. Takovým písmem se má HW Meter stát. Jeho písmena už stačí pro více než 380 jazyků. Je vysázené a zkontrolované ve 40 jazycích a v pinyinu, i s dvojitými akcenty vietnamštiny. Tady je pár z nich:</p><p id="line"></p><div class="row" id="langs"></div>
+<section class="band" id="languages"><h2>Pro všechny časy,<br>pro všechny národy</h2><p>To je motto Metrické konvence a ta myšlenka se mi líbí: míra, která patří všem. Takovým písmem se má HW Meter stát. Jeho písmena už stačí pro více než 460 jazyků. Je vysázené a zkontrolované ve 40 jazycích a v pinyinu, i s dvojitými akcenty vietnamštiny. Tady je pár z nich:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Je tu i tvůj jazyk?</label><input id="find" type="search" placeholder="Napiš jazyk" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
 <section class="band"><h2>Všechny znaky</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
 
 <section class="band" id="get"><h2>Vezmi si ho s sebou.<br>Nic nestojí.</h2>
-<div class="cols"><div><h3>Pro tebe</h3><p>V balíčku je variabilní písmo, 18 samostatných řezů a soubor WOFF2 pro tvůj web. Nemusíš se registrovat.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>Stáhnout HW Meter 0.4</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: můžeš ho používat i pro placenou práci.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>Pro tebe</h3><p>V balíčku je variabilní písmo, 18 samostatných řezů a soubor WOFF2 pro tvůj web. Nemusíš se registrovat.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>Stáhnout HW Meter 0.5</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: můžeš ho používat i pro placenou práci.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Pro mě</h3><p>Chci kreslit HW Meter dál. Právě přibyla písmena pro hauštinu, eweštinu a tatarštinu. Můj notebook je starý a přeju si nový. Když mě podpoříš, uděláš mi radost.</p><div class="give"><a class="btn" id="kofi">Podpoř mě na Ko-fi</a><a class="btn" id="pp">Podpoř mě přes PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Verze 0.4, prosinec 2026. Kresba: st koch, <a href="https://hello---world.com">hello---world.com</a><br>Je tu něco nakřivo? Napiš mi: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Verze 0.5, prosinec 2026. Kresba: st koch, <a href="https://hello---world.com">hello---world.com</a><br>Je tu něco nakřivo? Napiš mi: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/cs/languages.js"></script>
 <script>{
@@ -221,7 +221,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];

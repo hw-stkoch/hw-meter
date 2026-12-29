@@ -29,14 +29,14 @@
 <meta property="og:title" content="HW Meter: vrije letter voor Latijn, Cyrillisch en Grieks">
 <meta property="og:description" content="Schrijf Pools, Oekraïens en Grieks in één lettertype. HW Meter is variabel, vrij en getekend door st koch. Probeer hem uit en download hem gratis.">
 <meta property="og:url" content="https://meter.sarl/nl/">
-<meta property="og:image" content="https://meter.sarl/nl/share.png?v=1">
+<meta property="og:image" content="https://meter.sarl/nl/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -118,7 +118,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Eén lettertype.</h1><div><p>Ik ben st koch en ik teken HW Meter. Daarmee schrijf je Pools, Oekraïens en Grieks zonder van lettertype te wisselen. Nederlands, Turks en Vietnamees kunnen ook. Gebruik hem voor schermen, boeken en borden, van flinterdun tot lekker vet.</p><a class="btn" href="#get">HW Meter gratis downloaden</a></div></div>
 <div class="fit"><div id="word" role="img" aria-label="international, gezet van dun tot zwart"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1028</dt><dd>tekens</dd></div><div><dt>100–900</dt><dd>gewichten, traploos</dd></div><div><dt>3</dt><dd>variabele assen: gewicht, optische grootte, helling</dd></div><div><dt>3</dt><dd>schriften: Latijn, Cyrillisch, Grieks</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>tekens</dd></div><div><dt>100–900</dt><dd>gewichten, traploos</dd></div><div><dt>3</dt><dd>variabele assen: gewicht, optische grootte, helling</dd></div><div><dt>3</dt><dd>schriften: Latijn, Cyrillisch, Grieks</dd></div></dl>
 </section>
 
 <section class="band" id="try">
@@ -150,17 +150,17 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="features"><h2>Kleine extra’s</h2><p>Voor dienstregelingen, recepten en wachtwoorden. Klik op een voorbeeld en kijk wat er verandert.</p><div class="feat" id="feat"></div></section>
 
-<section class="band" id="languages"><h2>Voor alle tijden,<br>voor alle volkeren</h2><p>Dat is het motto van de Meterconventie, en ik vind het een mooie gedachte: een maat die van iedereen is. Zo’n letter wil ik van HW Meter maken. De letters zijn er al voor meer dan 380 talen. In 40 talen en Pinyin is hij gezet en gecontroleerd, ook met de dubbele accenten van het Vietnamees. Hier zijn er een paar:</p><p id="line"></p><div class="row" id="langs"></div>
+<section class="band" id="languages"><h2>Voor alle tijden,<br>voor alle volkeren</h2><p>Dat is het motto van de Meterconventie, en ik vind het een mooie gedachte: een maat die van iedereen is. Zo’n letter wil ik van HW Meter maken. De letters zijn er al voor meer dan 460 talen. In 40 talen en Pinyin is hij gezet en gecontroleerd, ook met de dubbele accenten van het Vietnamees. Hier zijn er een paar:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Zit jouw taal erbij?</label><input id="find" type="search" placeholder="Typ een taal" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
 <section class="band"><h2>Alle tekens</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
 
 <section class="band" id="get"><h2>Neem hem mee.<br>Hij kost niets.</h2>
-<div class="cols"><div><h3>Voor jou</h3><p>In het pakket zitten het variabele font, 18 losse stijlen en een WOFF2-bestand voor je website. Je hoeft je niet aan te melden.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>HW Meter 0.4 downloaden</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: je mag hem ook voor betaald werk gebruiken.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>Voor jou</h3><p>In het pakket zitten het variabele font, 18 losse stijlen en een WOFF2-bestand voor je website. Je hoeft je niet aan te melden.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>HW Meter 0.5 downloaden</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: je mag hem ook voor betaald werk gebruiken.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Voor mij</h3><p>Ik wil verder tekenen aan HW Meter. De letters voor Hausa, Ewe en Tataars zijn er net bij gekomen. Mijn laptop is oud en ik zou graag een nieuwe kopen. Als je me daarbij steunt, maak je me blij.</p><div class="give"><a class="btn" id="kofi">Steun me op Ko-fi</a><a class="btn" id="pp">Steun me met PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Versie 0.4, december 2026. Getekend door st koch, <a href="https://hello---world.com">hello---world.com</a><br>Iets scheefs gevonden? Schrijf me: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Versie 0.5, december 2026. Getekend door st koch, <a href="https://hello---world.com">hello---world.com</a><br>Iets scheefs gevonden? Schrijf me: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/nl/languages.js"></script>
 <script>{
@@ -221,7 +221,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];

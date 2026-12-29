@@ -29,14 +29,14 @@
 <meta property="og:title" content="HW Meter : police libre pour le latin, le cyrillique et le grec">
 <meta property="og:description" content="Écris en polonais, en ukrainien et en grec avec une seule police. HW Meter est variable, libre et dessinée par st koch. Essaie-la et télécharge-la gratuitement.">
 <meta property="og:url" content="https://meter.sarl/fr/">
-<meta property="og:image" content="https://meter.sarl/fr/share.png?v=1">
+<meta property="og:image" content="https://meter.sarl/fr/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -118,7 +118,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Une seule police.</h1><div><p>Je suis st koch et je dessine HW Meter. Avec elle, tu écris en polonais, en ukrainien et en grec sans changer de police. Le français, le turc et le vietnamien marchent aussi. Prends-la pour des écrans, des livres et des panneaux, du trait le plus fin au plus gras.</p><a class="btn" href="#get">Télécharger HW Meter</a></div></div>
 <div class="fit"><div id="word" role="img" aria-label="international, composé du plus fin au plus noir"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1028</dt><dd>caractères</dd></div><div><dt>100–900</dt><dd>graisses, sans paliers</dd></div><div><dt>3</dt><dd>axes variables : graisse, taille optique, inclinaison</dd></div><div><dt>3</dt><dd>écritures : latin, cyrillique, grec</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>caractères</dd></div><div><dt>100–900</dt><dd>graisses, sans paliers</dd></div><div><dt>3</dt><dd>axes variables : graisse, taille optique, inclinaison</dd></div><div><dt>3</dt><dd>écritures : latin, cyrillique, grec</dd></div></dl>
 </section>
 
 <section class="band" id="try">
@@ -150,17 +150,17 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="features"><h2>Petits plus</h2><p>Pour les horaires, les recettes et les mots de passe. Clique sur un exemple et regarde ce qui change.</p><div class="feat" id="feat"></div></section>
 
-<section class="band" id="languages"><h2>À tous les temps,<br>à tous les peuples</h2><p>C’est la devise de la Convention du Mètre, et l’idée me plaît : une mesure qui appartient à tout le monde. C’est ce genre de police que HW Meter doit devenir. Ses lettres couvrent déjà plus de 380 langues. Elle est composée et vérifiée dans 40 langues et en pinyin, y compris les doubles accents du vietnamien. En voici quelques-unes :</p><p id="line"></p><div class="row" id="langs"></div>
+<section class="band" id="languages"><h2>À tous les temps,<br>à tous les peuples</h2><p>C’est la devise de la Convention du Mètre, et l’idée me plaît : une mesure qui appartient à tout le monde. C’est ce genre de police que HW Meter doit devenir. Ses lettres couvrent déjà plus de 460 langues. Elle est composée et vérifiée dans 40 langues et en pinyin, y compris les doubles accents du vietnamien. En voici quelques-unes :</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Ta langue est-elle dedans ?</label><input id="find" type="search" placeholder="Saisis une langue" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
 <section class="band"><h2>Tous les caractères</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
 
 <section class="band" id="get"><h2>Emporte-la.<br>Elle ne coûte rien.</h2>
-<div class="cols"><div><h3>Pour toi</h3><p>Le paquet contient la police variable, 18 styles séparés et un fichier WOFF2 pour ton site. Pas besoin de t’inscrire.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>Télécharger HW Meter 0.4</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a> : tu peux aussi l’utiliser pour des travaux payés.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>Pour toi</h3><p>Le paquet contient la police variable, 18 styles séparés et un fichier WOFF2 pour ton site. Pas besoin de t’inscrire.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>Télécharger HW Meter 0.5</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a> : tu peux aussi l’utiliser pour des travaux payés.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Pour moi</h3><p>Je veux continuer à dessiner HW Meter. Les lettres du haoussa, de l’éwé et du tatar viennent d’arriver. Mon ordinateur portable est vieux et j’aimerais en acheter un nouveau. Si tu me soutiens, ça me fera très plaisir.</p><div class="give"><a class="btn" id="kofi">Me soutenir sur Ko-fi</a><a class="btn" id="pp">Me soutenir avec PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Version 0.4, décembre 2026. Dessin : st koch, <a href="https://hello---world.com">hello---world.com</a><br>Tu as trouvé quelque chose de tordu ? Écris-moi : <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Version 0.5, décembre 2026. Dessin : st koch, <a href="https://hello---world.com">hello---world.com</a><br>Tu as trouvé quelque chose de tordu ? Écris-moi : <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/fr/languages.js"></script>
 <script>{
@@ -221,7 +221,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];

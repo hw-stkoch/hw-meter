@@ -29,14 +29,14 @@
 <meta property="og:title" content="HW Meter: fri skrift for latinsk, kyrillisk og gresk">
 <meta property="og:description" content="Skriv polsk, ukrainsk og gresk med én skrift. HW Meter er variabel, fri og tegnet av st koch. Prøv den og last den ned gratis.">
 <meta property="og:url" content="https://meter.sarl/no/">
-<meta property="og:image" content="https://meter.sarl/no/share.png?v=1">
+<meta property="og:image" content="https://meter.sarl/no/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.4-3) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -118,7 +118,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Én skrift.</h1><div><p>Jeg er st koch, og jeg tegner HW Meter. Med den skriver du polsk, ukrainsk og gresk uten å bytte skrift. Norsk, tyrkisk og vietnamesisk går også fint. Bruk den på skjermer, i bøker og på skilt, fra hårfin til skikkelig feit.</p><a class="btn" href="#get">Last ned HW Meter gratis</a></div></div>
 <div class="fit"><div id="word" role="img" aria-label="international, satt fra tynnest til svartest"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1028</dt><dd>tegn</dd></div><div><dt>100–900</dt><dd>vekter, trinnløst</dd></div><div><dt>3</dt><dd>variable akser: vekt, optisk størrelse, helning</dd></div><div><dt>3</dt><dd>skriftsystemer: latinsk, kyrillisk, gresk</dd></div></dl>
+<dl class="stats"><div><dt>1066</dt><dd>tegn</dd></div><div><dt>100–900</dt><dd>vekter, trinnløst</dd></div><div><dt>3</dt><dd>variable akser: vekt, optisk størrelse, helning</dd></div><div><dt>3</dt><dd>skriftsystemer: latinsk, kyrillisk, gresk</dd></div></dl>
 </section>
 
 <section class="band" id="try">
@@ -150,17 +150,17 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="features"><h2>Små ekstra ting</h2><p>For rutetabeller, oppskrifter og passord. Klikk på et eksempel og se hva som endrer seg.</p><div class="feat" id="feat"></div></section>
 
-<section class="band" id="languages"><h2>For alle tider,<br>for alle folk</h2><p>Det er mottoet til Meterkonvensjonen, og jeg liker tanken: et mål som tilhører alle. En slik skrift skal HW Meter bli. Bokstavene holder allerede til mer enn 380 språk. Den er satt og kontrollert på 40 språk og i pinyin, også med de doble aksentene på vietnamesisk. Her er noen av dem:</p><p id="line"></p><div class="row" id="langs"></div>
+<section class="band" id="languages"><h2>For alle tider,<br>for alle folk</h2><p>Det er mottoet til Meterkonvensjonen, og jeg liker tanken: et mål som tilhører alle. En slik skrift skal HW Meter bli. Bokstavene holder allerede til mer enn 460 språk. Den er satt og kontrollert på 40 språk og i pinyin, også med de doble aksentene på vietnamesisk. Her er noen av dem:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Er språket ditt med?</label><input id="find" type="search" placeholder="Skriv et språk" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
 <section class="band"><h2>Alle tegn</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid"></div></div></section>
 
 <section class="band" id="get"><h2>Ta den med deg.<br>Den koster ingenting.</h2>
-<div class="cols"><div><h3>Til deg</h3><p>I pakken er den variable skriften, 18 enkeltstiler og en WOFF2-fil til nettstedet ditt. Du trenger ikke å registrere deg.</p><a class="btn" id="dl" href="/HW-Meter-0.4.zip?v=2" download>Last ned HW Meter 0.4</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: du kan også bruke den i betalte oppdrag.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>Til deg</h3><p>I pakken er den variable skriften, 18 enkeltstiler og en WOFF2-fil til nettstedet ditt. Du trenger ikke å registrere deg.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>Last ned HW Meter 0.5</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: du kan også bruke den i betalte oppdrag.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>Til meg</h3><p>Jeg vil gjerne tegne videre på HW Meter. Bokstavene for hausa, ewe og tatarisk har nettopp kommet til. Laptopen min er gammel, og jeg vil gjerne kjøpe en ny. Hvis du støtter meg, blir jeg glad.</p><div class="give"><a class="btn" id="kofi">Støtt meg på Ko-fi</a><a class="btn" id="pp">Støtt meg med PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Versjon 0.4, desember 2026. Tegnet av st koch, <a href="https://hello---world.com">hello---world.com</a><br>Har du funnet noe skjevt? Skriv til meg: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Versjon 0.5, desember 2026. Tegnet av st koch, <a href="https://hello---world.com">hello---world.com</a><br>Har du funnet noe skjevt? Skriv til meg: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/no/languages.js"></script>
 <script>{
@@ -221,7 +221,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];
