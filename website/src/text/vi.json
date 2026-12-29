@@ -32,7 +32,7 @@
  "right": "Ký tự bên phải",
  "pairsp": "Khoảng cách cặp",
  "map_label": "Bản đồ 3.844 cặp chữ. Di chuyển bằng các phím mũi tên.",
- "map_note": "Mỗi ô là một cặp: hàng là chữ bên trái, cột là chữ bên phải, đều theo A–Z, a–z, 0–9. <span id=\"key\"></span> xích lại gần, ô đỏ giãn ra, ô trống thì đã vừa. Rê chuột lên trên hoặc dùng các phím mũi tên. Độ đậm đang hiện là Regular.",
+ "map_note": "Mỗi ô là một cặp: hàng là chữ bên trái, cột là chữ bên phải, đều theo <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> xích lại gần, ô đỏ giãn ra, ô trống thì đã vừa. Rê chuột lên trên hoặc dùng các phím mũi tên. Độ đậm đang hiện là Regular.",
  "feat_h": "Tiện ích nhỏ",
  "feat_p": "Cho lịch tàu, công thức nấu ăn và mật khẩu. Bấm vào một ví dụ và xem điều gì thay đổi.",
  "lang_h": "Cho mọi thời đại,<br>cho mọi dân tộc",
@@ -97,7 +97,7 @@
   "fits": "đã vừa",
   "closer": "gần hơn # phần nghìn",
   "apart": "xa hơn # phần nghìn",
-  "only": "Bản đồ này chỉ có A–Z, a–z và 0–9",
+  "only": "Phông chữ chưa có ký tự này.",
   "key": [
    "Ô trắng",
    "Ô đen"
@@ -131,5 +131,6 @@
   "lang": "vi"
  },
  "name": "Tiếng Việt",
- "path": "/vi/"
+ "path": "/vi/",
+ "pair_note": "Bạn có thể gõ bất kỳ ký tự nào của phông chữ vào hai ô nhập."
 }

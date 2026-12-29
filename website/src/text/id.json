@@ -31,7 +31,7 @@
  "right": "Karakter kanan",
  "pairsp": "Jarak pasangan",
  "map_label": "Peta 3.844 pasangan huruf. Bergeraklah dengan tombol panah.",
- "map_note": "Setiap kotak adalah satu pasangan: baris adalah huruf kiri, kolom huruf kanan, masing-masing A–Z, a–z, 0–9. <span id=\"key\"></span> saling mendekat, yang merah menjauh, yang kosong sudah pas. Arahkan tetikus ke atasnya atau pakai tombol panah. Ketebalan yang ditampilkan adalah Regular.",
+ "map_note": "Setiap kotak adalah satu pasangan: baris adalah huruf kiri, kolom huruf kanan, masing-masing <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> saling mendekat, yang merah menjauh, yang kosong sudah pas. Arahkan tetikus ke atasnya atau pakai tombol panah. Ketebalan yang ditampilkan adalah Regular.",
  "feat_h": "Ekstra kecil",
  "feat_p": "Untuk jadwal kereta, resep, dan kata sandi. Klik satu contoh dan lihat apa yang berubah.",
  "lang_h": "Untuk segala zaman,<br>untuk segala bangsa",
@@ -96,7 +96,7 @@
   "fits": "sudah pas",
   "closer": "# perseribu lebih dekat",
   "apart": "# perseribu lebih jauh",
-  "only": "Peta ini menampilkan A–Z, a–z, dan 0–9",
+  "only": "Karakter ini belum ada di fon.",
   "key": [
    "Kotak putih",
    "Kotak hitam"
@@ -130,5 +130,6 @@
   "lang": "id"
  },
  "name": "Bahasa Indonesia",
- "path": "/id/"
+ "path": "/id/",
+ "pair_note": "Di kedua kolom isian kamu bisa mengetik karakter apa pun dari fon ini."
 }

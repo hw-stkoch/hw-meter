@@ -31,7 +31,7 @@
  "right": "Pravý znak",
  "pairsp": "Medzera v páre",
  "map_label": "Mapa 3 844 párov písmen. Pohybuj sa šípkami na klávesnici.",
- "map_note": "Každé políčko je pár: riadok je ľavé písmeno, stĺpec pravé, zakaždým A–Z, a–z, 0–9. <span id=\"key\"></span> sa približujú, červené sa vzďaľujú, prázdne už sedia. Prejdi myšou alebo použi šípky. Ukázaný je rez Regular.",
+ "map_note": "Každé políčko je pár: riadok je ľavé písmeno, stĺpec pravé, zakaždým <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> sa približujú, červené sa vzďaľujú, prázdne už sedia. Prejdi myšou alebo použi šípky. Ukázaný je rez Regular.",
  "feat_h": "Malé doplnky",
  "feat_p": "Pre cestovné poriadky, recepty a heslá. Klikni na príklad a pozri sa, čo sa zmení.",
  "lang_h": "Pre všetky časy,<br>pre všetky národy",
@@ -96,7 +96,7 @@
   "fits": "už sedí",
   "closer": "o # tisícin bližšie",
   "apart": "o # tisícin ďalej",
-  "only": "Táto mapa ukazuje A–Z, a–z a 0–9",
+  "only": "Tento znak v písme zatiaľ nie je.",
   "key": [
    "Biele políčka",
    "Čierne políčka"
@@ -130,5 +130,6 @@
   "lang": "sk"
  },
  "name": "Slovenčina",
- "path": "/sk/"
+ "path": "/sk/",
+ "pair_note": "Do oboch polí môžeš napísať ktorýkoľvek znak písma."
 }

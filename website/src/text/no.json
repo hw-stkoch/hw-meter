@@ -31,7 +31,7 @@
  "right": "Høyre tegn",
  "pairsp": "Paravstand",
  "map_label": "Kart over 3844 bokstavpar. Flytt deg med piltastene.",
- "map_note": "Hver rute er et par: raden er den venstre bokstaven, kolonnen den høyre, hver gang A–Z, a–z, 0–9. <span id=\"key\"></span> rykker tettere sammen, røde lenger fra hverandre, tomme passer allerede. Før musen over kartet eller bruk piltastene. Vekten som vises, er Regular.",
+ "map_note": "Hver rute er et par: raden er den venstre bokstaven, kolonnen den høyre, hver gang <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> rykker tettere sammen, røde lenger fra hverandre, tomme passer allerede. Før musen over kartet eller bruk piltastene. Vekten som vises, er Regular.",
  "feat_h": "Små ekstra ting",
  "feat_p": "For rutetabeller, oppskrifter og passord. Klikk på et eksempel og se hva som endrer seg.",
  "lang_h": "For alle tider,<br>for alle folk",
@@ -96,7 +96,7 @@
   "fits": "passer allerede",
   "closer": "# tusendeler tettere",
   "apart": "# tusendeler lenger fra",
-  "only": "Dette kartet viser A–Z, a–z og 0–9",
+  "only": "Dette tegnet er ikke i skriften ennå.",
   "key": [
    "Hvite ruter",
    "Svarte ruter"
@@ -130,5 +130,6 @@
   "lang": "nb"
  },
  "name": "Norsk",
- "path": "/no/"
+ "path": "/no/",
+ "pair_note": "I de to feltene kan du skrive et hvilket som helst tegn fra skriften."
 }

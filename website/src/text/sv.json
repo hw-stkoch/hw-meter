@@ -31,7 +31,7 @@
  "right": "Höger tecken",
  "pairsp": "Paravstånd",
  "map_label": "Karta över 3 844 bokstavspar. Flytta dig med piltangenterna.",
- "map_note": "Varje ruta är ett par: raden är den vänstra bokstaven, kolumnen den högra, varje gång A–Z, a–z, 0–9. <span id=\"key\"></span> flyttas närmare varandra, röda längre isär, tomma passar redan. För musen över kartan eller använd piltangenterna. Vikten som visas är Regular.",
+ "map_note": "Varje ruta är ett par: raden är den vänstra bokstaven, kolumnen den högra, varje gång <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> flyttas närmare varandra, röda längre isär, tomma passar redan. För musen över kartan eller använd piltangenterna. Vikten som visas är Regular.",
  "feat_h": "Små extra finesser",
  "feat_p": "För tidtabeller, recept och lösenord. Klicka på ett exempel och se vad som ändras.",
  "lang_h": "För alla tider,<br>för alla folk",
@@ -96,7 +96,7 @@
   "fits": "passar redan",
   "closer": "# tusendelar närmare",
   "apart": "# tusendelar längre isär",
-  "only": "Den här kartan visar A–Z, a–z och 0–9",
+  "only": "Det här tecknet finns inte i typsnittet än.",
   "key": [
    "Vita rutor",
    "Svarta rutor"
@@ -130,5 +130,6 @@
   "lang": "sv"
  },
  "name": "Svenska",
- "path": "/sv/"
+ "path": "/sv/",
+ "pair_note": "I de två fälten kan du skriva vilket tecken som helst ur typsnittet."
 }

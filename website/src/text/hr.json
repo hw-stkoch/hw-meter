@@ -31,7 +31,7 @@
  "right": "Desni znak",
  "pairsp": "Razmak u paru",
  "map_label": "Karta 3844 para slova. Kreći se tipkama sa strelicama.",
- "map_note": "Svako je polje par: redak je lijevo slovo, stupac desno, svaki put A–Z, a–z, 0–9. <span id=\"key\"></span> se približavaju, crvena se udaljavaju, prazna već pristaju. Prijeđi mišem preko karte ili upotrijebi strelice. Prikazana je debljina Regular.",
+ "map_note": "Svako je polje par: redak je lijevo slovo, stupac desno, svaki put <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> se približavaju, crvena se udaljavaju, prazna već pristaju. Prijeđi mišem preko karte ili upotrijebi strelice. Prikazana je debljina Regular.",
  "feat_h": "Mali dodaci",
  "feat_p": "Za vozne redove, recepte i lozinke. Klikni na primjer i pogledaj što se mijenja.",
  "lang_h": "Za sva vremena,<br>za sve narode",
@@ -96,7 +96,7 @@
   "fits": "već pristaje",
   "closer": "za # tisućinki bliže",
   "apart": "za # tisućinki dalje",
-  "only": "Ova karta prikazuje A–Z, a–z i 0–9",
+  "only": "Ovog znaka još nema u fontu.",
   "key": [
    "Bijela polja",
    "Crna polja"
@@ -130,5 +130,6 @@
   "lang": "hr"
  },
  "name": "Hrvatski",
- "path": "/hr/"
+ "path": "/hr/",
+ "pair_note": "U dva polja možeš upisati bilo koji znak fonta."
 }

@@ -31,7 +31,7 @@
  "right": "Right character",
  "pairsp": "Pair spacing",
  "map_label": "Map of 3,844 letter pairs. Use the arrow keys to move.",
- "map_note": "Every square is a pair: the row is the left letter, the column the right one, each A–Z, a–z, 0–9. <span id=\"key\"></span> move closer, red squares move apart, empty ones already fit. Move your mouse over it or use the arrow keys. Shown in Regular.",
+ "map_note": "Every square is a pair: the row is the left letter, the column the right one, each <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> move closer, red squares move apart, empty ones already fit. Move your mouse over it or use the arrow keys. Shown in Regular.",
  "feat_h": "Small extras",
  "feat_p": "For timetables, recipes and passwords. Click a sample and see what changes.",
  "lang_h": "For all times,<br>for all peoples",
@@ -96,7 +96,7 @@
   "fits": "already fits",
   "closer": "moved # thousandths closer",
   "apart": "moved # thousandths apart",
-  "only": "This map covers A–Z, a–z and 0–9",
+  "only": "This character is not in the font yet.",
   "key": [
    "White squares",
    "Black squares"
@@ -130,5 +130,6 @@
   "lang": "en"
  },
  "name": "English",
- "path": "/"
+ "path": "/",
+ "pair_note": "You can type any character of the font into the two fields."
 }

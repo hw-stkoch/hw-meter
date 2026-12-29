@@ -32,7 +32,7 @@
  "right": "Jobb karakter",
  "pairsp": "Pártávolság",
  "map_label": "3844 betűpár térképe. Mozogj a nyílbillentyűkkel.",
- "map_note": "Minden mező egy pár: a sor a bal betű, az oszlop a jobb, mindkettő A–Z, a–z, 0–9. <span id=\"key\"></span> közelebb kerülnek egymáshoz, a pirosak távolabb, az üresek már illenek. Vidd fölé az egeret, vagy használd a nyílbillentyűket. A látható vastagság a Regular.",
+ "map_note": "Minden mező egy pár: a sor a bal betű, az oszlop a jobb, mindkettő <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> közelebb kerülnek egymáshoz, a pirosak távolabb, az üresek már illenek. Vidd fölé az egeret, vagy használd a nyílbillentyűket. A látható vastagság a Regular.",
  "feat_h": "Apró extrák",
  "feat_p": "Menetrendhez, recepthez és jelszóhoz. Kattints egy példára, és nézd meg, mi változik.",
  "lang_h": "Minden időnek,<br>minden népnek",
@@ -97,7 +97,7 @@
   "fits": "már illik",
   "closer": "# ezreddel közelebb",
   "apart": "# ezreddel távolabb",
-  "only": "Ez a térkép az A–Z, a–z és 0–9 jeleket mutatja",
+  "only": "Ez a karakter még nincs benne a betűtípusban.",
   "key": [
    "A fehér mezők",
    "A fekete mezők"
@@ -131,5 +131,6 @@
   "lang": "hu"
  },
  "name": "Magyar",
- "path": "/hu/"
+ "path": "/hu/",
+ "pair_note": "A két mezőbe a betűtípus bármelyik karakterét beírhatod."
 }

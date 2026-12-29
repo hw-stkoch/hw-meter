@@ -31,7 +31,7 @@
  "right": "Højre tegn",
  "pairsp": "Parafstand",
  "map_label": "Kort over 3.844 bogstavpar. Flyt dig med piletasterne.",
- "map_note": "Hvert felt er et par: rækken er det venstre bogstav, kolonnen det højre, hver gang A–Z, a–z, 0–9. <span id=\"key\"></span> rykker tættere sammen, røde længere fra hinanden, tomme passer allerede. Før musen hen over kortet, eller brug piletasterne. Vægten, der vises, er Regular.",
+ "map_note": "Hvert felt er et par: rækken er det venstre bogstav, kolonnen det højre, hver gang <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> rykker tættere sammen, røde længere fra hinanden, tomme passer allerede. Før musen hen over kortet, eller brug piletasterne. Vægten, der vises, er Regular.",
  "feat_h": "Små ekstra ting",
  "feat_p": "Til køreplaner, opskrifter og adgangskoder. Klik på et eksempel, og se, hvad der ændrer sig.",
  "lang_h": "Til alle tider,<br>til alle folk",
@@ -96,7 +96,7 @@
   "fits": "passer allerede",
   "closer": "# tusindedele tættere på",
   "apart": "# tusindedele længere fra",
-  "only": "Dette kort viser A–Z, a–z og 0–9",
+  "only": "Dette tegn er endnu ikke i skrifttypen.",
   "key": [
    "Hvide felter",
    "Sorte felter"
@@ -130,5 +130,6 @@
   "lang": "da"
  },
  "name": "Dansk",
- "path": "/da/"
+ "path": "/da/",
+ "pair_note": "I de to felter kan du skrive et hvilket som helst tegn fra skrifttypen."
 }

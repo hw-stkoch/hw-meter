@@ -31,7 +31,7 @@
  "right": "Caractère de droite",
  "pairsp": "Espacement des paires",
  "map_label": "Carte de 3 844 paires de lettres. Utilise les flèches du clavier pour te déplacer.",
- "map_note": "Chaque case est une paire : la ligne donne la lettre de gauche, la colonne celle de droite, chaque fois A–Z, a–z, 0–9. <span id=\"key\"></span> se rapprochent, les rouges s’écartent, les vides vont déjà bien. Passe la souris dessus ou utilise les flèches. Graisse affichée : Regular.",
+ "map_note": "Chaque case est une paire : la ligne donne la lettre de gauche, la colonne celle de droite, chaque fois <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> se rapprochent, les rouges s’écartent, les vides vont déjà bien. Passe la souris dessus ou utilise les flèches. Graisse affichée : Regular.",
  "feat_h": "Petits plus",
  "feat_p": "Pour les horaires, les recettes et les mots de passe. Clique sur un exemple et regarde ce qui change.",
  "lang_h": "À tous les temps,<br>à tous les peuples",
@@ -96,7 +96,7 @@
   "fits": "va déjà bien",
   "closer": "rapproché de # millièmes",
   "apart": "écarté de # millièmes",
-  "only": "Cette carte montre A–Z, a–z et 0–9",
+  "only": "Ce caractère n’est pas encore dans la police.",
   "key": [
    "Les cases blanches",
    "Les cases noires"
@@ -130,5 +130,6 @@
   "lang": "fr"
  },
  "name": "Français",
- "path": "/fr/"
+ "path": "/fr/",
+ "pair_note": "Tu peux saisir n’importe quel caractère de la police dans les deux champs."
 }

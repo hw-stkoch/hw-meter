@@ -32,7 +32,7 @@
  "right": "Oikea merkki",
  "pairsp": "Parien välit",
  "map_label": "Kartta, jossa on 3 844 kirjainparia. Liiku nuolinäppäimillä.",
- "map_note": "Jokainen ruutu on pari: rivi on vasen kirjain, sarake oikea, molemmissa A–Z, a–z, 0–9. <span id=\"key\"></span> siirtyvät lähemmäs toisiaan, punaiset kauemmas, tyhjät sopivat jo. Vie hiiri kartan päälle tai käytä nuolinäppäimiä. Näytetty vahvuus on Regular.",
+ "map_note": "Jokainen ruutu on pari: rivi on vasen kirjain, sarake oikea, molemmissa <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> siirtyvät lähemmäs toisiaan, punaiset kauemmas, tyhjät sopivat jo. Vie hiiri kartan päälle tai käytä nuolinäppäimiä. Näytetty vahvuus on Regular.",
  "feat_h": "Pieniä lisiä",
  "feat_p": "Aikatauluihin, resepteihin ja salasanoihin. Napsauta esimerkkiä ja katso, mikä muuttuu.",
  "lang_h": "Kaikille ajoille,<br>kaikille kansoille",
@@ -97,7 +97,7 @@
   "fits": "sopii jo",
   "closer": "# tuhannesosaa lähempänä",
   "apart": "# tuhannesosaa kauempana",
-  "only": "Tämä kartta näyttää merkit A–Z, a–z ja 0–9",
+  "only": "Tätä merkkiä ei vielä ole fontissa.",
   "key": [
    "Valkoiset ruudut",
    "Mustat ruudut"
@@ -131,5 +131,6 @@
   "lang": "fi"
  },
  "name": "Suomi",
- "path": "/fi/"
+ "path": "/fi/",
+ "pair_note": "Voit kirjoittaa kahteen kenttään minkä tahansa fontin merkin."
 }

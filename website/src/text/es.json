@@ -31,7 +31,7 @@
  "right": "Carácter derecho",
  "pairsp": "Espacio entre pares",
  "map_label": "Mapa de 3844 pares de letras. Muévete con las teclas de flecha.",
- "map_note": "Cada casilla es un par: la fila es la letra izquierda y la columna la derecha, siempre A–Z, a–z, 0–9. <span id=\"key\"></span> se acercan, las rojas se separan y las vacías ya encajan. Pasa el ratón por encima o usa las flechas. Se muestra el peso Regular.",
+ "map_note": "Cada casilla es un par: la fila es la letra izquierda y la columna la derecha, siempre <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> se acercan, las rojas se separan y las vacías ya encajan. Pasa el ratón por encima o usa las flechas. Se muestra el peso Regular.",
  "feat_h": "Pequeños extras",
  "feat_p": "Para horarios, recetas y contraseñas. Haz clic en un ejemplo y mira qué cambia.",
  "lang_h": "Para todos los tiempos,<br>para todos los pueblos",
@@ -96,7 +96,7 @@
   "fits": "ya encaja",
   "closer": "# milésimas más cerca",
   "apart": "# milésimas más lejos",
-  "only": "Este mapa muestra A–Z, a–z y 0–9",
+  "only": "Este carácter todavía no está en la tipografía.",
   "key": [
    "Las casillas blancas",
    "Las casillas negras"
@@ -130,5 +130,6 @@
   "lang": "es"
  },
  "name": "Español",
- "path": "/es/"
+ "path": "/es/",
+ "pair_note": "En los dos campos puedes escribir cualquier carácter de la tipografía."
 }

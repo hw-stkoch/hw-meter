@@ -31,7 +31,7 @@
  "right": "Rechtes Zeichen",
  "pairsp": "Paarabstand",
  "map_label": "Karte mit 3.844 Buchstabenpaaren. Mit den Pfeiltasten bewegen.",
- "map_note": "Jedes Feld ist ein Paar: links die Zeile, oben die Spalte, jeweils A–Z, a–z, 0–9. <span id=\"key\"></span> rücken enger zusammen, rote Felder weiter auseinander, leere passen schon. Fahr mit der Maus darüber oder nimm die Pfeiltasten. Gezeigt ist das Gewicht Regular.",
+ "map_note": "Jedes Feld ist ein Paar: links die Zeile, oben die Spalte, jeweils <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> rücken enger zusammen, rote Felder weiter auseinander, leere passen schon. Fahr mit der Maus darüber oder nimm die Pfeiltasten. Gezeigt ist das Gewicht Regular.",
  "feat_h": "Kleine Extras",
  "feat_p": "Für Fahrpläne, Rezepte und Passwörter. Klick ein Beispiel an und schau, was sich ändert.",
  "lang_h": "Für alle Zeiten,<br>für alle Völker",
@@ -96,7 +96,7 @@
   "fits": "passt schon",
   "closer": "um # Tausendstel enger",
   "apart": "um # Tausendstel weiter",
-  "only": "Diese Karte zeigt A–Z, a–z und 0–9",
+  "only": "Dieses Zeichen ist noch nicht in der Schrift.",
   "key": [
    "Weiße Felder",
    "Schwarze Felder"
@@ -130,5 +130,6 @@
   "lang": "de"
  },
  "name": "Deutsch",
- "path": "/de/"
+ "path": "/de/",
+ "pair_note": "In die beiden Felder kannst du jedes Zeichen der Schrift eintippen."
 }

@@ -24,6 +24,15 @@
 <link rel="alternate" hreflang="sv" href="https://meter.sarl/sv/">
 <link rel="alternate" hreflang="uk" href="https://meter.sarl/uk/">
 <link rel="alternate" hreflang="x-default" href="https://meter.sarl/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HW Meter">
+<meta property="og:title" content="HW Meter: tipografía libre para latino, cirílico y griego">
+<meta property="og:description" content="Escribe en polaco, ucraniano y griego con una sola tipografía. HW Meter es variable, libre y está dibujada por st koch. Pruébala y descárgala gratis.">
+<meta property="og:url" content="https://meter.sarl/es/">
+<meta property="og:image" content="https://meter.sarl/es/share.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/HWMeter-Variable.woff2?v=0.4-3" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
@@ -49,6 +58,8 @@ header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:ce
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;text-decoration:none}
 .btn:hover{background:var(--red);color:#000}
 .give{display:flex;flex-wrap:wrap;gap:12px}
+/* Large text always gets the display cut, also where the browser does not set it by itself */
+#word,h1,h2,#big,footer div{font-variation-settings:"opsz" 32}
 .hero{padding-top:clamp(20px,3vw,40px)}
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;align-items:start}
 h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weight:600}
@@ -76,10 +87,10 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--red);margin:0}
 .chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .weights button{display:grid;grid-template-columns:8.5em 1fr;gap:16px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;cursor:pointer}
 .weights{margin-top:36px}.weights small{font-weight:400}.weights span{font-size:clamp(23px,4vw,50px);line-height:1.15}.weights button:hover span{color:var(--red)}
-.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:32px clamp(24px,4vw,64px);margin-top:40px;align-items:start}
+.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:32px clamp(24px,4vw,64px);margin-top:28px;align-items:start}
 .pair svg{display:block;width:100%;height:auto}#map{aspect-ratio:1;cursor:crosshair;touch-action:manipulation}#map svg{width:auto;height:auto}
 #a,#b{width:58px;height:52px;text-align:center;font-size:24px;border:1px solid var(--ink);background:none;border-radius:99px}
-#say{font-weight:600;font-size:20px;margin:0 0 14px}
+#note{display:grid}#note>span{grid-area:1/1;visibility:hidden}#note>.on{visibility:visible}.range{white-space:nowrap}#say{font-weight:600;font-size:20px;margin:0 0 14px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:36px}
 .feat button{text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 0 18px;cursor:pointer}
 .feat i{font-style:normal;float:right;font-size:14px;color:var(--soft)}.feat [aria-pressed=true] i{color:light-dark(#c92a07,#ff6a45);font-weight:600}
@@ -127,12 +138,14 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 
 <section class="band" id="spacing"><h2>3844 pares, medidos uno a uno</h2>
 <p>Una T y una o quieren estar más cerca que dos H. Lo normal es corregir solo los pares difíciles. En HW Meter, el blanco entre las letras está medido línea por línea en cada par. Así una palabra se mantiene tranquila, sean cuales sean las letras que se encuentren en ella.</p>
+<div class="row" id="maps" style="margin-top:28px"></div>
 <div class="pair"><div>
 <svg id="draw" viewBox="0 0 6000 4100" role="img" aria-labelledby="say"></svg>
 <p id="say" aria-live="polite"></p>
 <div class="row"><input id="a" maxlength="1" value="T" aria-label="Carácter izquierdo" autocomplete="off" autocapitalize="off"><input id="b" maxlength="1" value="o" aria-label="Carácter derecho" autocomplete="off" autocapitalize="off"><label class="tick" for="kern"><input type="checkbox" id="kern" checked>Espacio entre pares</label></div>
+<p class="note" style="margin-top:12px">En los dos campos puedes escribir cualquier carácter de la tipografía.</p>
 </div><div><div id="map" tabindex="0" role="application" aria-label="Mapa de 3844 pares de letras. Muévete con las teclas de flecha."></div>
-<p class="note" style="margin-top:12px">Cada casilla es un par: la fila es la letra izquierda y la columna la derecha, siempre A–Z, a–z, 0–9. <span id="key"></span> se acercan, las rojas se separan y las vacías ya encajan. Pasa el ratón por encima o usa las flechas. Se muestra el peso Regular.</p></div></div>
+<p class="note" id="note" style="margin-top:12px">Cada casilla es un par: la fila es la letra izquierda y la columna la derecha, siempre <span id="range">A–Z, a–z, 0–9</span>. <span id="key"></span> se acercan, las rojas se separan y las vacías ya encajan. Pasa el ratón por encima o usa las flechas. Se muestra el peso Regular.</p></div></div>
 </section>
 
 <section class="band" id="features"><h2>Pequeños extras</h2><p>Para horarios, recetas y contraseñas. Haz clic en un ejemplo y mira qué cambia.</p><div class="feat" id="feat"></div></section>
@@ -151,7 +164,7 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <script src="/data.js"></script>
 <script src="/es/languages.js"></script>
 <script>{
-const T={"presets":[["Titular","El ritmo viaja: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",600],["Finísima","Nieve en la línea del norte",100],["Negra","Cuarzo & terciopelo negro",900],["Inclinada","Carga pesada, puerta 17",700,0,10],["Texto pequeño","Vía 14, 07:41, con parada en Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. y Kyiv. Conserve su billete (n.º 1174–07) hasta salir de la estación.",400,16]],"lines":["Nieve en la línea del norte","Lluvia ligera, 4° al mediodía","Un andén tranquilo en Aarhus","Se reanuda el servicio","Onda media, 1440 kHz","Setenta y un kilómetros","La negrita viaja rápido","Carga pesada, puerta 17","Cuarzo & terciopelo negro"],"fixed":"solo márgenes fijos","fits":"ya encaja","closer":"# milésimas más cerca","apart":"# milésimas más lejos","only":"Este mapa muestra A–Z, a–z y 0–9","key":["Las casillas blancas","Las casillas negras"],"feats":["Cifras tabulares","Cero con barra","Fracciones","Formas para mayúsculas","l con pie","Uno con pie","Superíndice","Subíndice","Formas búlgaras","б serbia y macedonia"],"on":"sí","off":"no","sets":["Latino","Cirílico","Griego","Cifras y signos"],"thanks":"La descarga está en marcha. ¡Disfruta de HW Meter! Si quieres, puedes apoyarme aquí mismo.","yes":"Sí, están todas las letras.","miss":"Casi. Todavía faltan:","script":"Todavía no. Escritura:","count":"Escribe un nombre, por ejemplo hausa o tártaro.","none":"Este idioma no está en mi lista. Escríbeme y lo miro.","lang":"es"};
+const T={"presets":[["Titular","El ritmo viaja: Kyiv 07:41, Αθήνα 11:17, Łódź 14:10",600],["Finísima","Nieve en la línea del norte",100],["Negra","Cuarzo & terciopelo negro",900],["Inclinada","Carga pesada, puerta 17",700,0,10],["Texto pequeño","Vía 14, 07:41, con parada en Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. y Kyiv. Conserve su billete (n.º 1174–07) hasta salir de la estación.",400,16]],"lines":["Nieve en la línea del norte","Lluvia ligera, 4° al mediodía","Un andén tranquilo en Aarhus","Se reanuda el servicio","Onda media, 1440 kHz","Setenta y un kilómetros","La negrita viaja rápido","Carga pesada, puerta 17","Cuarzo & terciopelo negro"],"fixed":"solo márgenes fijos","fits":"ya encaja","closer":"# milésimas más cerca","apart":"# milésimas más lejos","only":"Este carácter todavía no está en la tipografía.","key":["Las casillas blancas","Las casillas negras"],"feats":["Cifras tabulares","Cero con barra","Fracciones","Formas para mayúsculas","l con pie","Uno con pie","Superíndice","Subíndice","Formas búlgaras","б serbia y macedonia"],"on":"sí","off":"no","sets":["Latino","Cirílico","Griego","Cifras y signos"],"thanks":"La descarga está en marcha. ¡Disfruta de HW Meter! Si quieres, puedes apoyarme aquí mismo.","yes":"Sí, están todas las letras.","miss":"Casi. Todavía faltan:","script":"Todavía no. Escritura:","count":"Escribe un nombre, por ejemplo hausa o tártaro.","none":"Este idioma no está en mi lista. Escríbeme y lo miro.","lang":"es"};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const press=(box,el)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===el));
 
@@ -199,18 +212,29 @@ $('weights').innerHTML=names.map((n,i)=>`<button><small>${n} ${100*i+100}</small
 [...$('weights').children].forEach((b,i)=>b.onclick=()=>{load(lines[i],100*i+100,big());$('try').scrollIntoView()});
 
 // Pair spacing: everything is drawn as vectors, straight from the outlines of the font
-const N=CHARS.length,XH=2160,CAP=2864,map=$('map');
-let L=CHARS.indexOf('T'),R=CHARS.indexOf('o');
+const XH=2160,CAP=2864,map=$('map');
+// Four maps: characters, first pair, range named in the text
+const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
+  ['АБВГҐДЂЕЁЄЖЗИІЇЙЈКЛЉМНЊОПРСТЋУЎФХЦЧЏШЩЪЫЬЭЮЯабвгґдђеёєжзиіїйјклљмнњопрстћуўфхцчџшщъыьэюя','Го','А–Я, а–я, Ґ, Ђ, Є, Ї …'],
+  ['ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρςστυφχψω','Το','Α–Ω, α–ω'],
+  ['0123456789.,:;…!¡?¿\'"‘’‚“”„‹›«»-–—()[]{}/\\|&@#%‰*†‡§¶•·+−×÷=<>~^°€$£¥₴₺₽₹₿©®™№','7.','0–9 . , ! ? & @ % € …']];
+let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
+// Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
+let loading,all;
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.4';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const basic=c=>CHARS.includes(c);
+const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
+const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];
 // The map sits on whole device pixels, so that all squares are equally large and sharp
-let cell=0;
+let cell=0,drawn=-1;
 const drawMap=()=>{
-  const dpr=devicePixelRatio||1,c=Math.floor(map.clientWidth*dpr/N),g=Math.max(1,Math.round(dpr*.75));if(!c||c===cell)return;cell=c;
+  const dpr=devicePixelRatio||1,c=Math.floor(map.clientWidth*dpr/N),g=Math.max(1,Math.round(dpr*.75));if(!c||c===cell&&drawn===mapSet)return;cell=c;drawn=mapSet;
   const paths={};
-  for(let i=0;i<PAIRS.length;i++){const k=PAIRS[i];if(!k)continue;const o=Math.min(1,.12+Math.abs(k)/170).toFixed(2),key=(k<0?'currentColor':'#f2360d')+'" fill-opacity="'+o;(paths[key]??=[]).push(`M${i%N*c} ${(i/N|0)*c}h${c-g}v${c-g}h${g-c}z`)}
+  chars.forEach((l,y)=>chars.forEach((r,x)=>{const k=kern(l,r);if(!k)return;const o=Math.min(1,.12+Math.abs(k)/170).toFixed(2),key=(k<0?'currentColor':'#f2360d')+'" fill-opacity="'+o;(paths[key]??=[]).push(`M${x*c} ${y*c}h${c-g}v${c-g}h${g-c}z`)}));
   const size=N*c;
   map.innerHTML=`<svg viewBox="0 0 ${size} ${size}" style="width:${size/dpr}px;height:${size/dpr}px" shape-rendering="crispEdges">${Object.entries(paths).map(([k,d])=>`<path fill="${k}" d="${d.join('')}"/>`).join('')}<g id="mark"><path fill="none" stroke="currentColor" stroke-width="${4*g}" d="M${-g} ${-g}h${c+g}v${c+g}h${-c-g}z"/><path fill="none" stroke="#f2360d" stroke-width="${2*g}" d="M${-g} ${-g}h${c+g}v${c+g}h${-c-g}z"/></g></svg>`;
   mark()};
-const mark=()=>$('mark')?.setAttribute('transform',`translate(${R*cell} ${L*cell})`);
+const mark=()=>{const m=$('mark'),x=chars.indexOf(b),y=chars.indexOf(a);if(!m)return;m.setAttribute('visibility',x<0||y<0?'hidden':'visible');m.setAttribute('transform',`translate(${x*cell} ${y*cell})`)};
 
 // Outline as line segments. Only used to find the edge of the field, never drawn.
 const STEP=8,LOW=-1000,HIGH=3200,ROWS=(HIGH-LOW)/STEP;
@@ -226,7 +250,7 @@ const flat=d=>{const out=[];let x=0,y=0,sx=0,sy=0;const line=(a,b)=>{if(b!==y)ou
 // Returned as distance in the direction of the gap, with the ink that lies behind it.
 const cache={};
 const side=(ch,dir)=>cache[ch+dir]??=(()=>{
-  const seg=flat(OUTLINES[ch][1]),e=[],ink=[];
+  const seg=flat(outline(ch)[1]),e=[],ink=[];
   for(let r=0;r<ROWS;r++){const y=LOW+(r+.5)*STEP,xs=[];
     for(const [a,b,c,d] of seg)if((b<=y)!==(d<=y))xs.push([(a+(y-b)/(d-b)*(c-a))*dir,d>b?1:-1]);
     xs.sort((p,q)=>q[0]-p[0]);
@@ -244,32 +268,59 @@ const side=(ch,dir)=>cache[ch+dir]??=(()=>{
       if(back&&m>=slope){slope=m;best=q}}
     if(best===null||slope<-6)continue;
     for(let k=n;k!==best;k+=s){const v=e[r]+slope*Math.abs(k-r);if(out[k]===null||v>out[k]){out[k]=v;ink[k]=0}}}};
-  if(!/[ijy]/.test(ch)){close(first,end,1);close(end,first,-1)}
+  if(!/[ijyıȷіјуў]/.test(ch)){close(first,end,1);close(end,first,-1)}
   return {e:out,ink}})();
 // Up to cap height only where both facing sides are that tall, otherwise up to x-height
 const tallRight=/[A-Zdfl0-9]/,tallLeft=/[A-Zbfhkl0-9]/;
+// Accents do not count: the field follows the plain letter, if that has the same width
+const plain=c=>{const p=c.normalize('NFD')[0];return p!==c&&(basic(p)||all.at.has(p))&&outline(p)[0]===outline(c)[0]?p:c};
+const tall=(c,dir)=>{const p=c.normalize('NFD')[0];
+  if(/[A-Za-z0-9]/.test(p))return(dir>0?tallRight:tallLeft).test(p);
+  if(/\p{Lu}/u.test(p))return true;
+  const {e}=side(plain(c),dir),max=Math.max(...e.filter(v=>v!==null)),rows=e.slice((XH+100-LOW)/STEP,(CAP-100-LOW)/STEP);
+  return rows.filter(v=>v!==null&&v>max-500).length>rows.length*.8};
 // The edge runs a little underneath the letter, which is painted on top as a true curve.
 const edge=(ch,dir,top)=>{const {e,ink}=side(ch,dir),a=-LOW/STEP,b=(top-LOW)/STEP,pts=[];
-  const under=r=>{const v=e[r];if(v===null)return null;if(!ink[r])return v;
+  // Low or high characters such as . or – do not fill the field: go on straight from their widest point
+  const max=Math.max(...e.filter(v=>v!==null)),wide=e.indexOf(max),noTop=e[b-1]===null,noFoot=e[a]===null;
+  const under=r=>{const v=e[r];if(noTop&&r>wide||noFoot&&r<wide)return max;if(v===null)return null;if(!ink[r])return v;
     let m=v;for(let k=r-2;k<=r+2;k++)if(e[k]!=null)m=Math.min(m,e[k]);
     return Math.max(m-24,v-ink[r]*(m<v-60?1:.5))};
   for(let r=a;r<b;r++){const v=under(r)??under(r-1)??0;pts.push([v*dir,(r-a)*STEP],[v*dir,(r-a+1)*STEP])}
   return pts};
 const drawPair=()=>{
-  const a=CHARS[L],b=CHARS[R],k=PAIRS[L*N+R],on=$('kern').checked,[wa,pa]=OUTLINES[a],[wb,pb]=OUTLINES[b],adv=wa+(on?k:0);
-  const top=tallRight.test(a)&&tallLeft.test(b)?CAP:XH,w=Math.max(6000,adv+wb+300),h=w*41/60,x0=(w-adv-wb)/2,base=(h-4100)/2+3040;
-  const l=edge(a,1,top),r=edge(b,-1,top).map(([x,y])=>[x+adv,y]).reverse();
+  const k=kern(a,b),on=$('kern').checked,[wa,pa]=outline(a),[wb,pb]=outline(b),adv=wa+(on?k:0);
+  // Accents and long descenders get more room, everything else keeps one scale
+  const ys=[pa,pb].flatMap(p=>flat(p).flatMap(s=>[s[1],s[3]])),up=Math.max(3040,Math.max(0,...ys)+60),down=Math.max(1060,60-Math.min(0,...ys));
+  const top=tall(a,1)&&tall(b,-1)?CAP:XH,w=Math.max(6000,adv+wb+300,(up+down)*60/41),h=w*41/60,x0=(w-adv-wb)/2,base=(h-up-down)/2+up;
+  const l=edge(plain(a),1,top),r=edge(plain(b),-1,top).map(([x,y])=>[x+adv,y]).reverse();
   const field=l.concat(r).map(([x,y])=>x.toFixed(1)+','+y).join(' ');
   const rule=y=>`<path d="M${-x0} ${y}h${w}" stroke="currentColor" stroke-opacity=".45" vector-effect="non-scaling-stroke"/>`;
   $('draw').setAttribute('viewBox',`0 0 ${w} ${h}`);
   $('draw').innerHTML=`<g transform="translate(${x0} ${base}) scale(1 -1)"><polygon fill="#f2360d" points="${field}"/>${rule(0)+rule(XH)+rule(CAP)}<path fill="currentColor" d="${pa}"/><path fill="currentColor" d="${pb}" transform="translate(${adv} 0)"/></g>`;
   const t=Math.ceil(Math.abs(k)/4-.5);
   $('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
-const pick=(l,r)=>{L=l;R=r;$('a').value=CHARS[l];$('b').value=CHARS[r];mark();drawPair()};
-const at=e=>{const b=map.firstElementChild.getBoundingClientRect(),f=v=>Math.min(N-1,Math.max(0,Math.floor(v*N))),l=f((e.clientY-b.top)/b.height),r=f((e.clientX-b.left)/b.width);if(l!==L||r!==R)pick(l,r)};
+const pick=(l,r)=>{a=l;b=r;$('a').value=l;$('b').value=r;mark();drawPair()};
+const showMap=(n,keep)=>{const [c,p,t]=MAPS[n];mapSet=n;chars=[...c];N=chars.length;[...$('note').children].forEach((m,i)=>m.classList.toggle('on',i===n));map.setAttribute('aria-label',LABEL.replace(/3\D?844/,(N*N).toLocaleString(T.lang)));press($('maps'),$('maps').children[n]);if(!keep&&(!chars.includes(a)||!chars.includes(b)))[a,b]=p;drawMap();pick(a,b)};
+const LABEL=map.getAttribute('aria-label');
+// All four notes lie on top of each other, so the height never changes
+const NOTE=$('note').innerHTML;$('note').innerHTML=MAPS.map(([,,t],i)=>`<span${i?'':' class="on"'}>${NOTE.replace(/<span id="range">.*?<\/span>(\.?)/,(_,dot)=>`<span class="range">${esc(t)}</span>${t.endsWith('…')?'':dot}`)}</span>`).join('');
+$('maps').innerHTML=T.sets.map(n=>`<button class="chip">${n}</button>`).join('');press($('maps'),$('maps').firstElementChild);
+[...$('maps').children].forEach((m,n)=>m.onclick=()=>n?more().then(()=>showMap(n),()=>{}):showMap(0));
+$('spacing').addEventListener('pointerover',()=>more().catch(()=>{}),{once:true});
+const at=e=>{const m=map.firstElementChild.getBoundingClientRect(),f=v=>Math.min(N-1,Math.max(0,Math.floor(v*N))),l=chars[f((e.clientY-m.top)/m.height)],r=chars[f((e.clientX-m.left)/m.width)];if(l!==a||r!==b)pick(l,r)};
 map.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')at(e)});map.addEventListener('click',at);
-map.addEventListener('keydown',e=>{const d={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];if(d){e.preventDefault();pick((L+d[0]+N)%N,(R+d[1]+N)%N)}});
-for(const i of['a','b']){$(i).addEventListener('focus',()=>$(i).select());$(i).addEventListener('input',()=>{const n=CHARS.indexOf($(i).value);if($(i).value&&n>=0)i==='a'?pick(n,R):pick(L,n);else if($(i).value)$('say').textContent=T.only})}
+map.addEventListener('keydown',e=>{const d={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];if(d){e.preventDefault();const s=(c,n)=>chars[(Math.max(0,chars.indexOf(c))+n+N)%N];pick(s(a,d[0]),s(b,d[1]))}});
+// A typed character can be any of the font. The map changes with it if it holds both.
+const typed=async i=>{const c=$(i).value.normalize('NFC');if(!c)return;
+  if(!basic(c)||!basic(a)||!basic(b))try{await more()}catch{return}
+  if($(i).value.normalize('NFC')!==c)return;
+  if(!basic(c)&&!all.at.has(c)){$('say').textContent=T.only;return}
+  const [l,r]=i==='a'?[c,b]:[a,c],both=chars.includes(l)&&chars.includes(r)?mapSet:MAPS.findIndex(m=>m[0].includes(l)&&m[0].includes(r));
+  // Pairs that are on no map, such as accented letters, get the map of their script
+  const script=[/\p{Script=Latin}/u,/\p{Script=Cyrillic}/u,/\p{Script=Greek}/u].findIndex(x=>x.test(l+r)),n=both<0&&script>=0?script:both;
+  if(n>=0&&n!==mapSet){[a,b]=[l,r];showMap(n,true)}else pick(l,r)};
+for(const i of['a','b']){$(i).addEventListener('focus',()=>$(i).select());$(i).addEventListener('input',e=>{if(!e.isComposing)typed(i)});$(i).addEventListener('compositionend',()=>typed(i))}
 $('kern').addEventListener('input',drawPair);
 const theme=()=>{const dark=getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)';$('key').textContent=T.key[dark?0:1]};
 const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});

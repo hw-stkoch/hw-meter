@@ -31,7 +31,7 @@
  "right": "Carattere a destra",
  "pairsp": "Spazio tra le coppie",
  "map_label": "Mappa di 3.844 coppie di lettere. Spostati con i tasti freccia.",
- "map_note": "Ogni casella è una coppia: la riga è la lettera a sinistra, la colonna quella a destra, sempre A–Z, a–z, 0–9. <span id=\"key\"></span> si avvicinano, quelle rosse si allontanano, quelle vuote vanno già bene. Passaci sopra con il mouse o usa le frecce. Il peso mostrato è Regular.",
+ "map_note": "Ogni casella è una coppia: la riga è la lettera a sinistra, la colonna quella a destra, sempre <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> si avvicinano, quelle rosse si allontanano, quelle vuote vanno già bene. Passaci sopra con il mouse o usa le frecce. Il peso mostrato è Regular.",
  "feat_h": "Piccoli extra",
  "feat_p": "Per orari, ricette e password. Clicca su un esempio e guarda che cosa cambia.",
  "lang_h": "Per tutti i tempi,<br>per tutti i popoli",
@@ -96,7 +96,7 @@
   "fits": "va già bene",
   "closer": "# millesimi più vicino",
   "apart": "# millesimi più lontano",
-  "only": "Questa mappa mostra A–Z, a–z e 0–9",
+  "only": "Questo segno non c’è ancora.",
   "key": [
    "Le caselle bianche",
    "Le caselle nere"
@@ -130,5 +130,6 @@
   "lang": "it"
  },
  "name": "Italiano",
- "path": "/it/"
+ "path": "/it/",
+ "pair_note": "Nei due campi puoi scrivere qualsiasi segno del carattere."
 }

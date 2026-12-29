@@ -31,7 +31,7 @@
  "right": "Caractere da direita",
  "pairsp": "Espaço entre pares",
  "map_label": "Mapa de 3.844 pares de letras. Use as setas do teclado para se mover.",
- "map_note": "Cada quadrado é um par: a linha é a letra da esquerda e a coluna a da direita, sempre A–Z, a–z, 0–9. <span id=\"key\"></span> se aproximam, os vermelhos se afastam e os vazios já encaixam. Passe o mouse por cima ou use as setas. O peso mostrado é o Regular.",
+ "map_note": "Cada quadrado é um par: a linha é a letra da esquerda e a coluna a da direita, sempre <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> se aproximam, os vermelhos se afastam e os vazios já encaixam. Passe o mouse por cima ou use as setas. O peso mostrado é o Regular.",
  "feat_h": "Pequenos extras",
  "feat_p": "Para horários, receitas e senhas. Clique em um exemplo e veja o que muda.",
  "lang_h": "Para todos os tempos,<br>para todos os povos",
@@ -96,7 +96,7 @@
   "fits": "já encaixa",
   "closer": "# milésimos mais perto",
   "apart": "# milésimos mais longe",
-  "only": "Este mapa mostra A–Z, a–z e 0–9",
+  "only": "Esse caractere ainda não está na fonte.",
   "key": [
    "Os quadrados brancos",
    "Os quadrados pretos"
@@ -130,5 +130,6 @@
   "lang": "pt-BR"
  },
  "name": "Português",
- "path": "/pt/"
+ "path": "/pt/",
+ "pair_note": "Nos dois campos você pode digitar qualquer caractere da fonte."
 }

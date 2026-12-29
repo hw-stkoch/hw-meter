@@ -31,7 +31,7 @@
  "right": "Rechterteken",
  "pairsp": "Paarafstand",
  "map_label": "Kaart van 3.844 letterparen. Beweeg met de pijltjestoetsen.",
- "map_note": "Elk vakje is een paar: de rij is de linkerletter, de kolom de rechter, steeds A–Z, a–z, 0–9. <span id=\"key\"></span> schuiven naar elkaar toe, rode uit elkaar, lege passen al. Ga er met de muis overheen of gebruik de pijltjestoetsen. Je ziet het gewicht Regular.",
+ "map_note": "Elk vakje is een paar: de rij is de linkerletter, de kolom de rechter, steeds <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> schuiven naar elkaar toe, rode uit elkaar, lege passen al. Ga er met de muis overheen of gebruik de pijltjestoetsen. Je ziet het gewicht Regular.",
  "feat_h": "Kleine extra’s",
  "feat_p": "Voor dienstregelingen, recepten en wachtwoorden. Klik op een voorbeeld en kijk wat er verandert.",
  "lang_h": "Voor alle tijden,<br>voor alle volkeren",
@@ -96,7 +96,7 @@
   "fits": "past al",
   "closer": "# duizendsten dichterbij",
   "apart": "# duizendsten verder weg",
-  "only": "Deze kaart toont A–Z, a–z en 0–9",
+  "only": "Dit teken zit nog niet in het lettertype.",
   "key": [
    "Witte vakjes",
    "Zwarte vakjes"
@@ -130,5 +130,6 @@
   "lang": "nl"
  },
  "name": "Nederlands",
- "path": "/nl/"
+ "path": "/nl/",
+ "pair_note": "In de twee velden kun je elk teken van het lettertype typen."
 }

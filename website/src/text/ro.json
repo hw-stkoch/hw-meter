@@ -31,7 +31,7 @@
  "right": "Caracterul din dreapta",
  "pairsp": "Spațiul perechii",
  "map_label": "Hartă cu 3.844 de perechi de litere. Mișcă-te cu tastele săgeți.",
- "map_note": "Fiecare căsuță este o pereche: rândul este litera din stânga, coloana cea din dreapta, de fiecare dată A–Z, a–z, 0–9. <span id=\"key\"></span> se apropie, cele roșii se depărtează, cele goale se potrivesc deja. Treci cu mouse-ul peste ele sau folosește săgețile. Grosimea afișată este Regular.",
+ "map_note": "Fiecare căsuță este o pereche: rândul este litera din stânga, coloana cea din dreapta, de fiecare dată <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> se apropie, cele roșii se depărtează, cele goale se potrivesc deja. Treci cu mouse-ul peste ele sau folosește săgețile. Grosimea afișată este Regular.",
  "feat_h": "Mici extra",
  "feat_p": "Pentru orare, rețete și parole. Dă clic pe un exemplu și vezi ce se schimbă.",
  "lang_h": "Pentru toate timpurile,<br>pentru toate popoarele",
@@ -96,7 +96,7 @@
   "fits": "se potrivește deja",
   "closer": "cu # miimi mai aproape",
   "apart": "cu # miimi mai departe",
-  "only": "Harta aceasta arată A–Z, a–z și 0–9",
+  "only": "Acest caracter nu este încă în font.",
   "key": [
    "Căsuțele albe",
    "Căsuțele negre"
@@ -130,5 +130,6 @@
   "lang": "ro"
  },
  "name": "Română",
- "path": "/ro/"
+ "path": "/ro/",
+ "pair_note": "În cele două câmpuri poți scrie orice caracter al fontului."
 }

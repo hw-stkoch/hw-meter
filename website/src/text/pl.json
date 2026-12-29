@@ -31,7 +31,7 @@
  "right": "Prawy znak",
  "pairsp": "Odstęp w parze",
  "map_label": "Mapa 3844 par liter. Poruszaj się klawiszami strzałek.",
- "map_note": "Każde pole to para: wiersz to lewa litera, kolumna to prawa, za każdym razem A–Z, a–z, 0–9. <span id=\"key\"></span> zbliżają się do siebie, czerwone się oddalają, puste już pasują. Najedź myszą albo użyj strzałek. Pokazana jest odmiana Regular.",
+ "map_note": "Każde pole to para: wiersz to lewa litera, kolumna to prawa, za każdym razem <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> zbliżają się do siebie, czerwone się oddalają, puste już pasują. Najedź myszą albo użyj strzałek. Pokazana jest odmiana Regular.",
  "feat_h": "Małe dodatki",
  "feat_p": "Do rozkładów jazdy, przepisów i haseł. Kliknij przykład i zobacz, co się zmienia.",
  "lang_h": "Na wszystkie czasy,<br>dla wszystkich ludów",
@@ -96,7 +96,7 @@
   "fits": "już pasuje",
   "closer": "bliżej o # tysięcznych",
   "apart": "dalej o # tysięcznych",
-  "only": "Ta mapa pokazuje A–Z, a–z i 0–9",
+  "only": "Tego znaku jeszcze nie ma w kroju.",
   "key": [
    "Białe pola",
    "Czarne pola"
@@ -130,5 +130,6 @@
   "lang": "pl"
  },
  "name": "Polski",
- "path": "/pl/"
+ "path": "/pl/",
+ "pair_note": "W oba pola możesz wpisać dowolny znak kroju."
 }

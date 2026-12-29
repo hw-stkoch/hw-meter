@@ -32,7 +32,7 @@
  "right": "Sağdaki karakter",
  "pairsp": "Çift aralığı",
  "map_label": "3.844 harf çiftinin haritası. Ok tuşlarıyla gezin.",
- "map_note": "Her kare bir çifttir: satır soldaki harf, sütun sağdaki harf, her seferinde A–Z, a–z, 0–9. <span id=\"key\"></span> yaklaşır, kırmızılar uzaklaşır, boş olanlar zaten uyar. Fareyle üzerinde gezin ya da ok tuşlarını kullan. Gösterilen kalınlık: Regular.",
+ "map_note": "Her kare bir çifttir: satır soldaki harf, sütun sağdaki harf, her seferinde <span id=\"range\">A–Z, a–z, 0–9</span>. <span id=\"key\"></span> yaklaşır, kırmızılar uzaklaşır, boş olanlar zaten uyar. Fareyle üzerinde gezin ya da ok tuşlarını kullan. Gösterilen kalınlık: Regular.",
  "feat_h": "Küçük ekler",
  "feat_p": "Tarifeler, yemek tarifleri ve parolalar için. Bir örneğe tıkla ve neyin değiştiğine bak.",
  "lang_h": "Bütün zamanlar için,<br>bütün halklar için",
@@ -97,7 +97,7 @@
   "fits": "zaten uyuyor",
   "closer": "binde # daha yakın",
   "apart": "binde # daha uzak",
-  "only": "Bu harita A–Z, a–z ve 0–9 arasını gösterir",
+  "only": "Bu karakter henüz yazı tipinde yok.",
   "key": [
    "Beyaz kareler",
    "Siyah kareler"
@@ -131,5 +131,6 @@
   "lang": "tr"
  },
  "name": "Türkçe",
- "path": "/tr/"
+ "path": "/tr/",
+ "pair_note": "İki alana yazı tipindeki her karakteri yazabilirsin."
 }
