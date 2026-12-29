@@ -43,13 +43,13 @@
  "get_h": "Ota se mukaasi.<br>Se ei maksa mitään.",
  "get_h3": "Sinulle",
  "get_p": "Paketissa on muuttuva fontti, 18 erillistä leikkausta ja WOFF2-tiedosto verkkosivuillesi. Sinun ei tarvitse rekisteröityä.",
- "dl": "Lataa HW Meter 0.5",
+ "dl": "Lataa HW Meter 0.8",
  "lic": ": saat käyttää sitä myös maksullisissa töissä.",
  "sup_h": "Minulle",
  "sup_p": "Haluan jatkaa HW Meterin piirtämistä. Hausan, ewen ja tataarin kirjaimet tulivat juuri mukaan. Kannettavani on vanha, ja ostaisin mielelläni uuden. Jos tuet minua, ilahdun kovasti.",
  "kofi": "Tue minua Ko-fissa",
  "pp": "Tue minua PayPalilla",
- "ver": "Versio 0.5, joulukuu 2026. Piirtänyt st koch,",
+ "ver": "Versio 0.8, joulukuu 2026. Piirtänyt st koch,",
  "q": "Löysitkö jotain vinoa? Kirjoita minulle:",
  "js": {
   "presets": [

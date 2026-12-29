@@ -42,13 +42,13 @@
  "get_h": "Emporte-la.<br>Elle ne coûte rien.",
  "get_h3": "Pour toi",
  "get_p": "Le paquet contient la police variable, 18 styles séparés et un fichier WOFF2 pour ton site. Pas besoin de t’inscrire.",
- "dl": "Télécharger HW Meter 0.5",
+ "dl": "Télécharger HW Meter 0.8",
  "lic": " : tu peux aussi l’utiliser pour des travaux payés.",
  "sup_h": "Pour moi",
  "sup_p": "Je veux continuer à dessiner HW Meter. Les lettres du haoussa, de l’éwé et du tatar viennent d’arriver. Mon ordinateur portable est vieux et j’aimerais en acheter un nouveau. Si tu me soutiens, ça me fera très plaisir.",
  "kofi": "Me soutenir sur Ko-fi",
  "pp": "Me soutenir avec PayPal",
- "ver": "Version 0.5, décembre 2026. Dessin : st koch,",
+ "ver": "Version 0.8, décembre 2026. Dessin : st koch,",
  "q": "Tu as trouvé quelque chose de tordu ? Écris-moi :",
  "js": {
   "presets": [

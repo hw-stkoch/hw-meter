@@ -16,9 +16,9 @@ st = TTFont(static); scmap = st.getBestCmap(); glyphs = st.getGlyphSet()
 font = hb.Font(hb.Face(hb.Blob.from_file_path(path)))
 CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 
-def advance(text, kern):
+def advance(text, kern):  # without the automatic forms, because the page draws the plain letters
     b = hb.Buffer(); b.add_str(text); b.guess_segment_properties()
-    hb.shape(font, b, {"kern": kern}); return b.glyph_positions[0].x_advance
+    hb.shape(font, b, {"kern": kern, "calt": False, "rclt": False}); return b.glyph_positions[0].x_advance
 
 pairs = [advance(l + r, True) - advance(l + r, False) for l in CHARS for r in CHARS]
 def outline(c):

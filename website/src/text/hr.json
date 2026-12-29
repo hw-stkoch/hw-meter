@@ -42,13 +42,13 @@
  "get_h": "Ponesi ga sa sobom.<br>Ne košta ništa.",
  "get_h3": "Za tebe",
  "get_p": "U paketu su varijabilni font, 18 zasebnih rezova i datoteka WOFF2 za tvoje web-mjesto. Ne moraš se registrirati.",
- "dl": "Preuzmi HW Meter 0.5",
+ "dl": "Preuzmi HW Meter 0.8",
  "lic": ": smiješ ga koristiti i za plaćene poslove.",
  "sup_h": "Za mene",
  "sup_p": "Želim i dalje crtati HW Meter. Upravo su stigla slova za hausa, ewe i tatarski. Moj je laptop star i želim kupiti novi. Ako me podržiš, razveselit ćeš me.",
  "kofi": "Podrži me na Ko-fiju",
  "pp": "Podrži me putem PayPala",
- "ver": "Verzija 0.5, prosinac 2026. Crtež: st koch,",
+ "ver": "Verzija 0.8, prosinac 2026. Crtež: st koch,",
  "q": "Nešto je krivo? Piši mi:",
  "js": {
   "presets": [

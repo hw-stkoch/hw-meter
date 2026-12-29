@@ -42,13 +42,13 @@
  "get_h": "Vezmi si ho s sebou.<br>Nic nestojí.",
  "get_h3": "Pro tebe",
  "get_p": "V balíčku je variabilní písmo, 18 samostatných řezů a soubor WOFF2 pro tvůj web. Nemusíš se registrovat.",
- "dl": "Stáhnout HW Meter 0.5",
+ "dl": "Stáhnout HW Meter 0.8",
  "lic": ": můžeš ho používat i pro placenou práci.",
  "sup_h": "Pro mě",
  "sup_p": "Chci kreslit HW Meter dál. Právě přibyla písmena pro hauštinu, eweštinu a tatarštinu. Můj notebook je starý a přeju si nový. Když mě podpoříš, uděláš mi radost.",
  "kofi": "Podpoř mě na Ko-fi",
  "pp": "Podpoř mě přes PayPal",
- "ver": "Verze 0.5, prosinec 2026. Kresba: st koch,",
+ "ver": "Verze 0.8, prosinec 2026. Kresba: st koch,",
  "q": "Je tu něco nakřivo? Napiš mi:",
  "js": {
   "presets": [

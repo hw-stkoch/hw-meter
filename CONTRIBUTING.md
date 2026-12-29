@@ -35,6 +35,8 @@ I'm especially unsure about these:
 - the hooks of the Hausa letters Ɓ Ɗ Ƙ Ƴ
 - Ҙ and Ҫ in Bashkir and Chuvash, with a straight descender instead of a cedilla
 - the letters new in 0.5: Ɩ Ɨ Ʉ Ʊ Ǝ Ɠ Ʌ Ʒ for West and Central African languages, Ӕ for Ossetic, Ӈ and Ӄ for Chukchi, Ҝ and Ҹ for Azerbaijani in Cyrillic
+- the letters new in 0.6: polytonic Greek, the phonetic alphabet, and letters for Kanuri, Serer, Skolt Sami, Abkhaz and Nivkh
+- the shapes new in 0.8: a with a foot, the straight tails of g and j, and the forms for very small text
 
 Tell me which character, which language and what is wrong. A screenshot or a photo of a good example helps the most. Please don't trace other typefaces.
 

@@ -35,20 +35,24 @@
 <meta property="og:title" content="HW Meter: fritt typsnitt för latin, kyrilliska och grekiska">
 <meta property="og:description" content="Skriv polska, ukrainska och grekiska med ett enda typsnitt. HW Meter är variabelt, fritt och ritat av st koch. Prova det och ladda ner det gratis.">
 <meta property="og:url" content="https://meter.sarl/sv/">
-<meta property="og:image" content="https://meter.sarl/sv/share.png?v=2">
+<meta property="og:image" content="https://meter.sarl/sv/share.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/font/start-b209b24f.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
-@font-face{font-family:"Names";src:url(/partner/name-ar-fd874401.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+627-629,U+631,U+639,U+644,U+64A}
-@font-face{font-family:"Names";src:url(/partner/name-he-fadab495.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+5D1,U+5D9,U+5E2,U+5E8,U+5EA}
-@font-face{font-family:"Names";src:url(/partner/name-hi-de83344b.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+926,U+928,U+939,U+93F-940,U+94D}
-@font-face{font-family:"Names";src:url(/partner/name-ja-44743eab.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+65E5,U+672C,U+8A9E}
-@font-face{font-family:"Names";src:url(/partner/name-ko-f2b77274.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+AD6D,U+C5B4,U+D55C}
-@font-face{font-family:"Names";src:url(/partner/name-zh-7573cfa6.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+4E2D,U+4F53,U+6587,U+7B80}
+/* The first file has the characters of this website. Rare ones come from the complete font, see tools/webfont.py */
+@font-face{font-family:"HW Meter";src:url(/font/start-b209b24f.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+20-7E,U+A0-A1,U+A3,U+A7,U+A9,U+AB,U+B0,U+B7,U+BA-BB,U+BF-F6,U+F8-FF,U+102-107,U+10C-111,U+118-11B,U+11E-11F,U+128-129,U+130-131,U+139-13A,U+13D-13E,U+141-144,U+147-148,U+150-151,U+158-15B,U+15E-161,U+164-165,U+168-169,U+16E-171,U+178-17E,U+1A0-1A1,U+1AF-1B0,U+218-21B,U+237,U+386,U+388-38A,U+38C,U+38E-3A1,U+3A3-3CE,U+401-402,U+404,U+406-40B,U+40E-44F,U+451-452,U+454,U+456-45B,U+45E-45F,U+490-491,U+49A-49B,U+4A2-4A3,U+4B0-4B1,U+4D8-4D9,U+1E9E,U+1EA0-1EA9,U+1EAC-1EB3,U+1EB6-1EF3,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2116,U+2192}
+@font-face{font-family:"HW Meter";src:url(/font/all-767e7629.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+A2,U+A5-A6,U+A8,U+AA,U+AC,U+AE-AF,U+B1-B6,U+B8-B9,U+BC-BE,U+F7,U+100-101,U+108-10B,U+112-117,U+11C-11D,U+120-127,U+12A-12F,U+132-138,U+13B-13C,U+13F-140,U+145-146,U+14A-14F,U+152-157,U+15C-15D,U+162-163,U+166-167,U+16A-16D,U+172-177,U+181,U+186-18A,U+18E-194,U+196-19D,U+19F,U+1A4-1A5,U+1A9,U+1AC-1AE,U+1B1-1B4,U+1B7,U+1C0-1C3,U+1CD-1F0,U+1F4-1F5,U+1F8-217,U+21E-21F,U+226-233,U+23A,U+23D,U+244-247,U+24C-24D,U+250-276,U+278-27B,U+27D-27E,U+280-284,U+288-292,U+294-295,U+298-299,U+29B-29D,U+29F,U+2A1-2A8,U+2B0-2BC,U+2C0,U+2C6-2C8,U+2CC,U+2D0-2D1,U+2D8-2DE,U+2E0-2E9,U+300-304,U+306-30D,U+30F,U+311-314,U+318-320,U+323-32A,U+32C-331,U+334-335,U+339-33D,U+342,U+345,U+35C,U+361,U+374-375,U+37A,U+37E,U+384-385,U+387,U+3D5,U+3D8-3E1,U+3F2,U+3F9,U+400,U+403,U+405,U+40C-40D,U+450,U+453,U+455,U+45C-45D,U+48C-48F,U+492-499,U+49C-4A1,U+4A4-4AF,U+4B2-4D7,U+4DA-4FF,U+510-513,U+51C-51D,U+524-525,U+528-529,U+1D43,U+1D47-1D4B,U+1D4D,U+1D4F-1D53,U+1D56-1D58,U+1D5B,U+1D9C,U+1DA0,U+1DA4,U+1DAC,U+1DAE,U+1DB4,U+1DB6,U+1DB9,U+1DBB,U+1DBE-1DBF,U+1DC4-1DC9,U+1E00-1E99,U+1EAA-1EAB,U+1EB4-1EB5,U+1EF4-1EF9,U+1F00-1F15,U+1F18-1F1D,U+1F20-1F45,U+1F48-1F4D,U+1F50-1F57,U+1F59,U+1F5B,U+1F5D,U+1F5F-1F7D,U+1F80-1FB4,U+1FB6-1FC4,U+1FC6-1FD3,U+1FD6-1FDB,U+1FDD-1FEF,U+1FF2-1FF4,U+1FF6-1FFE,U+2002-2003,U+2007-200B,U+2010-2011,U+2016,U+2020-2021,U+202F-2030,U+203F,U+2044,U+2070-2071,U+2074-2079,U+207F-2089,U+20A1,U+20A6,U+20A8-20AB,U+20AD-20AE,U+20B1-20B2,U+20B4-20B5,U+20B8-20BA,U+20BC-20BF,U+2122,U+2153-2154,U+215B-215E,U+2190-2191,U+2193,U+2196-2199,U+2212,U+221E,U+2248,U+2260,U+2264-2265,U+25CA,U+2C62,U+2C64-2C65,U+2C6D,U+2C6F-2C73,U+A71B-A71C,U+A78B-A78C,U+A7AA,U+A7AD-A7AE,U+A7B8-A7B9}
+@font-face{font-family:"HW Meter All";src:url(/font/all-767e7629.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"HW Meter Grid";src:url(/font/grid-0b22226a.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"Names";src:url(/partner/name-ar-d2e34f18.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+627-629,U+631,U+639,U+644,U+64A}
+@font-face{font-family:"Names";src:url(/partner/name-he-93a38ffb.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+5D1,U+5D9,U+5E2,U+5E8,U+5EA}
+@font-face{font-family:"Names";src:url(/partner/name-hi-3e519b23.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+926,U+928,U+939,U+93F-940,U+94D}
+@font-face{font-family:"Names";src:url(/partner/name-ja-040ddcbd.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+65E5,U+672C,U+8A9E}
+@font-face{font-family:"Names";src:url(/partner/name-ko-0614a7ee.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+AD6D,U+C5B4,U+D55C}
+@font-face{font-family:"Names";src:url(/partner/name-zh-d924d22d.woff2) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+4E2D,U+4F53,U+6587,U+7B80}
 /* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -61,6 +65,7 @@ h1,h2,p{margin:0}h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weigh
 h2+p{max-width:36em;margin-top:16px}
 small,.note{font-size:14px;line-height:1.45;color:var(--soft)}
 a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+.one{font-family:"HW Meter All","Meter Fallback",Helvetica,Arial,sans-serif}#big.on,#grid{font-family:"HW Meter Grid",Helvetica,Arial,sans-serif}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:10px max(3vw,16px)}
 header b{font-weight:600;margin-inline-end:auto}
@@ -77,7 +82,7 @@ header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:ce
 h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weight:600}
 .intro p{max-width:34em;margin-bottom:18px}
 .fit{container-type:inline-size;margin:clamp(28px,5vw,72px) 0 clamp(20px,3vw,44px)}
-#word{font-size:18.3cqw;line-height:1;height:1em;white-space:nowrap;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#word{font-size:18.09cqw;line-height:1;height:1em;white-space:nowrap;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 24px;border-top:2px solid;padding-top:14px;margin:0}
 .stats dt{font-size:clamp(28px,3.6vw,46px);line-height:1.1;font-weight:500}.stats dd{margin:4px 0 0;font-size:14px;color:var(--soft)}
 #try{background:#000;color:#fff;--ink:#fff;--bg:#000;--soft:#a8a8a8;--line:#444}
@@ -130,14 +135,14 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>Łódź, Київ, Αθήνα.<br>Ett typsnitt.</h1><div><p>Jag är st koch och jag ritar HW Meter. Med det skriver du polska, ukrainska och grekiska utan att byta typsnitt. Svenska, turkiska och vietnamesiska går också bra. Använd det på skärmar, i böcker och på skyltar, från hårfint till riktigt fett.</p><a class="btn" href="#get">Ladda ner HW Meter gratis</a></div></div>
 <div class="fit"><div id="word" dir="ltr" role="img" aria-label="international, satt från tunnaste till svartaste"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1066</dt><dd>tecken</dd></div><div><dt><bdi dir="ltr">100–900</bdi></dt><dd>vikter, steglöst</dd></div><div><dt>3</dt><dd>variabla axlar: vikt, optisk storlek, lutning</dd></div><div><dt>3</dt><dd>skriftsystem: latinskt, kyrilliskt, grekiskt</dd></div></dl>
+<dl class="stats"><div><dt>1551</dt><dd>tecken</dd></div><div><dt><bdi dir="ltr">100–900</bdi></dt><dd>vikter, steglöst</dd></div><div><dt>3</dt><dd>variabla axlar: vikt, optisk storlek, lutning</dd></div><div><dt>3</dt><dd>skriftsystem: latinskt, kyrilliskt, grekiskt</dd></div></dl>
 </section>
 
 <section class="band" id="try">
 <h2>Skriv något, vetja</h2>
 <div class="ctl">
 <div><label for="wght">Vikt <output id="o-wght"></output></label><input type="range" id="wght" min="100" max="900" value="600"></div>
-<div><label for="opsz">Optisk storlek <output id="o-opsz"></output></label><input type="range" id="opsz" min="14" max="32" step="0.5" value="32"></div>
+<div><label for="opsz">Optisk storlek <output id="o-opsz"></output></label><input type="range" id="opsz" min="8" max="32" step="0.5" value="32"></div>
 <div><label for="slnt">Lutning <output id="o-slnt"></output></label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"></div>
 <div><label for="size">Storlek <output id="o-size"></output></label><input type="range" id="size" min="12" max="200" value="96"></div>
 </div>
@@ -165,24 +170,27 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band" id="languages"><h2>För alla tider,<br>för alla folk</h2><p>Det är meterkonventionens motto, och jag gillar tanken: ett mått som tillhör alla. Ett sådant typsnitt vill jag att HW Meter ska bli. Bokstäverna räcker redan till mer än 460 språk. Det är satt och kontrollerat på 40 språk och pinyin, också med vietnamesiskans dubbla accenter. Här är några av dem:</p><p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">Finns ditt språk med?</label><input id="find" type="search" placeholder="Skriv ett språk" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
-<section class="band"><h2>Alla tecken</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid" dir="ltr"></div></div></section>
+<section class="band"><h2>Alla tecken</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr">g</div><p class="note" id="name" style="margin-top:10px">U+0067</p></div><div id="grid" dir="ltr"></div></div></section>
 
 <section class="band" id="get"><h2>Ta det med dig.<br>Det kostar inget.</h2>
-<div class="cols"><div><h3>För dig</h3><p>I paketet finns det variabla typsnittet, 18 enskilda stilar och en WOFF2-fil till din webbplats. Du behöver inte registrera dig.</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>Ladda ner HW Meter 0.5</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: du får använda det i betalda jobb också.</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>För dig</h3><p>I paketet finns det variabla typsnittet, 18 enskilda stilar och en WOFF2-fil till din webbplats. Du behöver inte registrera dig.</p><a class="btn" id="dl" href="/HW-Meter-0.8.zip" download>Ladda ner HW Meter 0.8</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>: du får använda det i betalda jobb också.</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>För mig</h3><p>Jag vill fortsätta rita på HW Meter. Bokstäverna för hausa, ewe och tatariska har precis kommit till. Min laptop är gammal och jag skulle gärna köpa en ny. Om du stöttar mig blir jag glad.</p><div class="give"><a class="btn" id="kofi">Stötta mig på Ko-fi</a><a class="btn" id="pp">Stötta mig med PayPal</a></div></div></div>
 </section>
 </main>
-<footer class="band"><div>HW Meter</div><p>Version 0.5, december 2026. Ritat av st koch, <a href="https://hello---world.com">hello---world.com</a><br>Hittat något som är snett? Skriv till mig: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
+<footer class="band"><div>HW Meter</div><p>Version 0.8, december 2026. Ritat av st koch, <a href="https://hello---world.com">hello---world.com</a><br>Hittat något som är snett? Skriv till mig: <a id="mail" href="#">line(at)meter.sarl</a></p></footer>
 <script src="/data.js"></script>
 <script src="/sv/languages.js"></script>
 <script>{
 const T={"presets":[["Rubrik","Rytmen reser: Kyjiv 07:41, Αθήνα 11:17, Łódź 14:10",600],["Hårfint","Snö på norra linjen",100],["Svart","Kvarts & svart sammet",900],["Lutande","Tungt gods, port 17",700,0,10],["Liten text","Spår 14, 07:41, via Zürich HB, Łódź Fabryczna, Kraków, Praha hl. n. och Kyjiv. Behåll biljetten (nr 1174–07) tills du har lämnat stationen.",400,16]],"lines":["Snö på norra linjen","Lätt regn, 4° mitt på dagen","En stilla perrong i Aarhus","Tågen går igen","Mellanvåg, 1 440 kHz","Sjuttioen kilometer","Fet stil reser snabbt","Tungt gods, port 17","Kvarts & svart sammet"],"fixed":"bara fasta marginaler","fits":"passar redan","closer":"# tusendelar närmare","apart":"# tusendelar längre isär","only":"Det här tecknet finns inte i typsnittet än.","key":["Vita rutor","Svarta rutor"],"feats":["Tabellsiffror","Nolla med streck","Bråk","Former för versaler","l med fot","Etta med fot","Upphöjt","Nedsänkt","Bulgariska former","Serbiskt och makedonskt б"],"on":"på","off":"av","sets":["Latinska","Kyrilliska","Grekiska","Siffror och tecken"],"thanks":"Nedladdningen är igång. Ha det så kul med HW Meter! Om du vill kan du stötta mig direkt här.","yes":"Ja, alla bokstäver finns.","miss":"Nästan. Det saknas ännu:","script":"Inte än. Skriftsystem:","count":"Skriv ett namn, till exempel hausa eller tatariska.","none":"Det här språket finns inte i min lista. Skriv till mig så tittar jag på det.","lang":"sv"};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+// Letters are only spaced within one font file. So a text with a rare character is set completely in the complete font.
+// Only that one has the optical sizes below 14, too.
+const RARE=/[\u{A2}\u{A5}-\u{A6}\u{A8}\u{AA}\u{AC}\u{AE}-\u{AF}\u{B1}-\u{B6}\u{B8}-\u{B9}\u{BC}-\u{BE}\u{F7}\u{100}-\u{101}\u{108}-\u{10B}\u{112}-\u{117}\u{11C}-\u{11D}\u{120}-\u{127}\u{12A}-\u{12F}\u{132}-\u{138}\u{13B}-\u{13C}\u{13F}-\u{140}\u{145}-\u{146}\u{14A}-\u{14F}\u{152}-\u{157}\u{15C}-\u{15D}\u{162}-\u{163}\u{166}-\u{167}\u{16A}-\u{16D}\u{172}-\u{177}\u{181}\u{186}-\u{18A}\u{18E}-\u{194}\u{196}-\u{19D}\u{19F}\u{1A4}-\u{1A5}\u{1A9}\u{1AC}-\u{1AE}\u{1B1}-\u{1B4}\u{1B7}\u{1C0}-\u{1C3}\u{1CD}-\u{1F0}\u{1F4}-\u{1F5}\u{1F8}-\u{217}\u{21E}-\u{21F}\u{226}-\u{233}\u{23A}\u{23D}\u{244}-\u{247}\u{24C}-\u{24D}\u{250}-\u{276}\u{278}-\u{27B}\u{27D}-\u{27E}\u{280}-\u{284}\u{288}-\u{292}\u{294}-\u{295}\u{298}-\u{299}\u{29B}-\u{29D}\u{29F}\u{2A1}-\u{2A8}\u{2B0}-\u{2BC}\u{2C0}\u{2C6}-\u{2C8}\u{2CC}\u{2D0}-\u{2D1}\u{2D8}-\u{2DE}\u{2E0}-\u{2E9}\u{300}-\u{304}\u{306}-\u{30D}\u{30F}\u{311}-\u{314}\u{318}-\u{320}\u{323}-\u{32A}\u{32C}-\u{331}\u{334}-\u{335}\u{339}-\u{33D}\u{342}\u{345}\u{35C}\u{361}\u{374}-\u{375}\u{37A}\u{37E}\u{384}-\u{385}\u{387}\u{3D5}\u{3D8}-\u{3E1}\u{3F2}\u{3F9}\u{400}\u{403}\u{405}\u{40C}-\u{40D}\u{450}\u{453}\u{455}\u{45C}-\u{45D}\u{48C}-\u{48F}\u{492}-\u{499}\u{49C}-\u{4A1}\u{4A4}-\u{4AF}\u{4B2}-\u{4D7}\u{4DA}-\u{4FF}\u{510}-\u{513}\u{51C}-\u{51D}\u{524}-\u{525}\u{528}-\u{529}\u{1D43}\u{1D47}-\u{1D4B}\u{1D4D}\u{1D4F}-\u{1D53}\u{1D56}-\u{1D58}\u{1D5B}\u{1D9C}\u{1DA0}\u{1DA4}\u{1DAC}\u{1DAE}\u{1DB4}\u{1DB6}\u{1DB9}\u{1DBB}\u{1DBE}-\u{1DBF}\u{1DC4}-\u{1DC9}\u{1E00}-\u{1E99}\u{1EAA}-\u{1EAB}\u{1EB4}-\u{1EB5}\u{1EF4}-\u{1EF9}\u{1F00}-\u{1F15}\u{1F18}-\u{1F1D}\u{1F20}-\u{1F45}\u{1F48}-\u{1F4D}\u{1F50}-\u{1F57}\u{1F59}\u{1F5B}\u{1F5D}\u{1F5F}-\u{1F7D}\u{1F80}-\u{1FB4}\u{1FB6}-\u{1FC4}\u{1FC6}-\u{1FD3}\u{1FD6}-\u{1FDB}\u{1FDD}-\u{1FEF}\u{1FF2}-\u{1FF4}\u{1FF6}-\u{1FFE}\u{2002}-\u{2003}\u{2007}-\u{200B}\u{2010}-\u{2011}\u{2016}\u{2020}-\u{2021}\u{202F}-\u{2030}\u{203F}\u{2044}\u{2070}-\u{2071}\u{2074}-\u{2079}\u{207F}-\u{2089}\u{20A1}\u{20A6}\u{20A8}-\u{20AB}\u{20AD}-\u{20AE}\u{20B1}-\u{20B2}\u{20B4}-\u{20B5}\u{20B8}-\u{20BA}\u{20BC}-\u{20BF}\u{2122}\u{2153}-\u{2154}\u{215B}-\u{215E}\u{2190}-\u{2191}\u{2193}\u{2196}-\u{2199}\u{2212}\u{221E}\u{2248}\u{2260}\u{2264}-\u{2265}\u{25CA}\u{2C62}\u{2C64}-\u{2C65}\u{2C6D}\u{2C6F}-\u{2C73}\u{A71B}-\u{A71C}\u{A78B}-\u{A78C}\u{A7AA}\u{A7AD}-\u{A7AE}\u{A7B8}-\u{A7B9}]/u,one=(el,s,small=()=>false)=>{const rare=()=>small()||RARE.test(s());if(!rare())el.classList.remove('one');else if(!el.classList.contains('one'))document.fonts.load('16px "HW Meter All"').then(()=>el.classList.toggle('one',rare()),()=>{})};
 const press=(box,el)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===el));
 
 // Headline: the weight follows the pointer. The size never changes: every frame picks
 // the weights so that the letters fill exactly the same width (advance per em at 100–900).
-const ADV={i:[.1578,.1735,.1895,.2052,.218,.2305,.2432,.2557,.2685],n:[.519,.524,.5288,.5337,.542,.5503,.5585,.5667,.575],t:[.2855,.2988,.312,.3252,.3405,.3555,.3708,.3857,.401],e:[.5258,.532,.5383,.5445,.5525,.5605,.5685,.5765,.5845],r:[.2797,.2948,.31,.325,.3405,.3558,.3713,.3865,.402],a:[.4935,.5005,.5072,.5142,.5242,.534,.544,.5537,.5637],o:[.5375,.5443,.5507,.5575,.566,.5747,.5833,.592,.6005],l:[.157,.1727,.1883,.204,.2167,.2295,.2425,.2552,.268]};
+const ADV={"i":[0.1578,0.1734,0.1891,0.2047,0.2175,0.2303,0.243,0.2557,0.2685],"n":[0.519,0.5238,0.5287,0.5335,0.5417,0.55,0.5583,0.5665,0.5747],"t":[0.2948,0.3091,0.3234,0.3377,0.3538,0.37,0.3861,0.4021,0.4183],"r":[0.278,0.2929,0.3078,0.3227,0.3386,0.3544,0.3703,0.3861,0.402],"e":[0.5162,0.5225,0.5288,0.535,0.5436,0.5522,0.5608,0.5694,0.578],"a":[0.506,0.5148,0.5235,0.5323,0.544,0.5556,0.5674,0.579,0.5907],"o":[0.519,0.526,0.533,0.54,0.5498,0.5596,0.5694,0.5792,0.589],"l":[0.157,0.1727,0.1883,0.204,0.2168,0.2296,0.2424,0.2552,0.268]};
 const word=$('word'),letters=[...word.children],last=letters.length-1;
 const adv=(c,w)=>{const p=(w-100)/100,i=Math.min(7,Math.floor(p));return ADV[c][i]+(ADV[c][i+1]-ADV[c][i])*(p-i)};
 const rest=letters.map((_,i)=>800*i/last),clampW=w=>Math.min(900,Math.max(100,w));
@@ -201,10 +209,10 @@ for(const t of['pointerleave','pointercancel'])word.addEventListener(t,()=>go(re
 
 // Text field
 const text=$('text'),val=i=>+$(i).value;
-const box=$('grow'),grow=()=>{box.dataset.text=text.value};
+const box=$('grow'),grow=()=>{box.dataset.text=text.value;one(box,()=>text.value,()=>val('opsz')<14)};
 const paint=()=>{
   const px=val('size'),auto=$('auto').checked;
-  if(auto)$('opsz').value=Math.min(32,Math.max(14,px));
+  if(auto)$('opsz').value=Math.min(32,Math.max(8,px));
   const o=val('opsz'),s=val('slnt');
   box.style.fontSize=px+'px';box.style.fontWeight=val('wght');
   box.style.fontVariationSettings=`"opsz" ${o},"slnt" ${-s}`;
@@ -233,7 +241,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.8';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];
@@ -311,7 +319,7 @@ const drawPair=()=>{
   $('draw').setAttribute('viewBox',`0 0 ${w} ${h}`);
   $('draw').innerHTML=`<g transform="translate(${x0} ${base}) scale(1 -1)"><polygon fill="#f2360d" points="${field}"/>${rule(0)+rule(XH)+rule(CAP)}<path fill="currentColor" d="${pa}"/><path fill="currentColor" d="${pb}" transform="translate(${adv} 0)"/></g>`;
   const t=Math.ceil(Math.abs(k)/4-.5);
-  $('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
+  one($('say'),()=>a+b);$('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
 const pick=(l,r)=>{a=l;b=r;$('a').value=l;$('b').value=r;mark();drawPair()};
 const showMap=(n,keep)=>{const [c,p,t]=MAPS[n];mapSet=n;chars=[...c];N=chars.length;[...$('note').children].forEach((m,i)=>m.classList.toggle('on',i===n));map.setAttribute('aria-label',LABEL.replace(/3\D?844/,(N*N).toLocaleString(T.lang)));press($('maps'),$('maps').children[n]);if(!keep&&(!chars.includes(a)||!chars.includes(b)))[a,b]=p;drawMap();pick(a,b)};
 const LABEL=map.getAttribute('aria-label');
@@ -339,7 +347,7 @@ const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attrib
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
 
 // Features
-const feats=[[T.feats[0],'tnum','11:47 → 70:14',1],[T.feats[1],'zero','B0O 2070',1],[T.feats[2],'frac','1/2 17/32 3/4',1],[T.feats[3],'case','(A–B) «HI» @H',1],[T.feats[4],'ss01','Illicit will',1],[T.feats[5],'ss02','Il1 1174',1],[T.feats[8],'ss03','Жълтата дюля',1],[T.feats[9],'ss04','Љубазан, бео',1],[T.feats[6],'sups','x2 + y10',0],[T.feats[7],'subs','H2O C6',0]];
+const feats=[[T.feats[0],'tnum','11:47 → 70:14',1],[T.feats[1],'zero','1070 2070',1],[T.feats[2],'frac','1/2 17/32 3/4',1],[T.feats[3],'case','(A–B) «HI» @H',1],[T.feats[4],'ss01','Illicit will',1],[T.feats[5],'ss02','Il1 1174',1],[T.feats[8],'ss03','Жълтата дюля',1],[T.feats[9],'ss04','Љубазан, бео',1],[T.feats[6],'sups','x2 + y10',0],[T.feats[7],'subs','H2O C6',0]];
 $('feat').innerHTML=feats.map(f=>`<button aria-pressed="${!!f[3]}">${f[0]}<i></i><span lang="en" dir="ltr">${esc(f[2])}</span></button>`).join('');
 [...$('feat').children].forEach((b,i)=>{const show=()=>{const on=b.getAttribute('aria-pressed')==='true';b.querySelector('i').textContent=`${feats[i][1]}, ${on?T.on:T.off}`;b.querySelector('span').style.fontFeatureSettings=`"${feats[i][1]}" ${+on}`};b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');show()};show()});
 
@@ -360,18 +368,20 @@ menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.fi
 // Language search, data from languages.js: [name in the page language, own name, English, script or '', missing letters]
 const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[đłı]/g,c=>({đ:'d',ł:'l',ı:'i'})[c]);
 const find=()=>{const q=fold($('find').value.trim()),box=$('found');
-  if(!q){box.innerHTML=`<p>${T.count}</p>`;return}
+  if(!q){box.innerHTML=`<p>${T.count}</p>`;one(box,()=>box.textContent);return}
   const at=l=>{const s=l.slice(0,3).map(fold);return s.some(x=>x===q)?0:s.some(x=>x.startsWith(q))?1:s.some(x=>x.split(/[^\p{L}]+/u).some(w=>w.startsWith(q)))?2:9};
   const hits=LANGS.map(l=>[at(l),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1][0].localeCompare(b[1][0],T.lang)).slice(0,3);
-  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}${T.stop??'.'}`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`};
+  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}${T.stop??'.'}`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`;one(box,()=>box.textContent)};
 $('find').addEventListener('input',find);find();
 
 // Characters
-const show=(c,b)=>{$('big').textContent=c;$('name').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');press($('grid'),b)};
+const show=(c,b)=>{$('big').className='on';$('big').textContent=c;$('name').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');press($('grid'),b)};
 const set=(n,b)=>{$('grid').innerHTML=[...GLYPHS[n]].map(c=>`<button>${esc(c)}</button>`).join('');$('grid').scrollTop=0;press($('sets'),b);const g=$('grid').children;const s=Math.max(0,[...GLYPHS[n]].indexOf({Latin:'g',Greek:'ξ',Cyrillic:'Ж'}[n]||'&'));show(g[s].textContent,g[s])};
 const sets=Object.keys(GLYPHS);
 $('sets').innerHTML=sets.map((n,i)=>`<button class="chip">${T.sets[i]}</button>`).join('');
-[...$('sets').children].forEach((b,i)=>b.onclick=()=>set(sets[i],b));set('Latin',$('sets').children[0]);
+[...$('sets').children].forEach((b,i)=>b.onclick=()=>{seen=true;set(sets[i],b)});
+// The table has its own small font, which loads shortly before the table comes into view
+let seen=false;new IntersectionObserver((e,o)=>{if(!e.some(x=>x.isIntersecting))return;o.disconnect();if(!seen)set('Latin',$('sets').children[0])},{rootMargin:'1000px'}).observe($('sets'));
 $('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.textContent,b)});
 
 // Donation links. Both buttons are always shown.

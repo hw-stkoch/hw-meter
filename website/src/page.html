@@ -11,14 +11,18 @@
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="https://meter.sarl{{path}}">
-<meta property="og:image" content="https://meter.sarl{{path}}share.png?v=2">
+<meta property="og:image" content="https://meter.sarl{{path}}share.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/HWMeter-Variable.woff2?v=0.5" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{font_start}}" as="font" type="font/woff2" crossorigin>
 {{preload}}<link rel="preload" href="/data.js" as="script">
 <style>
-@font-face{font-family:"HW Meter";src:url(/HWMeter-Variable.woff2?v=0.5) format("woff2");font-weight:100 900;font-display:block}
+/* The first file has the characters of this website. Rare ones come from the complete font, see tools/webfont.py */
+@font-face{font-family:"HW Meter";src:url({{font_start}}) format("woff2");font-weight:100 900;font-display:block;unicode-range:{{font_range}}}
+@font-face{font-family:"HW Meter";src:url({{font_all}}) format("woff2");font-weight:100 900;font-display:swap;unicode-range:{{font_rest}}}
+@font-face{font-family:"HW Meter All";src:url({{font_all}}) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"HW Meter Grid";src:url({{font_grid}}) format("woff2");font-weight:400;font-display:block}
 {{faces}}/* Same line widths as HW Meter while the font loads, so nothing moves */
 @font-face{font-family:"Meter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.3%}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#f4f4f4);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#d9d9d9,#333);--red:#f2360d}
@@ -31,6 +35,7 @@ h1,h2,p{margin:0}h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weigh
 h2+p{max-width:36em;margin-top:16px}
 small,.note{font-size:14px;line-height:1.45;color:var(--soft)}
 a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+.one{font-family:"HW Meter All",{{family}}"Meter Fallback",Helvetica,Arial,sans-serif}#big.on,#grid{font-family:"HW Meter Grid",Helvetica,Arial,sans-serif}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:10px max(3vw,16px)}
 header b{font-weight:600;margin-inline-end:auto}
@@ -47,7 +52,7 @@ header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:ce
 h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;font-weight:600}
 .intro p{max-width:34em;margin-bottom:18px}
 .fit{container-type:inline-size;margin:clamp(28px,5vw,72px) 0 clamp(20px,3vw,44px)}
-#word{font-size:18.3cqw;line-height:1;height:1em;white-space:nowrap;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#word{font-size:{{word_size}}cqw;line-height:1;height:1em;white-space:nowrap;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 24px;border-top:2px solid;padding-top:14px;margin:0}
 .stats dt{font-size:clamp(28px,3.6vw,46px);line-height:1.1;font-weight:500}.stats dd{margin:4px 0 0;font-size:14px;color:var(--soft)}
 #try{background:#000;color:#fff;--ink:#fff;--bg:#000;--soft:#a8a8a8;--line:#444}
@@ -100,14 +105,14 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band hero">
 <div class="intro"><h1>{{h1}}</h1><div><p>{{intro}}</p><a class="btn" href="#get">{{cta}}</a></div></div>
 <div class="fit"><div id="word" dir="ltr" role="img" aria-label="{{word_label}}"><span aria-hidden="true" style="font-weight:100">i</span><span aria-hidden="true" style="font-weight:167">n</span><span aria-hidden="true" style="font-weight:233">t</span><span aria-hidden="true" style="font-weight:300">e</span><span aria-hidden="true" style="font-weight:367">r</span><span aria-hidden="true" style="font-weight:433">n</span><span aria-hidden="true" style="font-weight:500">a</span><span aria-hidden="true" style="font-weight:567">t</span><span aria-hidden="true" style="font-weight:633">i</span><span aria-hidden="true" style="font-weight:700">o</span><span aria-hidden="true" style="font-weight:767">n</span><span aria-hidden="true" style="font-weight:833">a</span><span aria-hidden="true" style="font-weight:900">l</span></div></div>
-<dl class="stats"><div><dt>1066</dt><dd>{{s1}}</dd></div><div><dt><bdi dir="ltr">100–900</bdi></dt><dd>{{s2}}</dd></div><div><dt>3</dt><dd>{{s3}}</dd></div><div><dt>3</dt><dd>{{s4}}</dd></div></dl>
+<dl class="stats"><div><dt>{{count}}</dt><dd>{{s1}}</dd></div><div><dt><bdi dir="ltr">100–900</bdi></dt><dd>{{s2}}</dd></div><div><dt>3</dt><dd>{{s3}}</dd></div><div><dt>3</dt><dd>{{s4}}</dd></div></dl>
 </section>
 
 <section class="band" id="try">
 <h2>{{try_h}}</h2>
 <div class="ctl">
 <div><label for="wght">{{wght}} <output id="o-wght"></output></label><input type="range" id="wght" min="100" max="900" value="600"></div>
-<div><label for="opsz">{{opsz}} <output id="o-opsz"></output></label><input type="range" id="opsz" min="14" max="32" step="0.5" value="32"></div>
+<div><label for="opsz">{{opsz}} <output id="o-opsz"></output></label><input type="range" id="opsz" min="8" max="32" step="0.5" value="32"></div>
 <div><label for="slnt">{{slnt}} <output id="o-slnt"></output></label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"></div>
 <div><label for="size">{{size}} <output id="o-size"></output></label><input type="range" id="size" min="12" max="200" value="96"></div>
 </div>
@@ -135,10 +140,10 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <section class="band" id="languages"><h2>{{lang_h}}</h2><p>{{lang_p}}</p>{{partner_note}}<p id="line"></p><div class="row" id="langs"></div>
 <div class="find"><label for="find">{{find_l}}</label><input id="find" type="search" placeholder="{{find_ph}}" autocomplete="off" spellcheck="false"><div id="found" aria-live="polite"></div></div></section>
 
-<section class="band"><h2>{{chars_h}}</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr"></div><p class="note" id="name" style="margin-top:10px"></p></div><div id="grid" dir="ltr"></div></div></section>
+<section class="band"><h2>{{chars_h}}</h2><div class="row" id="sets" style="margin-top:24px"></div><div class="over"><div><div id="big" dir="ltr">g</div><p class="note" id="name" style="margin-top:10px">U+0067</p></div><div id="grid" dir="ltr"></div></div></section>
 
 <section class="band" id="get"><h2>{{get_h}}</h2>
-<div class="cols"><div><h3>{{get_h3}}</h3><p>{{get_p}}</p><a class="btn" id="dl" href="/HW-Meter-0.5.zip" download>{{dl}}</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>{{lic}}</p><p id="thanks" role="status"></p></div>
+<div class="cols"><div><h3>{{get_h3}}</h3><p>{{get_p}}</p><a class="btn" id="dl" href="/HW-Meter-{{version}}.zip" download>{{dl}}</a><p style="padding-top:16px"><a href="/OFL.txt">SIL Open Font License 1.1</a>{{lic}}</p><p id="thanks" role="status"></p></div>
 <div id="support"><h3>{{sup_h}}</h3><p>{{sup_p}}</p><div class="give"><a class="btn" id="kofi">{{kofi}}</a><a class="btn" id="pp">{{pp}}</a></div></div></div>
 </section>
 </main>
@@ -148,11 +153,14 @@ footer{background:#000;color:#fff}footer div{font-size:clamp(70px,17vw,260px);fo
 <script>{
 const T={{js}};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+// Letters are only spaced within one font file. So a text with a rare character is set completely in the complete font.
+// Only that one has the optical sizes below 14, too.
+const RARE=/[{{rare}}]/u,one=(el,s,small=()=>false)=>{const rare=()=>small()||RARE.test(s());if(!rare())el.classList.remove('one');else if(!el.classList.contains('one'))document.fonts.load('16px "HW Meter All"').then(()=>el.classList.toggle('one',rare()),()=>{})};
 const press=(box,el)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===el));
 
 // Headline: the weight follows the pointer. The size never changes: every frame picks
 // the weights so that the letters fill exactly the same width (advance per em at 100–900).
-const ADV={i:[.1578,.1735,.1895,.2052,.218,.2305,.2432,.2557,.2685],n:[.519,.524,.5288,.5337,.542,.5503,.5585,.5667,.575],t:[.2855,.2988,.312,.3252,.3405,.3555,.3708,.3857,.401],e:[.5258,.532,.5383,.5445,.5525,.5605,.5685,.5765,.5845],r:[.2797,.2948,.31,.325,.3405,.3558,.3713,.3865,.402],a:[.4935,.5005,.5072,.5142,.5242,.534,.544,.5537,.5637],o:[.5375,.5443,.5507,.5575,.566,.5747,.5833,.592,.6005],l:[.157,.1727,.1883,.204,.2167,.2295,.2425,.2552,.268]};
+const ADV={{adv}};
 const word=$('word'),letters=[...word.children],last=letters.length-1;
 const adv=(c,w)=>{const p=(w-100)/100,i=Math.min(7,Math.floor(p));return ADV[c][i]+(ADV[c][i+1]-ADV[c][i])*(p-i)};
 const rest=letters.map((_,i)=>800*i/last),clampW=w=>Math.min(900,Math.max(100,w));
@@ -171,10 +179,10 @@ for(const t of['pointerleave','pointercancel'])word.addEventListener(t,()=>go(re
 
 // Text field
 const text=$('text'),val=i=>+$(i).value;
-const box=$('grow'),grow=()=>{box.dataset.text=text.value};
+const box=$('grow'),grow=()=>{box.dataset.text=text.value;one(box,()=>text.value,()=>val('opsz')<14)};
 const paint=()=>{
   const px=val('size'),auto=$('auto').checked;
-  if(auto)$('opsz').value=Math.min(32,Math.max(14,px));
+  if(auto)$('opsz').value=Math.min(32,Math.max(8,px));
   const o=val('opsz'),s=val('slnt');
   box.style.fontSize=px+'px';box.style.fontWeight=val('wght');
   box.style.fontVariationSettings=`"opsz" ${o},"slnt" ${-s}`;
@@ -203,7 +211,7 @@ const MAPS=[[CHARS,'To','A–Z, a–z, 0–9'],
 let mapSet=0,[a,b]='To',chars=[...CHARS],N=chars.length;
 // Everything beyond A–Z, a–z and 0–9 is in pairs.js, loaded at the first touch of this section
 let loading,all;
-const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v=0.5';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
+const more=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/pairs.js?v={{version}}';s.onload=()=>{all={...ALL,at:new Map([...ALL.chars].map((c,i)=>[c,i]))};ok()};s.onerror=()=>{loading=undefined;s.remove();no()};document.head.append(s)});
 const basic=c=>CHARS.includes(c);
 const kern=(l,r)=>basic(l)&&basic(r)?PAIRS[CHARS.indexOf(l)*CHARS.length+CHARS.indexOf(r)]:all.values[all.left[all.at.get(l)]][all.right[all.at.get(r)]];
 const outline=c=>basic(c)?OUTLINES[c]:all.outlines[all.at.get(c)];
@@ -281,7 +289,7 @@ const drawPair=()=>{
   $('draw').setAttribute('viewBox',`0 0 ${w} ${h}`);
   $('draw').innerHTML=`<g transform="translate(${x0} ${base}) scale(1 -1)"><polygon fill="#f2360d" points="${field}"/>${rule(0)+rule(XH)+rule(CAP)}<path fill="currentColor" d="${pa}"/><path fill="currentColor" d="${pb}" transform="translate(${adv} 0)"/></g>`;
   const t=Math.ceil(Math.abs(k)/4-.5);
-  $('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
+  one($('say'),()=>a+b);$('say').textContent=`${a}${b}: `+(!on?T.fixed:!t?T.fits:(k<0?T.closer:T.apart).replace('#',t))};
 const pick=(l,r)=>{a=l;b=r;$('a').value=l;$('b').value=r;mark();drawPair()};
 const showMap=(n,keep)=>{const [c,p,t]=MAPS[n];mapSet=n;chars=[...c];N=chars.length;[...$('note').children].forEach((m,i)=>m.classList.toggle('on',i===n));map.setAttribute('aria-label',LABEL.replace(/3\D?844/,(N*N).toLocaleString(T.lang)));press($('maps'),$('maps').children[n]);if(!keep&&(!chars.includes(a)||!chars.includes(b)))[a,b]=p;drawMap();pick(a,b)};
 const LABEL=map.getAttribute('aria-label');
@@ -309,7 +317,7 @@ const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attrib
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
 
 // Features
-const feats=[[T.feats[0],'tnum','11:47 → 70:14',1],[T.feats[1],'zero','B0O 2070',1],[T.feats[2],'frac','1/2 17/32 3/4',1],[T.feats[3],'case','(A–B) «HI» @H',1],[T.feats[4],'ss01','Illicit will',1],[T.feats[5],'ss02','Il1 1174',1],[T.feats[8],'ss03','Жълтата дюля',1],[T.feats[9],'ss04','Љубазан, бео',1],[T.feats[6],'sups','x2 + y10',0],[T.feats[7],'subs','H2O C6',0]];
+const feats=[[T.feats[0],'tnum','11:47 → 70:14',1],[T.feats[1],'zero','1070 2070',1],[T.feats[2],'frac','1/2 17/32 3/4',1],[T.feats[3],'case','(A–B) «HI» @H',1],[T.feats[4],'ss01','Illicit will',1],[T.feats[5],'ss02','Il1 1174',1],[T.feats[8],'ss03','Жълтата дюля',1],[T.feats[9],'ss04','Љубазан, бео',1],[T.feats[6],'sups','x2 + y10',0],[T.feats[7],'subs','H2O C6',0]];
 $('feat').innerHTML=feats.map(f=>`<button aria-pressed="${!!f[3]}">${f[0]}<i></i><span lang="en" dir="ltr">${esc(f[2])}</span></button>`).join('');
 [...$('feat').children].forEach((b,i)=>{const show=()=>{const on=b.getAttribute('aria-pressed')==='true';b.querySelector('i').textContent=`${feats[i][1]}, ${on?T.on:T.off}`;b.querySelector('span').style.fontFeatureSettings=`"${feats[i][1]}" ${+on}`};b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');show()};show()});
 
@@ -330,18 +338,20 @@ menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.fi
 // Language search, data from languages.js: [name in the page language, own name, English, script or '', missing letters]
 const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[đłı]/g,c=>({đ:'d',ł:'l',ı:'i'})[c]);
 const find=()=>{const q=fold($('find').value.trim()),box=$('found');
-  if(!q){box.innerHTML=`<p>${T.count}</p>`;return}
+  if(!q){box.innerHTML=`<p>${T.count}</p>`;one(box,()=>box.textContent);return}
   const at=l=>{const s=l.slice(0,3).map(fold);return s.some(x=>x===q)?0:s.some(x=>x.startsWith(q))?1:s.some(x=>x.split(/[^\p{L}]+/u).some(w=>w.startsWith(q)))?2:9};
   const hits=LANGS.map(l=>[at(l),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1][0].localeCompare(b[1][0],T.lang)).slice(0,3);
-  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}${T.stop??'.'}`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`};
+  box.innerHTML=hits.length?hits.map(([,l])=>`<p><b>${esc(l[0])}</b> ${l[3]?`${T.script} ${esc(SCRIPTS[l[3]])}${T.stop??'.'}`:l[4]?`${T.miss} <span class="miss">${esc(l[4])}</span>`:T.yes}</p>`).join(''):`<p>${T.none}</p>`;one(box,()=>box.textContent)};
 $('find').addEventListener('input',find);find();
 
 // Characters
-const show=(c,b)=>{$('big').textContent=c;$('name').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');press($('grid'),b)};
+const show=(c,b)=>{$('big').className='on';$('big').textContent=c;$('name').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');press($('grid'),b)};
 const set=(n,b)=>{$('grid').innerHTML=[...GLYPHS[n]].map(c=>`<button>${esc(c)}</button>`).join('');$('grid').scrollTop=0;press($('sets'),b);const g=$('grid').children;const s=Math.max(0,[...GLYPHS[n]].indexOf({Latin:'g',Greek:'ξ',Cyrillic:'Ж'}[n]||'&'));show(g[s].textContent,g[s])};
 const sets=Object.keys(GLYPHS);
 $('sets').innerHTML=sets.map((n,i)=>`<button class="chip">${T.sets[i]}</button>`).join('');
-[...$('sets').children].forEach((b,i)=>b.onclick=()=>set(sets[i],b));set('Latin',$('sets').children[0]);
+[...$('sets').children].forEach((b,i)=>b.onclick=()=>{seen=true;set(sets[i],b)});
+// The table has its own small font, which loads shortly before the table comes into view
+let seen=false;new IntersectionObserver((e,o)=>{if(!e.some(x=>x.isIntersecting))return;o.disconnect();if(!seen)set('Latin',$('sets').children[0])},{rootMargin:'1000px'}).observe($('sets'));
 $('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.textContent,b)});
 
 // Donation links. Both buttons are always shown.

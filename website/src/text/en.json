@@ -42,13 +42,13 @@
  "get_h": "Take it with you.<br>It costs nothing.",
  "get_h3": "For you",
  "get_p": "The package holds the variable font, 18 single styles and a WOFF2 file for your website. You don’t need to sign up.",
- "dl": "Download HW Meter 0.5",
+ "dl": "Download HW Meter 0.8",
  "lic": ": you can use it for paid work too.",
  "sup_h": "For me",
  "sup_p": "I want to keep drawing HW Meter. Letters for Hausa, Ewe and Tatar have just joined. My laptop is old, and I would love to buy a new one. If you support me in that, you make me happy.",
  "kofi": "Support me on Ko-fi",
  "pp": "Support me with PayPal",
- "ver": "Version 0.5, December 2026. Drawn by st koch,",
+ "ver": "Version 0.8, December 2026. Drawn by st koch,",
  "q": "Found something crooked? Write to me:",
  "js": {
   "presets": [

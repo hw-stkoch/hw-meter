@@ -42,13 +42,13 @@
  "get_h": "Nimm sie mit.<br>Sie kostet nichts.",
  "get_h3": "Für dich",
  "get_p": "Im Paket sind die variable Schrift, 18 einzelne Schnitte und eine WOFF2-Datei für deine Website. Du brauchst keine Anmeldung.",
- "dl": "HW Meter 0.5 laden",
+ "dl": "HW Meter 0.8 laden",
  "lic": ": Du darfst sie auch für bezahlte Aufträge nutzen.",
  "sup_h": "Für mich",
  "sup_p": "Ich möchte weiter an HW Meter zeichnen. Gerade sind Buchstaben für Hausa, Ewe und Tatarisch dazugekommen. Mein Laptop ist alt, und ich würde mir gern einen neuen kaufen. Wenn du mich dabei unterstützt, freue ich mich.",
  "kofi": "Auf Ko-fi unterstützen",
  "pp": "Mit PayPal unterstützen",
- "ver": "Version 0.5, Dezember 2026. Gezeichnet von st koch,",
+ "ver": "Version 0.8, Dezember 2026. Gezeichnet von st koch,",
  "q": "Etwas gefunden, das krumm ist? Schreib mir:",
  "js": {
   "presets": [
