@@ -1,0 +1,19 @@
+--- README.md
++++ README.md
+@@ -7,6 +7,7 @@ Website for the HW Meter typeface. Plain HTML. The finished pages are committed,
+ - After a change in `src/`, run `node build.mjs` and commit the result.
+ - New language: copy `src/text/en.json`, translate it, set `lang`, `name` and `path`. Name the file after the CLDR language code. Then build and run `tools/languages.py`, which writes the data for the language search in that language.
+ - A text with `"draft": true` stays offline. Remove the line, build and run `tools/languages.py` to publish it. Waiting for a reader: Bulgarian, Finnish, Greek, Hungarian, Turkish, Vietnamese.
++- `node build.mjs` also writes `sitemap.xml`, `robots.txt` and `404.html` (from `src/404.html`). After a new language or headline, run `node tools/share.cjs` for its `share.png`.
+ - A push to `main` puts the change online. Other branches get a preview address.
+ 
+ ## Cloudflare Pages settings
+@@ -19,7 +20,7 @@ Website for the HW Meter typeface. Plain HTML. The finished pages are committed,
+ 
+ ## New font version
+ 
+-Replace `public/HWMeter-Variable.woff2` and the ZIP file. Update the version and file name in `src/page.html` and `src/text/`, build, run `tools/languages.py` for the language search, and run `tools/fontdata.py` for `public/data.js`.
++Replace `public/HWMeter-Variable.woff2` and the ZIP file. Update the version and file name in `src/page.html` and `src/text/`, build, run `tools/languages.py` for the language search, and run `tools/fontdata.py` for `public/data.js` and `public/pairs.js` (change its `?v=` in `src/page.html`), and `node tools/share.cjs` for the pictures shown with shared links.
+ 
+ Cloudflare keeps the font file for a week per address. So push the new file first, and change `?v=` in `src/page.html` in a second push once the new file is online. In one push, Cloudflare can store the old file under the new address.
+ 

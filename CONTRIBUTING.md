@@ -9,7 +9,7 @@ The translations were made with Claude, an AI model. No native speaker has read 
 | Status | Languages |
 | --- | --- |
 | Online, not yet read by a native speaker | [French](https://meter.sarl/fr/), [Spanish](https://meter.sarl/es/), [Portuguese (Brazil)](https://meter.sarl/pt/), [Italian](https://meter.sarl/it/), [Dutch](https://meter.sarl/nl/), [Polish](https://meter.sarl/pl/), [Czech](https://meter.sarl/cs/), [Ukrainian](https://meter.sarl/uk/), [Swedish](https://meter.sarl/sv/), [Danish](https://meter.sarl/da/), [Norwegian](https://meter.sarl/no/), [Romanian](https://meter.sarl/ro/), [Slovak](https://meter.sarl/sk/), [Croatian](https://meter.sarl/hr/), [Indonesian](https://meter.sarl/id/), [Russian](https://meter.sarl/ru/) |
-| Waiting for a reader before going online | Bulgarian, Finnish, Greek, Hungarian, Turkish, Vietnamese |
+| Waiting for a reader before going online | [Bulgarian](website/src/text/bg.json), [Finnish](website/src/text/fi.json), [Greek](website/src/text/el.json), [Hungarian](website/src/text/hu.json), [Turkish](website/src/text/tr.json), [Vietnamese](website/src/text/vi.json) |
 
 Each language is one file in [`website/src/text/`](website/src/text). Open an issue with the sentence and your better version, or edit the file and open a pull request.
 
@@ -18,7 +18,7 @@ What matters:
 - **Tone:** one person talking to another, simple and warm. I say "I" and use the informal "you" where your language has one.
 - **Typographic terms:** weight, optical size and slant should be the words a designer in your country uses.
 - **Gender:** the texts don't say which gender I or the reader have. Please keep it that way.
-- Keep `<br>`, `<span id="key"></span>`, `#` and the spaces at the start of a line as they are.
+- Keep `<br>`, `<span id="key"></span>`, `<span id="range">…</span>`, `#` and the spaces at the start of a line as they are.
 
 ## Add a language
 
